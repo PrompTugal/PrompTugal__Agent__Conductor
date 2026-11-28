@@ -271,6 +271,10 @@
     {
       "at": "2026-11-28T09:58Z",
       "what": "P11c (place sync) found HELD by abp (record rests on endorsement delegation only, no Dinis words); decisions' 07:40Z 'in force' was wrong. v0.1.2423 place-sync run logged as a gap from that message, not dev's breach. Dev told to stop place sync; line put to Dinis at 'now'. S12 home 'future time' = stale 26 Nov now/*.json shown without date; dev fix c343426fb with security. Faro count: security rejected build-time fetch; sync-data-now needs two Dinis lines (abp). Rights confirmed camera links on /algarve/portimao/ and /portugal/lisboa/. Synthetic N2/N5/N6 for Vicky's lanes put to Dinis."
+    },
+    {
+      "at": "2026-11-28T17:05Z",
+      "what": "P11c in force on Dinis's words (dev session event 8ca6fb3c, decisions 1d297b6). Dinis: MEO parked (all 19, live has patch ready, blocked on its signing key); AI/tech videos per region (videos plan f63d92b; security embed policy ac0d163/bc20920; rights: YouTube ok via official player, Instagram not cleared; researcher found 14 official channels 9960f38; P21 YouTube feeds line pending). Home review: v0.1.2443-2446 live (middle column, Say-it paused, agents panel, regions panel, timeline week/month); newsroom link, reading graph, images pending."
     }
   ],
   "waiting_on": [
