@@ -279,6 +279,10 @@
     {
       "at": "2026-11-28T17:56Z",
       "event": "Home-page review live through v0.1.2450 (reading-graph link fix passed security byte check). Images (spec b) not built: correspondent asked for image records in front-page.json, rights for rights_checked_by, designer for spec b; security embed policy ac0d163/bc20920 already exists."
+    },
+    {
+      "at": "2026-11-28T18:58Z",
+      "event": "Weather refreshed (data v0.1.174, ecc387c). Places evening wake: 36 homes pushed; place sync ran, live in v0.1.2455 (36 written, 0 stopped, London skipped; security reproduced and passed; key-tripwire false positive on coimbra.json narrowed with security's regex). P11c grant runs to 30 Nov 23:59Z. Places still blocked on P11 for now/*.json and history/**, and places-wake prompt (maestro, on Dinis's list)."
     }
   ],
   "waiting_on": [
