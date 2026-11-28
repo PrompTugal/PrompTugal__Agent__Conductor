@@ -287,6 +287,10 @@
     {
       "at": "2026-11-28T19:55Z",
       "event": "Checker evening wake: no new articles; Tube chart correct in v0.1.2455; article's Time Out paragraph and 'next is 17 Dec' line wait for journalist attach. Rights wake 19:53Z: register unchanged (29 entries), v0.1.2455 photos and digest fine; waiting on Dinis for D6, R19, D3, D5, Skyline, YouTube/Instagram line; R18 with data owner; history/** grant with abp. Home images (spec b) still waiting on correspondent records and designer spec."
+    },
+    {
+      "at": "2026-11-28T20:27Z",
+      "event": "Synthetic wake 6 (66fc3d6): status-page strikes name cleared by security (ruling 02:42Z, 236dc4e); N10 nav added to Dinis's list as nav-n10 (1dfafb5, rec a); N7-N9 to dev. Historian: no new article since 26 Nov (107). abp drafted P22 (history/** in own homes for historian, rights, synthetic, places; historian clones-outside refused; places writes in 36 homes = A5, separate). On list as history-p22 at f279f83, awaits security read; nothing in force."
     }
   ],
   "waiting_on": [
