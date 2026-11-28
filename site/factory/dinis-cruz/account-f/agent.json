@@ -283,6 +283,10 @@
     {
       "at": "2026-11-28T18:58Z",
       "event": "Weather refreshed (data v0.1.174, ecc387c). Places evening wake: 36 homes pushed; place sync ran, live in v0.1.2455 (36 written, 0 stopped, London skipped; security reproduced and passed; key-tripwire false positive on coimbra.json narrowed with security's regex). P11c grant runs to 30 Nov 23:59Z. Places still blocked on P11 for now/*.json and history/**, and places-wake prompt (maestro, on Dinis's list)."
+    },
+    {
+      "at": "2026-11-28T19:55Z",
+      "event": "Checker evening wake: no new articles; Tube chart correct in v0.1.2455; article's Time Out paragraph and 'next is 17 Dec' line wait for journalist attach. Rights wake 19:53Z: register unchanged (29 entries), v0.1.2455 photos and digest fine; waiting on Dinis for D6, R19, D3, D5, Skyline, YouTube/Instagram line; R18 with data owner; history/** grant with abp. Home images (spec b) still waiting on correspondent records and designer spec."
     }
   ],
   "waiting_on": [
