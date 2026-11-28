@@ -291,6 +291,10 @@
     {
       "at": "2026-11-28T20:27Z",
       "event": "Synthetic wake 6 (66fc3d6): status-page strikes name cleared by security (ruling 02:42Z, 236dc4e); N10 nav added to Dinis's list as nav-n10 (1dfafb5, rec a); N7-N9 to dev. Historian: no new article since 26 Nov (107). abp drafted P22 (history/** in own homes for historian, rights, synthetic, places; historian clones-outside refused; places writes in 36 homes = A5, separate). On list as history-p22 at f279f83, awaits security read; nothing in force."
+    },
+    {
+      "at": "2026-11-28T20:59Z",
+      "event": "Live: v0.1.2456 (N7-N9) and v0.1.2457 (story split) post-reviewed and closed by security; v0.1.2458 drops the stale 'Now in the Algarve' line (security pre-pass, post-review pending; off until P22). Home 11.2 phone screens (budget 12.1); spec b addendum built with credit/licence kept visible and natural proportions. Advisory phone measure for release.sh (5fd2f21dc) with security. S8 key widened (12 more commits, shared account key, content clean); s8-key updated at 2b3cfab, later. P23 places-homes on list (week, one-way, rec a)."
     }
   ],
   "waiting_on": [
