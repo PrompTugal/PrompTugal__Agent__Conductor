@@ -275,6 +275,10 @@
     {
       "at": "2026-11-28T17:05Z",
       "what": "P11c in force on Dinis's words (dev session event 8ca6fb3c, decisions 1d297b6). Dinis: MEO parked (all 19, live has patch ready, blocked on its signing key); AI/tech videos per region (videos plan f63d92b; security embed policy ac0d163/bc20920; rights: YouTube ok via official player, Instagram not cleared; researcher found 14 official channels 9960f38; P21 YouTube feeds line pending). Home review: v0.1.2443-2446 live (middle column, Say-it paused, agents panel, regions panel, timeline week/month); newsroom link, reading graph, images pending."
+    },
+    {
+      "at": "2026-11-28T17:56Z",
+      "event": "Home-page review live through v0.1.2450 (reading-graph link fix passed security byte check). Images (spec b) not built: correspondent asked for image records in front-page.json, rights for rights_checked_by, designer for spec b; security embed policy ac0d163/bc20920 already exists."
     }
   ],
   "waiting_on": [
