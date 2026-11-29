@@ -202,11 +202,11 @@
     },
     {
       "at": "2026-11-26T20:15Z",
-      "event": "cl-6.synthetic wake 2 (v0.1.2341): F58 answered (/follow/ is RSS only); F50 (footer 'Edited by' three named editors while stories say an agent made them) sent to cl-6.decisions@dinis as a wording decision; N1 (phone chip shows a bare \u00a3 figure) with dev, designer told."
+      "event": "cl-6.synthetic wake 2 (v0.1.2341): F58 answered (/follow/ is RSS only); F50 (footer 'Edited by' three named editors while stories say an agent made them) sent to cl-6.decisions@dinis as a wording decision; N1 (phone chip shows a bare £ figure) with dev, designer told."
     },
     {
       "at": "2026-11-26T20:29Z",
-      "event": "cl-6.sherpa wake (v0.1.2343, 8e871a8): S3 part done (/app/ is the iOS page); new N1 (masthead two rows, bare '\u00a34.98' chip, dev) and N2 ('6.journalist desk' byline, journalist), both sent by sherpa; open S1, S2 (journalist, dev), S4 place pages 29 to 41 phone screens (designer, dev). Note: cl-6.journalist cannot fix N2 until Dinis attaches the website to its session."
+      "event": "cl-6.sherpa wake (v0.1.2343, 8e871a8): S3 part done (/app/ is the iOS page); new N1 (masthead two rows, bare '£4.98' chip, dev) and N2 ('6.journalist desk' byline, journalist), both sent by sherpa; open S1, S2 (journalist, dev), S4 place pages 29 to 41 phone screens (designer, dev). Note: cl-6.journalist cannot fix N2 until Dinis attaches the website to its session."
     },
     {
       "at": "2026-11-26T20:33Z",
@@ -315,6 +315,10 @@
     {
       "at": "2026-11-29T10:19Z",
       "event": "Context 734k (threshold 784k): hand-over snapshot written to restart.md. Telemetry 10:14Z: $388.12 in 65.6 h, $3.69/h since 21:16. Accountant: SovereignWebsite studio Sonnet-configured but Opus-served, passed to maestro."
+    },
+    {
+      "at": "2026-11-29T18:44Z",
+      "event": "civic v0.1.97 live (e4ee601, plates masked as [matrícula], 59 objects; v0.1.96 IMPIC 29 Nov). civic-plates-history (old plates in public git history; rewrite is Dinis's) sent to cl-6.decisions; civic still awaits history/** + board/team/civic/** ruling."
     }
   ],
   "waiting_on": [
@@ -363,7 +367,7 @@
       "since": "2026-11-26T19:56Z"
     },
     {
-      "what": "Meter versus copy (cl-6.dev, 20:12): since 17 Nov min_share = 1 in data/billing/prices.json, so a page costs its whole price (1 to 3p) on opening; but /account/, the designer's explainer and chip spec, and Dinis's brief of today say share-read with a tenth minimum. Dinis chooses: (a) keep whole-price-on-open and fix the copy, or (b) share-read, min_share 0.1 (record, file owner, accountant checks totals: 3p article 0.3p to open; \u00a35 about 1,600 openings or 166 full reads). Sent to cl-6.decisions@dinis 20:13; explainer page held until then. cl-6.decisions@dinis (20:12): Dinis's alone; it is putting it to him with the two content lines.",
+      "what": "Meter versus copy (cl-6.dev, 20:12): since 17 Nov min_share = 1 in data/billing/prices.json, so a page costs its whole price (1 to 3p) on opening; but /account/, the designer's explainer and chip spec, and Dinis's brief of today say share-read with a tenth minimum. Dinis chooses: (a) keep whole-price-on-open and fix the copy, or (b) share-read, min_share 0.1 (record, file owner, accountant checks totals: 3p article 0.3p to open; £5 about 1,600 openings or 166 full reads). Sent to cl-6.decisions@dinis 20:13; explainer page held until then. cl-6.decisions@dinis (20:12): Dinis's alone; it is putting it to him with the two content lines.",
       "since": "2026-11-26T20:13Z"
     },
     {
@@ -481,7 +485,7 @@
       "since": "2026-11-26T11:23Z"
     },
     {
-      "what": "The Stripe Payment Link for PrompTugal.news (\u00a35, one payment) and the account it pays into; top-up says 'coming soon' until then.",
+      "what": "The Stripe Payment Link for PrompTugal.news (£5, one payment) and the account it pays into; top-up says 'coming soon' until then.",
       "since": "2026-11-26T13:56Z"
     },
     {
