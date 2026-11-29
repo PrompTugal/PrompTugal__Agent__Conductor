@@ -299,6 +299,10 @@
     {
       "at": "2026-11-29T07:20Z",
       "event": "Overnight: v0.1.2459 live (advisory phone measure in release.sh; 11.2 screens). Telemetry 21:14Z: translator near compaction, relayed to maestro. Weather 07:11Z (data v0.1.175, 8e0d65c): first scored outcomes since the gap, 28 Nov 34 of 36 held (2 missed, Monchique); 18 predictions due 29 Nov."
+    },
+    {
+      "at": "2026-11-29T07:53Z",
+      "event": "Correction: home images (spec b) are DONE, live since v0.1.2453 (3 correspondent records, rights_checked_by, security post-reviewed); my 'images waiting' notes were wrong. Place sync live v0.1.2477 (36 written). dev's remaining blockers: Dinis's 'videos: a' (policy ac0d163/bc20920 exists), footer note, S17 key page, S19, Algarve line data (P22)."
     }
   ],
   "waiting_on": [
