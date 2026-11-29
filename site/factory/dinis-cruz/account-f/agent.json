@@ -303,6 +303,10 @@
     {
       "at": "2026-11-29T07:53Z",
       "event": "Correction: home images (spec b) are DONE, live since v0.1.2453 (3 correspondent records, rights_checked_by, security post-reviewed); my 'images waiting' notes were wrong. Place sync live v0.1.2477 (36 written). dev's remaining blockers: Dinis's 'videos: a' (policy ac0d163/bc20920 exists), footer note, S17 key page, S19, Algarve line data (P22)."
+    },
+    {
+      "at": "2026-11-29T09:15Z",
+      "event": "Rights 08:53Z: S89/S90 (Vicky desks) fine, already dated 'read 29 November 2026' beside portugal.gov.pt links; rights' agent hit Vercel checkpoint, not worked round. abp: policies.json bumped to v1.7.16 (P21-P23 proposals added under unchanged v1.7.15 header; new rule every change bumps). Synthetic wake 7 (d8373a7, v0.1.2481): dev fixed N8, N9, part of N7; Vicky N2/N5 still stand, sent to decisions (Vicky desks unreachable from account F)."
     }
   ],
   "waiting_on": [
