@@ -335,6 +335,10 @@
     {
       "at": "2026-11-29T20:31Z",
       "event": "Website v0.1.2503 live (393df28ac): N12 provenance counts only story sources; N11 newsroom Corrections card lists real story correction notes first. Security pre-push pass; post-review pending."
+    },
+    {
+      "at": "2026-11-29T20:49Z",
+      "event": "security evening wake 20:47Z: 153 commits, no hold. S8: unpublished key 32dP45eS... now also signs 5 c.sgit commits (4 identities). Sent to decisions to update s8-key (account-C ask: publish key in board/keys.json or per-lane keys)."
     }
   ],
   "waiting_on": [
