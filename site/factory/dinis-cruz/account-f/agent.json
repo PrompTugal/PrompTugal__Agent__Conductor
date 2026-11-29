@@ -319,6 +319,10 @@
     {
       "at": "2026-11-29T18:44Z",
       "event": "civic v0.1.97 live (e4ee601, plates masked as [matrícula], 59 objects; v0.1.96 IMPIC 29 Nov). civic-plates-history (old plates in public git history; rewrite is Dinis's) sent to cl-6.decisions; civic still awaits history/** + board/team/civic/** ruling."
+    },
+    {
+      "at": "2026-11-29T18:53Z",
+      "event": "Website v0.1.2501 live: evening place sync (36 homes, 0 stopped, no now/), security passed pre-push, post-review pending. v0.1.2484 post-review passed. Phone 11.2 screens. civic-plates-history on Dinis's list at 1671f50 (week #19, no rec)."
     }
   ],
   "waiting_on": [
