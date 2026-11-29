@@ -327,6 +327,10 @@
     {
       "at": "2026-11-29T19:54Z",
       "event": "rights wake 19:53Z: no HOLD; register unchanged (29: 17/7/3/2); v0.1.2502 front page two Commons photos credited, resized, no crop. Rights awaits Dinis: D6, R19, D3, D5, Skyline, YouTube/Instagram line. abp grant v1.7.18 (history/** in rights' grant)."
+    },
+    {
+      "at": "2026-11-29T20:16Z",
+      "event": "synthetic wake 8 (a3cae16, v0.1.2502): N11 (newsroom 'Corrections' lists build commits) + N12 ('4 outside sources' counts licence/repo) to dev; N13 (S90 'Where this comes from' shows internal path) to decisions under s8-story-findings for the Vicky lane. F58/F06/F50, N2/N5 unchanged."
     }
   ],
   "waiting_on": [
