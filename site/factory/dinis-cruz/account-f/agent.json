@@ -323,6 +323,10 @@
     {
       "at": "2026-11-29T18:53Z",
       "event": "Website v0.1.2501 live: evening place sync (36 homes, 0 stopped, no now/), security passed pre-push, post-review pending. v0.1.2484 post-review passed. Phone 11.2 screens. civic-plates-history on Dinis's list at 1671f50 (week #19, no rec)."
+    },
+    {
+      "at": "2026-11-29T19:54Z",
+      "event": "rights wake 19:53Z: no HOLD; register unchanged (29: 17/7/3/2); v0.1.2502 front page two Commons photos credited, resized, no crop. Rights awaits Dinis: D6, R19, D3, D5, Skyline, YouTube/Instagram line. abp grant v1.7.18 (history/** in rights' grant)."
     }
   ],
   "waiting_on": [
