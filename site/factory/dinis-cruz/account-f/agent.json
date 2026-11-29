@@ -311,6 +311,10 @@
     {
       "at": "2026-11-29T09:50Z",
       "event": "Sherpa (c0a8fd3, v0.1.2483): new signed lead (S90, 108 articles), home 11.1 screens; S12 Algarve strip off by design (v0.1.2458). Lead byline: Vicky-lane desk 'for' a named site editor (72 articles same pattern), not a private stranger; no consent record found, left for Dinis to confirm; correspondent's swap declined. Security 09:47Z: 173 commits, no hold; S8 key signed 10 more Vicky commits; s8-key updated."
+    },
+    {
+      "at": "2026-11-29T10:19Z",
+      "event": "Context 734k (threshold 784k): hand-over snapshot written to restart.md. Telemetry 10:14Z: $388.12 in 65.6 h, $3.69/h since 21:16. Accountant: SovereignWebsite studio Sonnet-configured but Opus-served, passed to maestro."
     }
   ],
   "waiting_on": [
