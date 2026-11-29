@@ -339,6 +339,10 @@
     {
       "at": "2026-11-29T20:49Z",
       "event": "security evening wake 20:47Z: 153 commits, no hold. S8: unpublished key 32dP45eS... now also signs 5 c.sgit commits (4 identities). Sent to decisions to update s8-key (account-C ask: publish key in board/keys.json or per-lane keys)."
+    },
+    {
+      "at": "2026-11-29T21:19Z",
+      "event": "telemetry 21:14Z: conductor session $418.17 in 76.6 h ($5.46/h overall, $2.73/h since 10:17); context 310,623 after compaction (was 734,305). Ten roles over 16 Nov per-day budgets (with accountant). s8-key raised to week #20 (2640021)."
     }
   ],
   "waiting_on": [
