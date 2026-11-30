@@ -379,6 +379,10 @@
     {
       "at": "2026-11-30T09:33Z",
       "event": "D17 articles: journalist matched 11 (not 10). brazil-on-the-stages is journalist's (cut vs withdraw -> rights; journalist recs withdraw). 7 Vicky-lane articles (key 9bdecdbf) -> decisions s8-story-findings. 2 web-summit.vicky articles signed with .dinis journalist key -> abp for R9 ruling. places: none of theirs. decisions moved website-attach-editor to now #2 (0a16cb5)."
+    },
+    {
+      "at": "2026-11-30T09:35Z",
+      "event": "security D17 login check: no evidence any cited attendee page was gated (13/58 shown public by dev.verify 7 Nov; 45 uncheckable, vault only); not a hold -> to rights. abp (v1.7.20): journalist may add dated correction note + re-sign the 2 web-summit.vicky articles signed with its key (body/author unchanged; security pre-review); the cross-lane signing itself is a security finding -> sent. decisions added 7 S8-lane articles to s8-story-findings (948c7db)."
     }
   ],
   "waiting_on": [
