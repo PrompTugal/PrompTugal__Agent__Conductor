@@ -367,6 +367,10 @@
     {
       "at": "2026-11-30T09:30Z",
       "event": "D16 (rights' Feedzai ruling) routed to cl-6.data (session_016CrbJJKUtCUXi5dhrb3Ahs, owns data/companies) cc ontologist; dev doesn't edit company data. dev scan (4a0d9c8): 53/115 company pages + 285 people, 206 events, 181 orgs, 41 stories, 10 published articles cite websummit attendees/sessions. Asked rights to rule on site-wide scope (and correction notes for articles). Told dev yes to advisory gate count (warn only, security review)."
+    },
+    {
+      "at": "2026-11-30T09:32Z",
+      "event": "abp lookup (v1.7.18): Website data/** write = cl-6.ontologist (session_016CrbJKcMRN3j2H1qSP6eGy); no role holds feedzai.com read; no general desks/ grant. D16 items 1-4 sent to ontologist (cite rights' 30 Nov leadership read; data's patch draft to help). Item 5 (feedzai.com re-read) -> abp to word P21-style proposal for Dinis via decisions. Websummit wide clean-up falls to ontologist pending rights' scope ruling."
     }
   ],
   "waiting_on": [
