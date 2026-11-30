@@ -375,6 +375,10 @@
     {
       "at": "2026-11-30T09:36Z",
       "event": "rights D17: D16 applies site-wide under Dinis's 11 Nov rule (board/guidance/2026-11-11-only-websummit-sourced-comes-off.md); 10 published articles get dated correction notes + re-signed twins; data cleaned in place, derived copies rebuilt. Rights notes 11 Nov removal missed 53 company pages + ~700 files; rights self-reported 3 machine requests to websummit.com today (logged). data's Feedzai patch 16026d1 to ontologist; companies.mjs:70 line to dev; login-wall check to security; abp asked who writes published articles."
+    },
+    {
+      "at": "2026-11-30T09:33Z",
+      "event": "D17 articles: journalist matched 11 (not 10). brazil-on-the-stages is journalist's (cut vs withdraw -> rights; journalist recs withdraw). 7 Vicky-lane articles (key 9bdecdbf) -> decisions s8-story-findings. 2 web-summit.vicky articles signed with .dinis journalist key -> abp for R9 ruling. places: none of theirs. decisions moved website-attach-editor to now #2 (0a16cb5)."
     }
   ],
   "waiting_on": [
