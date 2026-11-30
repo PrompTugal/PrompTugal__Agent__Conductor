@@ -355,6 +355,10 @@
     {
       "at": "2026-11-30T08:00Z",
       "event": "Website v0.1.2515 live: morning place sync (36 + place-sources.json, 0 stopped, no now/), security reproduced & passed, post-review pending. First run 07:38Z caught mid-refresh (11 places no headline) by security before release; rerun shipped. Empty live Alcoutim page from last evening replaced. dev writing a mid-refresh guard for sync-places.mjs (security review). p11c-extend rank 1, not in force."
+    },
+    {
+      "at": "2026-11-30T08:55Z",
+      "event": "rights wake 08:53Z: no HOLD; register unchanged (29); new articles R1, R2 fine. Still awaits Dinis: D6, R19, D3, D5, Skyline, YouTube/Instagram line. p11c-extend still rank 1, not in force (ends 23:59Z)."
     }
   ],
   "waiting_on": [
