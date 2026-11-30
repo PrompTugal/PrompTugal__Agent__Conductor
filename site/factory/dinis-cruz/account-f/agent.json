@@ -351,6 +351,10 @@
     {
       "at": "2026-11-30T07:40Z",
       "event": "places morning 30 Nov: 36 homes refreshed (8 dated 30 Nov), stalest Monchique 16 Nov, Castro-Marim 24 Nov; dev told. Asked decisions for top-ranked p11c-extend card (grant ends 23:59Z today; rec extend)."
+    },
+    {
+      "at": "2026-11-30T08:00Z",
+      "event": "Website v0.1.2515 live: morning place sync (36 + place-sources.json, 0 stopped, no now/), security reproduced & passed, post-review pending. First run 07:38Z caught mid-refresh (11 places no headline) by security before release; rerun shipped. Empty live Alcoutim page from last evening replaced. dev writing a mid-refresh guard for sync-places.mjs (security review). p11c-extend rank 1, not in force."
     }
   ],
   "waiting_on": [
