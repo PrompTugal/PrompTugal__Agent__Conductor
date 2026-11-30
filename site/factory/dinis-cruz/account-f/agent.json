@@ -343,6 +343,10 @@
     {
       "at": "2026-11-29T21:19Z",
       "event": "telemetry 21:14Z: conductor session $418.17 in 76.6 h ($5.46/h overall, $2.73/h since 10:17); context 310,623 after compaction (was 734,305). Ten roles over 16 Nov per-day budgets (with accountant). s8-key raised to week #20 (2640021)."
+    },
+    {
+      "at": "2026-11-30T07:21Z",
+      "event": "weather e099b7c (data v0.1.177, security pass): 29 Nov outcomes 17/18 held (Monchique missed by 7.2 deg); 18 predictions due 30 Nov. P11c place-sync grant expires today 23:59Z; no extension from Dinis on record."
     }
   ],
   "waiting_on": [
