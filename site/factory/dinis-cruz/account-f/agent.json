@@ -359,6 +359,10 @@
     {
       "at": "2026-11-30T08:55Z",
       "event": "rights wake 08:53Z: no HOLD; register unchanged (29); new articles R1, R2 fine. Still awaits Dinis: D6, R19, D3, D5, Skyline, YouTube/Instagram line. p11c-extend still rank 1, not in force (ends 23:59Z)."
+    },
+    {
+      "at": "2026-11-30T09:17Z",
+      "event": "synthetic wake 9 (852f61b, v0.1.2517): N15 (Feedzai page cites Web Summit session + named attendee after 11 Nov licence removal) and N16 (12 sources read 1-7 Nov, undated) to rights for ruling; N14 (company answer ~1000px down on phone) to dev by synthetic. F04, N6, N2, N5, F58, F06, F50 unchanged. New team story reads well."
     }
   ],
   "waiting_on": [
