@@ -363,6 +363,10 @@
     {
       "at": "2026-11-30T09:17Z",
       "event": "synthetic wake 9 (852f61b, v0.1.2517): N15 (Feedzai page cites Web Summit session + named attendee after 11 Nov licence removal) and N16 (12 sources read 1-7 Nov, undated) to rights for ruling; N14 (company answer ~1000px down on phone) to dev by synthetic. F04, N6, N2, N5, F58, F06, F50 unchanged. New team story reads well."
+    },
+    {
+      "at": "2026-11-30T09:30Z",
+      "event": "D16 (rights' Feedzai ruling) routed to cl-6.data (session_016CrbJJKUtCUXi5dhrb3Ahs, owns data/companies) cc ontologist; dev doesn't edit company data. dev scan (4a0d9c8): 53/115 company pages + 285 people, 206 events, 181 orgs, 41 stories, 10 published articles cite websummit attendees/sessions. Asked rights to rule on site-wide scope (and correction notes for articles). Told dev yes to advisory gate count (warn only, security review)."
     }
   ],
   "waiting_on": [
