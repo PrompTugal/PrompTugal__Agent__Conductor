@@ -371,6 +371,10 @@
     {
       "at": "2026-11-30T09:32Z",
       "event": "abp lookup (v1.7.18): Website data/** write = cl-6.ontologist (session_016CrbJKcMRN3j2H1qSP6eGy); no role holds feedzai.com read; no general desks/ grant. D16 items 1-4 sent to ontologist (cite rights' 30 Nov leadership read; data's patch draft to help). Item 5 (feedzai.com re-read) -> abp to word P21-style proposal for Dinis via decisions. Websummit wide clean-up falls to ontologist pending rights' scope ruling."
+    },
+    {
+      "at": "2026-11-30T09:36Z",
+      "event": "rights D17: D16 applies site-wide under Dinis's 11 Nov rule (board/guidance/2026-11-11-only-websummit-sourced-comes-off.md); 10 published articles get dated correction notes + re-signed twins; data cleaned in place, derived copies rebuilt. Rights notes 11 Nov removal missed 53 company pages + ~700 files; rights self-reported 3 machine requests to websummit.com today (logged). data's Feedzai patch 16026d1 to ontologist; companies.mjs:70 line to dev; login-wall check to security; abp asked who writes published articles."
     }
   ],
   "waiting_on": [
