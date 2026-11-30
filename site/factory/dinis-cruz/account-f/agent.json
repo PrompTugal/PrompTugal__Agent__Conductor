@@ -347,6 +347,10 @@
     {
       "at": "2026-11-30T07:21Z",
       "event": "weather e099b7c (data v0.1.177, security pass): 29 Nov outcomes 17/18 held (Monchique missed by 7.2 deg); 18 predictions due 30 Nov. P11c place-sync grant expires today 23:59Z; no extension from Dinis on record."
+    },
+    {
+      "at": "2026-11-30T07:40Z",
+      "event": "places morning 30 Nov: 36 homes refreshed (8 dated 30 Nov), stalest Monchique 16 Nov, Castro-Marim 24 Nov; dev told. Asked decisions for top-ranked p11c-extend card (grant ends 23:59Z today; rec extend)."
     }
   ],
   "waiting_on": [
