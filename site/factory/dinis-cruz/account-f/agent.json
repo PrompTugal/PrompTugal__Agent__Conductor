@@ -395,6 +395,10 @@
     {
       "at": "2026-11-30T09:44Z",
       "event": "ontologist Feedzai D16 patch 9dedc69 (1 company, 5 files; attending optional in schema) -> security pre-review. Blocker: people/events/orgs derived from desks/programme/agenda.json by derive.mjs; options A (derive skips websummit-only) / B (programme cleans agenda) -> dev + cl-6.programme (session_016CrbJLwnkTq2kxfioHp6py) to agree; conductor suggested both. CTO from rights' 30 Nov read passed to ontologist; category/country pending P25. correspondent brazil-1.json redaction 3ac9448 with security; desk notes clean-before-publish; history copies + agenda.json served? -> rights."
+    },
+    {
+      "at": "2026-11-30T09:47Z",
+      "event": "Derive A/B settled as A: programme cites Dinis's 11 Nov rule (agenda.json frozen; build keeps WS-only out of served output). Ontologist changes derive.mjs, dev checks features + releases, security before/after. rights D21: history copies redaction -> Dinis with P22 (decisions card); agenda.json served only if data/events feeds served output (dev to confirm). security: brazil-1 redaction go; slug question + login-gate correction -> rights."
     }
   ],
   "waiting_on": [
