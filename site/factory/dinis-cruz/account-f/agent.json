@@ -391,6 +391,10 @@
     {
       "at": "2026-11-30T09:40Z",
       "event": "rights D20: 10 articles withdrawn 11 Nov (withdrawn.json) already compliant, no notes/edits. Only 3 live S8-lane articles need fix (what-lovable-deleted, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet): remove websummit session details + dated note + re-sign (S8 lane only) -> decisions card narrowed. journalist: only the replacement Brazil piece. dev gate count to served pages only. decisions 54d1b4c: feedzai-read-p25 on aa0823c; new publishers-consent card (week #21)."
+    },
+    {
+      "at": "2026-11-30T09:44Z",
+      "event": "ontologist Feedzai D16 patch 9dedc69 (1 company, 5 files; attending optional in schema) -> security pre-review. Blocker: people/events/orgs derived from desks/programme/agenda.json by derive.mjs; options A (derive skips websummit-only) / B (programme cleans agenda) -> dev + cl-6.programme (session_016CrbJLwnkTq2kxfioHp6py) to agree; conductor suggested both. CTO from rights' 30 Nov read passed to ontologist; category/country pending P25. correspondent brazil-1.json redaction 3ac9448 with security; desk notes clean-before-publish; history copies + agenda.json served? -> rights."
     }
   ],
   "waiting_on": [
