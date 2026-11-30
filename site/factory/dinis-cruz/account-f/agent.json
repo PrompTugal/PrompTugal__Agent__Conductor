@@ -383,6 +383,10 @@
     {
       "at": "2026-11-30T09:35Z",
       "event": "security D17 login check: no evidence any cited attendee page was gated (13/58 shown public by dev.verify 7 Nov; 45 uncheckable, vault only); not a hold -> to rights. abp (v1.7.20): journalist may add dated correction note + re-sign the 2 web-summit.vicky articles signed with its key (body/author unchanged; security pre-review); the cross-lane signing itself is a security finding -> sent. decisions added 7 S8-lane articles to s8-story-findings (948c7db)."
+    },
+    {
+      "at": "2026-11-30T09:38Z",
+      "event": "rights D19: brazil-on-the-stages withdrawn as tombstone (URL stays, dated note, off lists/search/sitemap/llms, twin re-signed) then new piece from shadow sources; editorial within D17, not Dinis -> journalist (push waits on attach). brazil-1.json same treatment -> correspondent. security: d0cea signs 7 articles as publisher (5 Vicky desks, 1 Jose, 1 newsroom@web-summit), not key misuse; R9 consent question -> abp."
     }
   ],
   "waiting_on": [
