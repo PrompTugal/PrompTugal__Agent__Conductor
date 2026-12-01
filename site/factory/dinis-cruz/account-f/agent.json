@@ -415,6 +415,10 @@
     {
       "at": "2026-12-01T00:46Z",
       "event": "security 00:40Z review (203 commits, no hold): S8 widened - shared key also signs as observability@PrompTugal.dinis (53d236c95, 1247446ad, bbb72fdec), +22 Vicky, +1 c.sgit -> observability asked to publish current key; s8-key card updated. S20 (low): data.d@AgentiCCells.dinis unpublished key on News__Data data-d/pending -> maestro. Told security social needs no website key."
+    },
+    {
+      "at": "2026-12-01T00:48Z",
+      "event": "S8 observability commits are NOT cl-6.observability's: trailers name session_018yvwtNX1LDpfgHYSUMvVnv (older observability session still committing to website). cl-6.observability's own key published 26 Nov (SHA256:/Q5bkG..., 9a4d6b07). Two-sessions case -> maestro to decide role holder, stop + seal the other; observability holds board/keys.json push; security told to correct finding."
     }
   ],
   "waiting_on": [
