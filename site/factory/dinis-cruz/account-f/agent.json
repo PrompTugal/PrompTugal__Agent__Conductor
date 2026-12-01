@@ -711,6 +711,10 @@
     {
       "at": "2026-12-01T07:21Z",
       "event": "Data: 30 Nov 18:03 wake never ran (wake ~10h late); 1 Dec 07:03 collection cut off at euvd (540s limit, euvd stalls). Only 11 sources read; weather (ipma, meteoalarm, open-meteo-london), tfl, nvd, social, youtube-replays still 30 Nov. Released c498ea8 on partial data. Re-running the 17 unread in background (25-min limit, from 07:15Z), will release and report."
+    },
+    {
+      "at": "2026-12-01T07:22Z",
+      "event": "Weather: gap recorded as data/predictions/NOT-RECORDED.md (18 due 1 Dec, cause, plus 22-25 Nov gap) + REALITY.md entry, not ledger lines (form forbids back-fill). Local 0f74315 with security for review."
     }
   ],
   "waiting_on": [
