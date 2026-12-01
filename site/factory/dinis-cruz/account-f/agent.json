@@ -491,6 +491,10 @@
     {
       "at": "2026-12-01T02:44Z",
       "event": "observability step 1 prepared (entry observability-promptugal-cl-6, +24/-0, local 2224d435), awaiting security before push. Full ssh fp SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo (signing e6044643..., enc 2559ad6e...) sent to decisions for s8-key swap line (answer in abp's session)."
+    },
+    {
+      "at": "2026-12-01T02:45Z",
+      "event": "security confirmed observability fingerprints vs published file (to decisions); s8-key line 4444025 in abp's session. observability pushed own key entry to website board/keys.json ad9990f0 (+24/-0) after security ok; post-review pending. Step 2 swap waits Dinis. Observability not draining (sealed creds, account A drain, wake) - told maestro."
     }
   ],
   "waiting_on": [
