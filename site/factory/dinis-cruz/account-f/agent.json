@@ -435,6 +435,10 @@
     {
       "at": "2026-12-01T01:01Z",
       "event": "security PASS on option A (ontologist 16f54b8, sha 218df7a9, applies 7bfa7f3e4; derive re-run 72 written/605 removed, byte-identical; Feedzai org page gone). Remaining: 62 derived files with WS links (companies batch after dev guard); data/stories/S9-websummit (12 Nov copy) still names 4 removed ids -> ontologist to check served/retire. dev to check features + release."
+    },
+    {
+      "at": "2026-12-01T01:03Z",
+      "event": "dev correction: /organisations/feedzai/ not served (on 12 Nov inventory, deploy-excluded). Live served WS citations far above rights' 5: 473 served files (api 207, companies 104, data 63, desks 54, orgs 20, board 18, articles 6, design 1). dev building ratchet gate (baseline 473, fail on new/increased, only lowers) for security. Sent to rights; asked how served desks/board files are handled; asked dev for desks/board breakdown."
     }
   ],
   "waiting_on": [
