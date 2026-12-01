@@ -875,6 +875,10 @@
     {
       "at": "2026-12-01T21:04Z",
       "event": "#40/#41 now cite record 2026-12-01__cells-homepage-video-start; security re-passing. Security's conditions relayed to cl-6.homepage and cl-6.video: seed aae2660 not pushed until security reads it; maintainer = cl-6.conductor; pages.yml dropped or inert; key commit first and alone (no push gate). Dinis's 'why can't the team merge' answered by conductor directly."
+    },
+    {
+      "at": "2026-12-01T21:04Z",
+      "event": "Security (Agent__Security 624a308): IaC #40/#41 PASS (395ea92). Cell-template seed aae2660 NOT YET: (a) signers trust root is SovereignWebsite keys and 'Owner override:' bypasses it without signers-pin.json; (b) release.yml tag-name injection into node -p, so a crafted tag runs code with contents:write; (c) vault read_keys in a public releases/<tag>.json. Low: actions not SHA-pinned. Sent to infra for a fixed PrompTugal copy; homepage and video leads told to hold the seed (key-only commit allowed)."
     }
   ],
   "waiting_on": [
