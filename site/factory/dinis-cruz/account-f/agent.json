@@ -955,6 +955,10 @@
     {
       "at": "2026-12-01T21:25Z",
       "event": "Security pre-check passes 417a3c8 (signed with my key, hashes match, no secrets). Correction: the .sig form is 'twin-without-version-or-builder/2' (the current FORM in signed-form.cjs), not '/1' as my earlier timeline and messages said; validate.js verifies it."
+    },
+    {
+      "at": "2026-12-01T21:31Z",
+      "event": "Security post-review: key reverts pass (website 38a54ee01, 32b68520e, fe213ee97 by dev; live in v0.1.2580); keys.json restored to its state before 032f63cd8; higgsfield folder removed. HOLD narrowed to shared-key (S8) commits under cl-6 names only; it lifts when the shared key stops reaching new sessions (Dinis or the environment provisioner)."
     }
   ],
   "waiting_on": [
