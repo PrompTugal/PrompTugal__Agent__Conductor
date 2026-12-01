@@ -595,6 +595,10 @@
     {
       "at": "2026-12-01T03:48Z",
       "event": "ontologist D25 batch 3 wikipedia LIVE 2d3f405e2 (security first): 0/2107 served pages cite WS attendee/session. Open: places 67a2582 with security; 71 story copies (Dinis ws-copies). Library: no live pointer to organisations/microsoft (f318564); only in history snapshot (withdrawn 12 Nov), left unedited."
+    },
+    {
+      "at": "2026-12-01T03:50Z",
+      "event": "ontologist D25 data all LIVE (places 1873d7d76, v0.1.2538). Ratchet: 60 served files still cite WS (articles 30/89 cit journalist-Dinis, api/v1/articles 16/65, newsroom 8/25 dev, investors 4/4 dev applying, summit 2/4 Dinis one-off). dev asked to lower baseline (32 lines). Remaining ontologist: 71 copies (ws-copies), Feedzai CTO line + P25 marker patch."
     }
   ],
   "waiting_on": [
