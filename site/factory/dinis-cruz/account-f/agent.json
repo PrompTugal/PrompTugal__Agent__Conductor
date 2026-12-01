@@ -715,6 +715,10 @@
     {
       "at": "2026-12-01T07:22Z",
       "event": "Weather: gap recorded as data/predictions/NOT-RECORDED.md (18 due 1 Dec, cause, plus 22-25 Nov gap) + REALITY.md entry, not ledger lines (form forbids back-fill). Local 0f74315 with security for review."
+    },
+    {
+      "at": "2026-12-01T07:23Z",
+      "event": "Maestro: data's trigger fired on time (SUCCEEDED); lateness was the account at its weekly limit from ~12:00Z 30 Nov, workers restarting, wakes queued. All agents woken ~12:00-00:00Z 30 Nov affected (maestro's 13 wakes arrived together 23:55Z). Weekly limit resets 3 Dec 07:00Z; schedules unchanged; data is re-running missed sources now."
     }
   ],
   "waiting_on": [
