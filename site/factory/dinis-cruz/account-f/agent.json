@@ -831,6 +831,10 @@
     {
       "at": "2026-12-01T18:18Z",
       "event": "Security ruled option (a): exempt nvd-cve/euvd product and vendor name fields (exact paths) from the wording check only; secret/contact checks still apply; same in validate.mjs and streaming.mjs, with test, patch to security first. Data told."
+    },
+    {
+      "at": "2026-12-01T18:22Z",
+      "event": "Security pre-review PASS: data's NVD/EUVD product-name exemption patch d8e6067 (Security 450e5e2). Data may release; post-review when live. No hold."
     }
   ],
   "waiting_on": [
