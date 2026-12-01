@@ -767,6 +767,10 @@
     {
       "at": "2026-12-01T08:16Z",
       "event": "Checker: two 30 Nov withdrawals (overwritten files) not in withdrawn.json, so they show in API items as 'Withdrawn' (counted in 110); no old text exposed. Sent to dev to add to withdrawn.json via security. S91 clean; no HOLD."
+    },
+    {
+      "at": "2026-12-01T08:33Z",
+      "event": "Dev: withdrawals R1+R2 added to withdrawn.json with per-article notice 'Withdrawn on 30 November 2026.' (optional schema property); items 110->108; patch 22852e54 with security. Tell checker once live."
     }
   ],
   "waiting_on": [
