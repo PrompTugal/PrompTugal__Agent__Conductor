@@ -495,6 +495,10 @@
     {
       "at": "2026-12-01T02:45Z",
       "event": "security confirmed observability fingerprints vs published file (to decisions); s8-key line 4444025 in abp's session. observability pushed own key entry to website board/keys.json ad9990f0 (+24/-0) after security ok; post-review pending. Step 2 swap waits Dinis. Observability not draining (sealed creds, account A drain, wake) - told maestro."
+    },
+    {
+      "at": "2026-12-01T02:49Z",
+      "event": "ontologist companies batch on dev 415a2968f (v0.1.2534, gate OK 2,494 pages): count 2/2,106 served pages cite WS attendee/session (6 citations; orgs eco, tvi), from 55. Company pages at zero ahead of 3 Dec 01:00Z deadline. Ratchet baseline 447->100. Security asked for post-review. Next: eco/tvi + web-summit/network.json + 41 stories. Dinis asked about site/data refresh: answered (website releasing v0.1.2534; weather daily ~07Z normal; places frozen since P11c lapse; London never synced)."
     }
   ],
   "waiting_on": [
