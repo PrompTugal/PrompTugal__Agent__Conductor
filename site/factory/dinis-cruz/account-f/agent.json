@@ -735,6 +735,10 @@
     {
       "at": "2026-12-01T07:29Z",
       "event": "Security post-review PASS: data 6b6a349 and a258a1a (signed, no new host/credentials). Data to send collector changes as patches before release."
+    },
+    {
+      "at": "2026-12-01T07:32Z",
+      "event": "Civic v0.1.98 live (264ae18, CI green): London copy from data feed 1 Dec 07:04Z (25 notices), security-reviewed. Stale: IMPIC files 29 Nov; 7 of 16 council sites unread. Waiting on decisions (history/**, board/team/civic/**) and Dinis (plates-in-history)."
     }
   ],
   "waiting_on": [
