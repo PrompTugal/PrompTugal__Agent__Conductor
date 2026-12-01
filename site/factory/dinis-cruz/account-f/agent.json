@@ -411,6 +411,10 @@
     {
       "at": "2026-12-01T00:44Z",
       "event": "maestro: drop cl-6.social website key entry (drafts in own home only; key stays in site/keys/cl-6.social.json). Security asked to read record 63d32cc and report to abp. Nothing to route."
+    },
+    {
+      "at": "2026-12-01T00:46Z",
+      "event": "security 00:40Z review (203 commits, no hold): S8 widened - shared key also signs as observability@PrompTugal.dinis (53d236c95, 1247446ad, bbb72fdec), +22 Vicky, +1 c.sgit -> observability asked to publish current key; s8-key card updated. S20 (low): data.d@AgentiCCells.dinis unpublished key on News__Data data-d/pending -> maestro. Told security social needs no website key."
     }
   ],
   "waiting_on": [
