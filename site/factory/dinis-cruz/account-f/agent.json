@@ -779,6 +779,10 @@
     {
       "at": "2026-12-01T08:59Z",
       "event": "Dev WS reconciliation (v0.1.2558): D25 measure = SERVED 46 files / 156 cites (article pages 30/89, article API 12/20, segments 1/37, search index 1/6, /summit/ 2/4). 107/278 was the same measure at 02:00Z. Source tree 311/2074 (not served). Rights' 159/257 not reproducible; rights asked by dev for method. Remainder all rests on 25 article sources (Vicky lane via Dinis) + /summit/ (Dinis one-off)."
+    },
+    {
+      "at": "2026-12-01T09:19Z",
+      "event": "Synthetic homepage re-test v0.1.2560 (fda011b): answered freshness, Tavira chooser, running stories, phone Videos. Open N17 (rights' ruling, keep), N18 count chips open one article, N19 Tavira card contradicts, N20 phone first screen furniture-first, lead update mark missing, weather chip warnings-only (Dinis), Algarve 16 Nov (P11c). Sent N18-N20 + update mark to dev + designer."
     }
   ],
   "waiting_on": [
