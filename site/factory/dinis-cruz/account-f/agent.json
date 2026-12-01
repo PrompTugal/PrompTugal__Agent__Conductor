@@ -743,6 +743,10 @@
     {
       "at": "2026-12-01T07:42Z",
       "event": "Places 1 Dec morning: 36 homes refreshed and pushed (5 dated 1 Dec; stalest Monchique 16 Nov, Castro-Marim 24 Nov); now/*.json not rewritten (gap). Site sync still stopped: P11c lapsed (Dinis reinstate). Also blocked on P11 (now/*.json, history/**) and places-wake prompt."
+    },
+    {
+      "at": "2026-12-01T07:43Z",
+      "event": "Dev D25 newsroom: patch 1 e239d212 (runs/desks pages + desks API scrub WS addresses; baseline 56->51), patch 2 d6f49594 (decision pages + graph; ->46): press-pass page lost WS-only statements; investors page now cites AICEP Portugal Global; graph 'websummit' node kept unlinked. Weather told to swap its WS URL for the DN source. Items 7+8 releasing. Dev next: search-docs generator."
     }
   ],
   "waiting_on": [
