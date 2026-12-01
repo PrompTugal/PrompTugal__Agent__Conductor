@@ -815,6 +815,10 @@
     {
       "at": "2026-12-01T11:28Z",
       "event": "Dev: live home HTML stale at v0.1.2568 (old Weather chip, no fe-wi/fe-upd/aria-label) while CSS is new and a clean build of 2435cc27d is correct. Sent to infra to check the 2568 deploy upload / edge cache."
+    },
+    {
+      "at": "2026-12-01T11:29Z",
+      "event": "Infra: home no longer stale (11:27:51Z serves HTML of 11:25:46 with fe-wi, fe-upd, aria-label). Cause: Pages max-age=600 can hold the old HTML up to 10 min after a deploy. Closed."
     }
   ],
   "waiting_on": [
