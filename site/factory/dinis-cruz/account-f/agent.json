@@ -971,6 +971,10 @@
     {
       "at": "2026-12-01T21:38Z",
       "event": "Security: events' key branch 9d28154 and R19 0169741b still pass. Question for Dinis under R7: who opens the key PR in News__Events (Dinis himself, or cl-6.infra at his word). abp asked too."
+    },
+    {
+      "at": "2026-12-01T21:38Z",
+      "event": "abp policy v1.7.32: key_branch text for events and 7 other roles fixed to name their own repo; the agent does not open PRs. Events' key PR is route 1 only: Dinis's line \"yes to cl-6.events opening one key PR from key/cl-6.events to dev in PrompTugal__News__Events\" (in abp's session or recorded by decisions), or a person opens it. Relayed to events; put to Dinis."
     }
   ],
   "waiting_on": [
