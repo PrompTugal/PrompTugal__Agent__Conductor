@@ -571,6 +571,10 @@
     {
       "at": "2026-12-01T03:29Z",
       "event": "abp ruling (b): ws-citations-baseline.json stays dev's; owners don't write it; 415a2968f logged as gap (followed my instruction), stands. If dev can't keep pace, put (a) to Dinis. dev storm patch 80794984 with security (stacked on v4b): lead + WS status + 4 lines dropped, baseline 107->105; DN lead restore pending URL -> weather asked to send dev the DN URL."
+    },
+    {
+      "at": "2026-12-01T03:31Z",
+      "event": "rights: 3 wikipedia files kept with all WS addresses stripped (ontologist). decisions ws-copies-delete now rank 7.5 (71 files; 8 Dec needs Dinis). weather sent dev DN URL for storm lead (Day 2 cancelled, 10 Nov 19:45). content/summit/index.md (D25) has no writer (dev won't edit content/**, correspondent R6) -> abp asked for one-off or Dinis line; correspondent holds sources."
     }
   ],
   "waiting_on": [
