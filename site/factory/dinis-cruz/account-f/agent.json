@@ -891,6 +891,10 @@
     {
       "at": "2026-12-01T21:07Z",
       "event": "cl-6.infra made a PrompTugal-side cell seed (PrompTugal__Agent__Infrastructure 124b6fd, site/factory/dinis-cruz/account-f/seed/cell-template/ with README); with cl-6.security. Leads hold; after the pass, the order is the key commit, then the seed commit with signers-pin.json (four .github files copied byte for byte)."
+    },
+    {
+      "at": "2026-12-01T21:08Z",
+      "event": "Security passed the PrompTugal cell seed (Agent__Infrastructure 124b6fd), which replaces aae2660. Leads cleared to seed after IaC merges: key commit, then seed commit with signers-pin.json. Residual: in-repo checks can be rewritten under the shared identity; releases are draft-only and .github/ is flagged at each wake. SovereignWebsite routing is with cl-6.maestro."
     }
   ],
   "waiting_on": [
