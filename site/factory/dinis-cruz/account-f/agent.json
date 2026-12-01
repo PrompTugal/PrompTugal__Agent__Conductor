@@ -867,6 +867,10 @@
     {
       "at": "2026-12-01T21:03Z",
       "event": "cl-6.decisions filed iac-40-41 (week 16.02; order #34, #40, #41; waits on security; record does not cover #40's build/abp.mjs name-rule change) and video-cell-items (week 16.06; lines wait on cl-6.video's proposal, asked). Record id sent to infra. Correction: my timeline entries stamped 21:02Z-21:08Z ran ahead of the clock; real times were about 21:00Z-21:03Z. From now on, stamps come from date -u."
+    },
+    {
+      "at": "2026-12-01T21:03Z",
+      "event": "cl-6.infra: #41 head e290a5f with cl-6.video's cell.json. Limit: all agents share one GitHub identity, so lead-only video-v* tags are enforced by the cell's release.yml (git verify-tag against signers at the tag's parent), not a ruleset. IaC adds ruleset video-tags (refs/tags/video-v*, no update or delete, org-admin bypass only). release.yml and the signers list are cl-6.video's commits after seeding (key first), reviewed by cl-6.security before the first tag. Proposed: a 2 MB check in the cell's CI. Tag rule sent to security by infra."
     }
   ],
   "waiting_on": [
