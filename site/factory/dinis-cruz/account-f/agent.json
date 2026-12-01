@@ -467,6 +467,10 @@
     {
       "at": "2026-12-01T02:12Z",
       "event": "dev widened WS citation rule to whole host (websummit.com/.net + subdomains, any path, except bare /schedule; lookalikes tested). Clean-build recount: old pattern 447->10, whole-host 107 served files / 284 citations (api 49, articles 30, events 8, investors 4, newsroom 8, places 4, storm 2, summit 2); extra 97 mostly /blog/ /essentials/. Baseline = 107, ceiling only. Re-serve handled by text. Order with security: ratchet v2 9df43c37, quick stop v3 1e4da14c. Asked rights: does rule reach non-attendee pages; allowed bare paths; 8 Dec scope."
+    },
+    {
+      "at": "2026-12-01T02:14Z",
+      "event": "rights D25 (Addendum 6): rule reaches all WS paths (licence reason, not personal data); narrowing is Dinis's call. Pointer allowlist: /schedule, /tickets, /terms-and-conditions, /privacy-policy, home. Cite-or-remove: other public source -> cite it only; WS sole source -> fact out (and empty entity); quoted WS text out. 8 Dec 01:00Z covers 77 non-article files; 30 article files stay with Dinis via Vicky lane. Routed: dev (allowlist + recount + owner list for 77), decisions (info + s8-story-findings scope addendum with whole-host/attendee-only option)."
     }
   ],
   "waiting_on": [
