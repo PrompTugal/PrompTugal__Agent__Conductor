@@ -523,6 +523,10 @@
     {
       "at": "2026-12-01T02:58Z",
       "event": "decisions: videos-hosting at week 16.1 (one-way; lines a/b/c, rec a). rights own-video ruling c0d58e3 CONDITIONAL: own video re-hostable if rights to every element; needs original master, maker, per-element licences, synthetic labels, consent; Instagram in-app music = Instagram-only (blocks file); Instagram terms need a person/Dinis -> card instagram-terms-own-video asked of decisions."
+    },
+    {
+      "at": "2026-12-01T03:00Z",
+      "event": "infra IaC #39 (media repo, head 25c919a) with security, merge after #34 by Dinis. Domain media.agent.promptugal.news (abp policy); shorter name needs Dinis widen. Limits verified on docs.github.com. Pages sends ACAO * -> conflict with security's 'not *' condition; asked security to rule. decisions given pr_url + domain line."
     }
   ],
   "waiting_on": [
