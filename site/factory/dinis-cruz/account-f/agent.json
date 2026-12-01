@@ -483,6 +483,10 @@
     {
       "at": "2026-12-01T02:42Z",
       "event": "S8 observability part IN FORCE: Dinis 02:39:01Z in maestro's session, event c3f85b9f, \"yes cl-6 should contain the observability for all PrompTugal sites\"; decisions record 638e87c. cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) holds observability@PrompTugal.dinis for all sites. Sent: abp apply + keys.json swap; observability hold until abp, then security before/after push; security update finding. Open with Dinis: retire shared key 32dP45eS..., stop session_018yvwt."
+    },
+    {
+      "at": "2026-12-01T02:43Z",
+      "event": "abp recorded S8 observability (771550b, policy v1.7.28; no grant change). Key swap = key trust, needs Dinis's own words. Step 1: observability adds own key as new board/keys.json entry (own commit, security before/after) - sent. Step 2: replace shared-key entry via dev key-change path after security + Dinis line (to decisions once full fingerprint known). Asked observability for full fingerprint."
     }
   ],
   "waiting_on": [
