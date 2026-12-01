@@ -423,6 +423,10 @@
     {
       "at": "2026-12-01T00:50Z",
       "event": "dev D21 answer (v0.1.2518): 12 features read data/events/people/orgs; 11 Nov filter ON (websummit-only.json) drops 285 people/214 events etc. before serving; gap = static list, new derive output unfiltered. Option A must change derive.mjs + event->person refs together. dev to build companies.mjs guard (no WS reads, no WS sources) as own patch for security. Passed to rights. dev ran no sync after P11c lapse."
+    },
+    {
+      "at": "2026-12-01T00:53Z",
+      "event": "Feedzai D16 on website dev (fce6cc661 + derived 829fb9c33), version pending CI; batch 1 company. Category/country pending P25 (no other source). Option A drafted: 603 derived files go (214 events, 230 people, 159 orgs); fixing 12 gate refs; to security before release. Rights D23: wants failing gate on served WS links -> dev with allowlist suggestion; cloudflare page added to ontologist batch."
     }
   ],
   "waiting_on": [
