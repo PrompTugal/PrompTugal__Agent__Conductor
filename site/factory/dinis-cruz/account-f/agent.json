@@ -959,6 +959,10 @@
     {
       "at": "2026-12-01T21:31Z",
       "event": "Security post-review: key reverts pass (website 38a54ee01, 32b68520e, fe213ee97 by dev; live in v0.1.2580); keys.json restored to its state before 032f63cd8; higgsfield folder removed. HOLD narrowed to shared-key (S8) commits under cl-6 names only; it lifts when the shared key stops reaching new sessions (Dinis or the environment provisioner)."
+    },
+    {
+      "at": "2026-12-01T21:36Z",
+      "event": "Security: IaC #34-#42 merged at Dinis's word to infra (21:29:29Z, verified at source). Events' R19 refresh and key PR unblocked, sent to security. #43 (London sites) code passes; the sites go on only after each repo's seed lands and security post-reviews it. Homepage and video told: key commit, seed from 124b6fd, then security post-review."
     }
   ],
   "waiting_on": [
