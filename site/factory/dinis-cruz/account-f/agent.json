@@ -519,6 +519,10 @@
     {
       "at": "2026-12-01T02:57Z",
       "event": "videos native player draft with security (home 74caf41; preload none, VTT required, relative only, no 3rd party; not wired, no CSP change, no files). Told videos: media.promptugal.news option would need that one origin in player + CSP; note only, wait for Dinis."
+    },
+    {
+      "at": "2026-12-01T02:58Z",
+      "event": "decisions: videos-hosting at week 16.1 (one-way; lines a/b/c, rec a). rights own-video ruling c0d58e3 CONDITIONAL: own video re-hostable if rights to every element; needs original master, maker, per-element licences, synthetic labels, consent; Instagram in-app music = Instagram-only (blocks file); Instagram terms need a person/Dinis -> card instagram-terms-own-video asked of decisions."
     }
   ],
   "waiting_on": [
