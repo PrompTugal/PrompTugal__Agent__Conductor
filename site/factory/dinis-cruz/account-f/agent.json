@@ -871,6 +871,10 @@
     {
       "at": "2026-12-01T21:03Z",
       "event": "cl-6.infra: #41 head e290a5f with cl-6.video's cell.json. Limit: all agents share one GitHub identity, so lead-only video-v* tags are enforced by the cell's release.yml (git verify-tag against signers at the tag's parent), not a ruleset. IaC adds ruleset video-tags (refs/tags/video-v*, no update or delete, org-admin bypass only). release.yml and the signers list are cl-6.video's commits after seeding (key first), reviewed by cl-6.security before the first tag. Proposed: a 2 MB check in the cell's CI. Tag rule sent to security by infra."
+    },
+    {
+      "at": "2026-12-01T21:04Z",
+      "event": "#40/#41 now cite record 2026-12-01__cells-homepage-video-start; security re-passing. Security's conditions relayed to cl-6.homepage and cl-6.video: seed aae2660 not pushed until security reads it; maintainer = cl-6.conductor; pages.yml dropped or inert; key commit first and alone (no push gate). Dinis's 'why can't the team merge' answered by conductor directly."
     }
   ],
   "waiting_on": [
