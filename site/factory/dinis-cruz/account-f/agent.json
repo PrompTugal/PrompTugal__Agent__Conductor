@@ -1019,6 +1019,10 @@
     {
       "at": "2026-12-01T22:10Z",
       "event": "Reminder fired (trig_01LjuPkoQxaYtr7mkZUsPX53): asked cl-6.data to read open-meteo-london now that its 429 wait has ended. Next reminder 06:30Z."
+    },
+    {
+      "at": "2026-12-01T22:11Z",
+      "event": "Data: open-meteo-london read at 22:11:05Z (200), released as News__Data 29e5f2f. All London feeds have been read today. Morning read at 06:30Z."
     }
   ],
   "waiting_on": [
