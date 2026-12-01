@@ -795,6 +795,10 @@
     {
       "at": "2026-12-01T09:35Z",
       "event": "Investors: D25 verified on website dev; all four competition files match its 653a882 patch hashes, no websummit link left (bb4d146). Nothing more from investors."
+    },
+    {
+      "at": "2026-12-01T09:52Z",
+      "event": "Security wake review 09:47Z (2bd5a2d): 495 commits, all signatures good except S8 (2 more curator@vicky commits on shared key 32dP45eS: 2c72286a6, 740d59ce6, content clean). No secrets, no hold. Dinis: S8, S17, S19, IaC #34-#38, video hosting, preview image, civic plates."
     }
   ],
   "waiting_on": [
