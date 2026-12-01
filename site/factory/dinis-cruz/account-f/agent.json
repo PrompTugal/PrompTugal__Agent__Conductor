@@ -931,6 +931,10 @@
     {
       "at": "2026-12-01T21:19Z",
       "event": "Journalist: the four articles are authored by conductor@PrompTugal.dinis; it cannot push to the website (403, needs Dinis's attach); its wakes did not fail on Opus (correcting maestro's note). It suggested I re-sign; declined (routing only). Asked abp to rule the journalist signs as publisher (R9 pattern). Dev: revert patch for both key entries is with security (Agent__Dev dcc8eb3, review/2026-12-01-revert-video-and-higgsfield-keys.patch, dd52eaa7; board/keys.json -45 only). Dev is holding London releases until security answers on the hold's scope."
+    },
+    {
+      "at": "2026-12-01T21:20Z",
+      "event": "Telemetry catch-up (Agent__Telemetry now.md): conductor session $652.20 in 124.6 h ($4.88/h over 48 h), context 190,065. Eleven roles over their 16 Nov per-day budgets (flagged to accountant). 75 sessions, 11 running. It missed 3 readings."
     }
   ],
   "waiting_on": [
@@ -1185,7 +1189,8 @@
     "place.london": "session_016CrbJKifSCoGBhUJDMMjpN (only it edits London, Dinis 26 Nov)",
     "devops": "session_016CrbJK7qgEKhvrRXNs9wCo (wakes 08:07 Lisbon, trig_01JkWz1fjbLfzWDfNwoh3CxH)",
     "data.london": "session_016CrbJMrN6VztFm2YVXmp3b",
-    "journalist": "session_016CrbJNYGCQ9RLyq8e7aVU7 (wakes 07:57, 18:57 Lisbon, trig_01ViGgyUxAJcR6QuyyjVreh4; last wake failed on Opus limit)"
+    "journalist": "session_016CrbJNYGCQ9RLyq8e7aVU7 (wakes 07:57, 18:57 Lisbon, trig_01ViGgyUxAJcR6QuyyjVreh4; last wake failed on Opus limit)",
+    "telemetry": "session_016CrbJKQ8xgNBKsWaaetm7x"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
