@@ -951,6 +951,10 @@
     {
       "at": "2026-12-01T21:25Z",
       "event": "Security+abp joint rule: both key entries reverted, board/team/cl-6.higgsfield/ removed now (history keeps it), no shared-repo commits by video, homepage or higgsfield until their cells exist and Dinis widens. v0.1.2578 needs no revert release. Dev's patch is being rebuilt after higgsfield's fifth shared-key commit (80d2fba31, 21:16Z, before my stop at 21:18Z). London: place.london's data and strikes page (feeac6e) PASS pre-review (Agent__Security 8631817); homepage told."
+    },
+    {
+      "at": "2026-12-01T21:25Z",
+      "event": "Security pre-check passes 417a3c8 (signed with my key, hashes match, no secrets). Correction: the .sig form is 'twin-without-version-or-builder/2' (the current FORM in signed-form.cjs), not '/1' as my earlier timeline and messages said; validate.js verifies it."
     }
   ],
   "waiting_on": [
