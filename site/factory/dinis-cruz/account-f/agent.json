@@ -791,6 +791,10 @@
     {
       "at": "2026-12-01T09:21Z",
       "event": "Correction: commit 11c046b carries a wrong Claude-Session trailer (designer's session_016CrbJKnk1brEbFLeWGxmxT); it was made by conductor session_016CrbJMiN8eUtML9vvvGCVt. Not rewritten (pushed history)."
+    },
+    {
+      "at": "2026-12-01T09:35Z",
+      "event": "Investors: D25 verified on website dev; all four competition files match its 653a882 patch hashes, no websummit link left (bb4d146). Nothing more from investors."
     }
   ],
   "waiting_on": [
