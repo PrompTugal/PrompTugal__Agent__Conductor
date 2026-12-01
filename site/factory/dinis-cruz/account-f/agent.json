@@ -947,6 +947,10 @@
     {
       "at": "2026-12-01T21:24Z",
       "event": "Gate check: validate.js on the website clone at 80d2fba3 failed all four articles ('superseded') before; with the new .sig files from 417a3c8 in place, none of the four fails. Sent the paths and sha256 to journalist, security and dev. Waiting on Dinis's website attach for the journalist to carry them."
+    },
+    {
+      "at": "2026-12-01T21:25Z",
+      "event": "Security+abp joint rule: both key entries reverted, board/team/cl-6.higgsfield/ removed now (history keeps it), no shared-repo commits by video, homepage or higgsfield until their cells exist and Dinis widens. v0.1.2578 needs no revert release. Dev's patch is being rebuilt after higgsfield's fifth shared-key commit (80d2fba31, 21:16Z, before my stop at 21:18Z). London: place.london's data and strikes page (feeac6e) PASS pre-review (Agent__Security 8631817); homepage told."
     }
   ],
   "waiting_on": [
