@@ -811,6 +811,10 @@
     {
       "at": "2026-12-01T11:07Z",
       "event": "Maestro: trig_01Q8Xsu... is on account C (not found from account 6); only Dinis or maestro.c in its own session can pause it. abp R4 is advice there. Put to Dinis."
+    },
+    {
+      "at": "2026-12-01T11:28Z",
+      "event": "Dev: live home HTML stale at v0.1.2568 (old Weather chip, no fe-wi/fe-upd/aria-label) while CSS is new and a clean build of 2435cc27d is correct. Sent to infra to check the 2568 deploy upload / edge cache."
     }
   ],
   "waiting_on": [
