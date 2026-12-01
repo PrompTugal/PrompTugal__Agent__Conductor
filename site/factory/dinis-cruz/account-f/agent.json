@@ -607,6 +607,10 @@
     {
       "at": "2026-12-01T04:30Z",
       "event": "LIVE homepage: v0.1.2541 item 1 v2 (Withdrawn stubs off home) and v0.1.2542 item 2 (freshness line 'Front page updated ... · Nothing new since 29 Nov', relative times in browser, 'Lead from <date>' when >2d; depends on front-page.json updated set by correspondent). Home 11.2 phone screens. Next: item 3 Signals+weather chip, then 4, 10, 11. Open: /summit (Dinis one-off), investors patch, dev's 8 newsroom files."
+    },
+    {
+      "at": "2026-12-01T04:38Z",
+      "event": "dev homepage item 3 Signals strip with security (43247a63); weather chip value-free (R1: IPMA values only on free /weather/) -> rights asked (free home? non-IPMA source?). Events chip hidden: 0 of 34 events dated >= 1 Dec -> events agent asked for upcoming events."
     }
   ],
   "waiting_on": [
