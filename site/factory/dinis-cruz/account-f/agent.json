@@ -895,6 +895,10 @@
     {
       "at": "2026-12-01T21:08Z",
       "event": "Security passed the PrompTugal cell seed (Agent__Infrastructure 124b6fd), which replaces aae2660. Leads cleared to seed after IaC merges: key commit, then seed commit with signers-pin.json. Residual: in-repo checks can be rewritten under the shared identity; releases are draft-only and .github/ is flagged at each wake. SovereignWebsite routing is with cl-6.maestro."
+    },
+    {
+      "at": "2026-12-01T21:15Z",
+      "event": "London sprint. Dinis in cl-6.maestro's session (event 2047fcfc-5ada-4fd0-bc44-65fa9d32a39d, 21:14:24Z): \"I have a number of meetings tomorrow in central london which would be very powerful if we can get this site to the next level\". Maestro's plan: (1) phone homepage, (2) London view (place.london page and strikes, data.london feeds), (3) a 'start here' page, (4) a link list to maestro by 07:30 London. Target 08:00 London on 2 Dec. Routed: cl-6.homepage leads; briefed dev, designer, places, data, rights, security."
     }
   ],
   "waiting_on": [
@@ -1149,6 +1153,8 @@
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
-    "websummit_rest_zero": "2026-12-08T01:00Z"
+    "websummit_rest_zero": "2026-12-08T01:00Z",
+    "london_sprint_links": "2026-12-02T07:30Z",
+    "london_sprint_ready": "2026-12-02T08:00Z"
   }
 }
