@@ -459,6 +459,10 @@
     {
       "at": "2026-12-01T01:44Z",
       "event": "companies.mjs guard v2 live v0.1.2532 (698ca950c), security passed (post-review pending). Release count: 55/2,102 served pages cite WS attendee/session (companies 52, orgs 3; 148 citations), from 63. Ratchet: security asked 3 edits (baseline lowered post option A, compare vs origin/dev, add websummit.net), dev making them; quick stop rebased. Ontologist cleared to run 52-company batch."
+    },
+    {
+      "at": "2026-12-01T02:01Z",
+      "event": "security: guard v2 = 983fa5f29 (reviewed); 698ca950c push tip; abedb1f70 CI bump v0.1.2532. Ontologist companies batch v2 ready (home 10edb65, 705 files): 115 companies off websummit.com + derive.mjs stops deriving curator WS captures (31 captures, 13 org files). With security; one gate fail (features/graph.mjs: 74 pages lose small graph) with dev. 5 sourceless companies (eversec, nisos, persona, polygraf-ai, whitespace) -> decisions card ws-sourceless-companies (default keep folders unpublished). Next batches: stories 41, orgs 3, places/events. 3 Dec deadline safe if dev check lands today."
     }
   ],
   "waiting_on": [
