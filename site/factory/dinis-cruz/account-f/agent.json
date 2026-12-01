@@ -651,6 +651,10 @@
     {
       "at": "2026-12-01T06:38Z",
       "event": "Data: AgendaLX read with own UA 'PrompTugal.news data collector', robots.txt checked each run (* group only, Content-Signal not modelled), public WP REST route, 2 wakes/day, last read 30 Nov 07:08Z, no training. Not R13. Conductor asked data to skip AgendaLX in today's 07:03 wake as a precaution; rights asked to rule on (a) collection and (b) republication under use=reference."
+    },
+    {
+      "at": "2026-12-01T06:39Z",
+      "event": "Data: HOLD_AGENDALX=true in events-pt collector for 07:03 wake (gap recorded). Last good AgendaLX events stay as stale until ~2 Dec 07:08Z, then drop from latest.json unless rights rules yes; history kept. No extension asked."
     }
   ],
   "waiting_on": [
