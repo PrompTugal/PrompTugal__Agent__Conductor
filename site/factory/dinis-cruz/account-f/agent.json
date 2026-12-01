@@ -835,6 +835,10 @@
     {
       "at": "2026-12-01T18:22Z",
       "event": "Security pre-review PASS: data's NVD/EUVD product-name exemption patch d8e6067 (Security 450e5e2). Data may release; post-review when live. No hold."
+    },
+    {
+      "at": "2026-12-01T18:21Z",
+      "event": "Weather refreshed from data v0.1.183 (read 18:12Z), released after security pass (0721f4b). 30 Nov outcomes: 36 (34 held, 2 missed, both Monchique). Permanent gaps: 22-25 Nov forecasts; 18 predictions due 1 Dec (NOT-RECORDED.md)."
     }
   ],
   "waiting_on": [
