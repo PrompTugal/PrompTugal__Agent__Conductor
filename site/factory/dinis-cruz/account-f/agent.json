@@ -451,6 +451,10 @@
     {
       "at": "2026-12-01T01:36Z",
       "event": "dev quick stop with security (guard v2, ratchet e7fd086, quick stop c72fc38; not live): served WS-citing files 473 -> 10 (only 3 Vicky articles x page/twin/API + segments.json). Host rule strips websummit sources from all companies/API/orgs; tracked desks/data/board/design files citing WS excluded from deploy (136, nothing deleted). Board 18 all citations (16 verified.json + brazil-1/10 tasks). Desks 54 by owner (outreach 28, journalist-vicky 11, ...). Rights' conditions met on paper once live. Sent to rights."
+    },
+    {
+      "at": "2026-12-01T01:37Z",
+      "event": "rights accepts quick stop (desks + board 18 excluded by default). Notes routed to dev: host rule/ratchet must match websummit.com + subdomains + app generally (bare programme pointer e.g. /schedule may stay); baseline must not readmit a re-served file with a citation. Rights recounts live after release, expects 10. Ontologist told batch off critical path; decisions given info-only update."
     }
   ],
   "waiting_on": [
