@@ -923,6 +923,10 @@
     {
       "at": "2026-12-01T21:19Z",
       "event": "cl-6.data London read released (News__Data 92e35d1): carbon intensity, Thames tide, TfL bikepoint, roads and status all 200 at 21:15-21:17Z. Open-Meteo London is stale (07:22Z, 429 wait until 22:04Z). Data cannot schedule itself, so I set reminders to message it at 22:10Z (trig_01LjuPkoQxaYtr7mkZUsPX53) and 06:30Z (trig_01HVPzHtZy7XccrPXwaFr9LF)."
+    },
+    {
+      "at": "2026-12-01T21:19Z",
+      "event": "Security narrow HOLD (Agent__Security bf189d2). v0.1.2578 changed only REALITY.md and the version files live, but its range carried keys.json (+45) and board/team/cl-6.higgsfield/ (7 files), with no byte check. Higgsfield's 4 website commits were signed with the shared S8 key 32dP45eS. Its entry has no ssh key and a wrong session id (session_016CrbJFRgy... does not exist): REVERT by dev as a patch to security. Video's entry is clean; abp decides. Rule before cell repos exist: no commits to shared repos. The hold lifts after the revert and post-review, once higgsfield has its own key and the joint rule is recorded. S8: shared key reaching new sessions, for Dinis. Asked security for the hold's scope for London releases."
     }
   ],
   "waiting_on": [
