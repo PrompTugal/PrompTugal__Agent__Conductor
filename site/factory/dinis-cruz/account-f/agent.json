@@ -879,6 +879,10 @@
     {
       "at": "2026-12-01T21:04Z",
       "event": "Security (Agent__Security 624a308): IaC #40/#41 PASS (395ea92). Cell-template seed aae2660 NOT YET: (a) signers trust root is SovereignWebsite keys and 'Owner override:' bypasses it without signers-pin.json; (b) release.yml tag-name injection into node -p, so a crafted tag runs code with contents:write; (c) vault read_keys in a public releases/<tag>.json. Low: actions not SHA-pinned. Sent to infra for a fixed PrompTugal copy; homepage and video leads told to hold the seed (key-only commit allowed)."
+    },
+    {
+      "at": "2026-12-01T21:05Z",
+      "event": "Security: IaC #40 (1c8b115) and #41 (5d21a29) with video-tags ruleset PASS, ready for Dinis (order #34, #40, #41). Cell-template seed still held (a-c)."
     }
   ],
   "waiting_on": [
