@@ -543,6 +543,10 @@
     {
       "at": "2026-12-01T03:14Z",
       "event": "maestro briefs (Maestro__Claude__6 6644e12 cells-proposal.md): 30 Nov video = Newsreel No.1 by c.newsreel (acct C, SovereignWebsite/AgileCell__Video__Newsreel), 91.4s, portrait v1.0/landscape v1.1, YT bmbcb2HEB2k, IG DgYa6btMnmP, Studio player v1.1; no Release (1 Dec 65d8004: signed video-v<N> tag -> draft, Dinis publishes). Cells: homepage cell (new cl-6.homepage + correspondent, designer, customers, sherpa, synthetic), video cell (new cl-6.video + journalist, weather, data, bulletins, designer, rights, videos, social, c.newsreel). Maestro's interim youtube-nocookie embed conflicts with Dinis's 'own player' -> asked Studio player first + exact Dinis lines + newsreel credits to rights. Designer v2 262c875 build order 1,2,3(weather chip),4 My town,10 phone nav,7 events -> dev. videos schema data/published-videos.json (a2c49d1) -> designer. places D25 sources -> ontologist."
+    },
+    {
+      "at": "2026-12-01T03:16Z",
+      "event": "rights latest_news ruling 8d06f6d: format OK as pointer; none of 87 outlets cleared (terms unread); checking Postal do Algarve, Barlavento, Campeao das Provincias first; contracts = Dinis. Latest stream/town headlines stay off; own signed stories OK. decisions widened ws-copies-delete to +40 ws-* captures. investors D25 patch 653a882 (one 'Web Summit's app' row x4 langs) outside its grant -> dev to apply with baseline + security."
     }
   ],
   "waiting_on": [
