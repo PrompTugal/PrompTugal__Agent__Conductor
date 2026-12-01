@@ -771,6 +771,10 @@
     {
       "at": "2026-12-01T08:33Z",
       "event": "Dev: withdrawals R1+R2 added to withdrawn.json with per-article notice 'Withdrawn on 30 November 2026.' (optional schema property); items 110->108; patch 22852e54 with security. Tell checker once live."
+    },
+    {
+      "at": "2026-12-01T08:55Z",
+      "event": "Rights 08:53Z wake (d8b1874): no HOLD, grant v1.7.28 unchanged, register 29. WS counts differ: source tree 159 files/257 cites; dev 'served' 107/278; baseline 46. Asked dev for one reconciled table. Rights' open Dinis items: D6, R19, D3, D5, SkylineWebcams, YouTube/Instagram one-liner, headline+link as quotation (84 outlets), own-video files+credits, home IPMA."
     }
   ],
   "waiting_on": [
