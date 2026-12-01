@@ -487,6 +487,10 @@
     {
       "at": "2026-12-01T02:43Z",
       "event": "abp recorded S8 observability (771550b, policy v1.7.28; no grant change). Key swap = key trust, needs Dinis's own words. Step 1: observability adds own key as new board/keys.json entry (own commit, security before/after) - sent. Step 2: replace shared-key entry via dev key-change path after security + Dinis line (to decisions once full fingerprint known). Asked observability for full fingerprint."
+    },
+    {
+      "at": "2026-12-01T02:44Z",
+      "event": "observability step 1 prepared (entry observability-promptugal-cl-6, +24/-0, local 2224d435), awaiting security before push. Full ssh fp SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo (signing e6044643..., enc 2559ad6e...) sent to decisions for s8-key swap line (answer in abp's session)."
     }
   ],
   "waiting_on": [
