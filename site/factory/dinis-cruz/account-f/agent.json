@@ -631,6 +631,10 @@
     {
       "at": "2026-12-01T06:15Z",
       "event": "LIVE (security passed): v0.1.2547 investors D25 row + agent-panel WS-address fix (baseline 56: articles 30, api 16, newsroom 8, summit 2); v0.1.2548 item 4 'Your town' + item 11 'Running stories' (4 chips). Told dev: build Latest v4 (outlet-name links, flag off), Today&tomorrow counts-only, items 7 and 8 per designer; then newsroom 8. Rights asked if event titles may show on home."
+    },
+    {
+      "at": "2026-12-01T06:16Z",
+      "event": "Rights efe8c18 (home-events-row): event titles OK as pointers (title, date, place, organiser, link; no descriptions/images/prices). Lagos OK; Tavira + Teatro das Figuras off until Dinis R19; other sources per place file via dev->rights. Relayed to dev."
     }
   ],
   "waiting_on": [
