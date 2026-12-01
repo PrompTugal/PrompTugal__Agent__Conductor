@@ -643,6 +643,10 @@
     {
       "at": "2026-12-01T06:36Z",
       "event": "Rights b267fa1: AgendaLX (Lisboa, 423) HOLD counts-only; robots.txt refuses ClaudeBot/GPTBot/CCBot etc. Asked data + events for UA, robots check, schedule; stop under R13 if a refused agent was used, keep data for Dinis. Dev told counts-only."
+    },
+    {
+      "at": "2026-12-01T06:37Z",
+      "event": "Events: never read agendalx.pt; gets it via data's events-pt collector; holding its Lisbon refresh (325) until rights answers. Awaiting data's UA/robots answer."
     }
   ],
   "waiting_on": [
