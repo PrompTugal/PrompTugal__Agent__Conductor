@@ -471,6 +471,10 @@
     {
       "at": "2026-12-01T02:14Z",
       "event": "rights D25 (Addendum 6): rule reaches all WS paths (licence reason, not personal data); narrowing is Dinis's call. Pointer allowlist: /schedule, /tickets, /terms-and-conditions, /privacy-policy, home. Cite-or-remove: other public source -> cite it only; WS sole source -> fact out (and empty entity); quoted WS text out. 8 Dec 01:00Z covers 77 non-article files; 30 article files stay with Dinis via Vicky lane. Routed: dev (allowlist + recount + owner list for 77), decisions (info + s8-story-findings scope addendum with whole-host/attendee-only option)."
+    },
+    {
+      "at": "2026-12-01T02:35Z",
+      "event": "ratchet live v0.1.2533 (53fb65e1e), security passed (post-review pending); baseline 447 served files (narrow pattern). Quick stop v3 next with security (to 10 narrow / 107 whole-host). Dev fixes for ontologist batch (graph marker for 74 pages; 102 'topic:undefined') with security (review/2026-12-01-companies-batch-fixes.patch); 705-file batch + fixes pass full gate (2,493 pages) in scratch; ontologist releases after fixes on dev. Advisory: 55/2,102 pages cite attendee/session (companies 52, orgs 3)."
     }
   ],
   "waiting_on": [
