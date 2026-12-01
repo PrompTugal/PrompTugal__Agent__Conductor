@@ -647,6 +647,10 @@
     {
       "at": "2026-12-01T06:37Z",
       "event": "Events: never read agendalx.pt; gets it via data's events-pt collector; holding its Lisbon refresh (325) until rights answers. Awaiting data's UA/robots answer."
+    },
+    {
+      "at": "2026-12-01T06:38Z",
+      "event": "Data: AgendaLX read with own UA 'PrompTugal.news data collector', robots.txt checked each run (* group only, Content-Signal not modelled), public WP REST route, 2 wakes/day, last read 30 Nov 07:08Z, no training. Not R13. Conductor asked data to skip AgendaLX in today's 07:03 wake as a precaution; rights asked to rule on (a) collection and (b) republication under use=reference."
     }
   ],
   "waiting_on": [
