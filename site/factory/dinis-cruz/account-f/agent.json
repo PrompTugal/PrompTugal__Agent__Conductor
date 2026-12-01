@@ -819,6 +819,10 @@
     {
       "at": "2026-12-01T11:29Z",
       "event": "Infra: home no longer stale (11:27:51Z serves HTML of 11:25:46 with fe-wi, fe-upd, aria-label). Cause: Pages max-age=600 can hold the old HTML up to 10 min after a deploy. Closed."
+    },
+    {
+      "at": "2026-12-01T11:30Z",
+      "event": "Dev withdrew stale-deploy report; live v0.1.2568 has the weather-chip icon; masthead 116-117px at 320-375px, freshness line not cut. Nothing of dev's pending with security."
     }
   ],
   "waiting_on": [
