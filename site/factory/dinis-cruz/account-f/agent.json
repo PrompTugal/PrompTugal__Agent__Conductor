@@ -747,6 +747,10 @@
     {
       "at": "2026-12-01T07:43Z",
       "event": "Dev D25 newsroom: patch 1 e239d212 (runs/desks pages + desks API scrub WS addresses; baseline 56->51), patch 2 d6f49594 (decision pages + graph; ->46): press-pass page lost WS-only statements; investors page now cites AICEP Portugal Global; graph 'websummit' node kept unlinked. Weather told to swap its WS URL for the DN source. Items 7+8 releasing. Dev next: search-docs generator."
+    },
+    {
+      "at": "2026-12-01T07:44Z",
+      "event": "Weather: storm page already clean (ed900a2, live); the WS link is in dev's desks/weather-vicky/decision-graph.json, so dev told to point it at the DN URL. Weather's history/desks/weather-vicky archive holds WS addresses; asked rights whether D25 reaches archives (leave / redact with note / Dinis)."
     }
   ],
   "waiting_on": [
