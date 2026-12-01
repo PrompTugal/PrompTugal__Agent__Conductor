@@ -1055,6 +1055,10 @@
     {
       "at": "2026-12-01T23:41Z",
       "event": "Maestro rotation (Dinis 23:33Z in maestro's session): journalist -> session_016CrbJLKhavAwkyS5igaMpF, decisions -> session_016CrbJLZR6mP6QgFcCjnV5a, security@dinis -> session_016CrbJJxnyWxSU86wM2iura. Old sessions retitled '[being refreshed]'. Roster updated. The journalist's .sig carry (417a3c8) and decisions' records follow to the new sessions."
+    },
+    {
+      "at": "2026-12-01T23:42Z",
+      "event": "Maestro reset at Dinis's words (event 69752b83): new session_016CrbJMLp6D3PQ3WZ2wNftL. The 07:30 London link list goes there."
     }
   ],
   "waiting_on": [
@@ -1324,7 +1328,8 @@
     "place.lisboa": "session_016CrbJKoZ7vUiankknn223D",
     "decisions": "session_016CrbJLZR6mP6QgFcCjnV5a (rotated 1 Dec 23:33Z from session_016CrbJMwTgwKXwaYUTEopQk)",
     "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
-    "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)"
+    "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)",
+    "maestro": "session_016CrbJMLp6D3PQ3WZ2wNftL (reset 1 Dec 23:47Z at Dinis's words, event 69752b83; old session_016CrbJLv54Kh4CSTzagW2G3 answers until the new one reports its key)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
