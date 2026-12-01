@@ -587,6 +587,10 @@
     {
       "at": "2026-12-01T03:38Z",
       "event": "quick stop v4b LIVE v0.1.2537 (whole-host-1, baseline 107 files/278 cit; ws-cite.mjs + ws-citations.mjs on security protected list). 0/2106 served pages cite WS attendee/session page. Home 11.1 screens @375px. Security post-review pending. Storm patch passes w/ condition; DN lead next. Security withdrew pass on ontologist 2b (14e0427a); 1 and 2a stand."
+    },
+    {
+      "at": "2026-12-01T03:45Z",
+      "event": "ontologist D25 LIVE: batch 1 orgs 8220dc084, 2a events da346fafb (security post-review passed). With security: batch 3 wikipedia (cdfb890, WS addresses stripped), places reworked 67a2582 (parque, pavilhao, fil, airport T1 restored on researcher sources; lisbon + meo re-sourced; disco-bar, social-club removed). Library asked to fix dangling page:organisations/microsoft pointer. Waiting Dinis: ws-copies (71)."
     }
   ],
   "waiting_on": [
