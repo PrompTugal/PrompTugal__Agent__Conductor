@@ -755,6 +755,10 @@
     {
       "at": "2026-12-01T07:46Z",
       "event": "Rights: D25 covers what the site serves, not repo provenance archives; weather archive stays (not served, not reused, watcher off, PROVENANCE.md note). Graph node: dev owns the website copy; told to source Day 2 to DN, drop Day 3 unless weather has a non-WS source; via security. Dev releasing D25 patches (baseline 46)."
+    },
+    {
+      "at": "2026-12-01T07:47Z",
+      "event": "Weather: no non-WS source for Day 3, so drop it; ready patch review/d25-decision-graph.patch sent to security + dev. Archive untouched; PROVENANCE.md line added (1dae18a); no page watcher."
     }
   ],
   "waiting_on": [
