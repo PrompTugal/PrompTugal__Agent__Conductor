@@ -427,6 +427,10 @@
     {
       "at": "2026-12-01T00:53Z",
       "event": "Feedzai D16 on website dev (fce6cc661 + derived 829fb9c33), version pending CI; batch 1 company. Category/country pending P25 (no other source). Option A drafted: 603 derived files go (214 events, 230 people, 159 orgs); fixing 12 gate refs; to security before release. Rights D23: wants failing gate on served WS links -> dev with allowlist suggestion; cloudflare page added to ontologist batch."
+    },
+    {
+      "at": "2026-12-01T00:59Z",
+      "event": "Website v0.1.2529 (61187e860): D16 'No one is listed' wording + release-time WS citation count: 63/2,102 served pages (53 companies, 10 orgs; 133 citations). Security post-review pending. companies.mjs guard 8a943e0 with security. Schema must allow absent fields (ontologist's path). Security: derive 829fb9c33 created data/organisations/feedzai citing WS session -> ontologist to inventory or land A. places 1 Dec 00:40 refresh in homes (Castro-Marim 10 Nov stalest); not synced (P11c lapsed)."
     }
   ],
   "waiting_on": [
