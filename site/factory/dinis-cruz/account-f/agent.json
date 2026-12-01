@@ -851,6 +851,10 @@
     {
       "at": "2026-12-01T20:50Z",
       "event": "Security wake review filed (Agent__Security 86fbd47): 99 commits, signatures good except S8 x6 (Vicky lanes S92; content clean); no secrets; baseline 46; abp maestro.c key -3 ruling confirmed (outgoing key signs successor); no hold. Still with Dinis: maestro.c trigger R4, S8, S17, S19, IaC #34-#38, video hosting, preview image, civic plates."
+    },
+    {
+      "at": "2026-12-01T21:02Z",
+      "event": "Dinis in cl-6.maestro's session (session_016CrbJLv54Kh4CSTzagW2G3, event cdb0e3b6-c800-495a-873a-e412b9678511, 20:57Z): \"yes, start the homepage cell and the video cell\" and asked for a Higgsfield agent. Maestro started cl-6.homepage, cl-6.video, cl-6.higgsfield; added to roster. Asked cl-6.infra for IaC PRs for PrompTugal/AgileCell__Sites__PrompTugal-Homepage and PrompTugal/AgileCell__Video__PrompTugal-News from the cell template."
     }
   ],
   "waiting_on": [
@@ -1098,7 +1102,10 @@
   "roster": {
     "social": "session_016CrbJKedr1BCfqRXVjqNjh",
     "observability": "session_016CrbJK6qQvXVy64vKPgEe1",
-    "investors": "session_016CrbJJDSkkAQSxQ7VDxwzv (wakes 09:33 Lisbon, trig_0196r9ot5LnA6ZA8ypiiZdiR)"
+    "investors": "session_016CrbJJDSkkAQSxQ7VDxwzv (wakes 09:33 Lisbon, trig_0196r9ot5LnA6ZA8ypiiZdiR)",
+    "homepage": "session_016CrbJMXdDTctjEP1uK8BNj (cell lead; wakes 09:17, 17:17 Lisbon, trig_01ECUikCbUxbsMXX7cjXDczq)",
+    "video": "session_016CrbJJoEF5W5sDcpX4tMWj (cell lead; wakes 09:47, 17:47 Lisbon, trig_014pK49vn6kabE173BsW7qmg)",
+    "higgsfield": "session_016CrbJJfRgyAeteFYZzUnwC (video cell desk; wakes 10:07 Lisbon; no spend until Dinis sets a limit)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
