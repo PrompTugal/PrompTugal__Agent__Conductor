@@ -551,6 +551,10 @@
     {
       "at": "2026-12-01T03:18Z",
       "event": "weather D25: storm page (News__Weather data/storms/charles.json) 4 WS URLs removed/replaced (DN cite), local ed900a2 with security; weather refresh at 07:17Z wake. maestro proposal c03fec3: Studio player first, YT interim; credits asked of c.maestro. Dinis lines: (1) 'yes, start the homepage cell and the video cell' (maestro's session, R4); (2) 'yes, the built-in Studio player on the homepage' [+ 'and YouTube in the meantime']; (3) 'own the video cell' (rec) | 'borrow c.newsreel only' -> decisions card homepage-cell-start. designer video band spec 134f143 (absent unless rights/files/captions/transcript; 16:9 poster; synthetic label; <=1.2 phone screens)."
+    },
+    {
+      "at": "2026-12-01T03:20Z",
+      "event": "weather D25 released (News__Weather ed900a2); asked dev whether website storm 2 files are copies. synthetic live comparison 19334d7 (BBC, Guardian, Euronews, Observador, Politico; Publico 403 not bypassed). Designer review v3 ecbf492: several from-memory claims corrected; item 2 relative times; new 11 running-stories strip; order 1,2,3,4,10,11,5,6 -> dev. decisions homepage-cell-start carries 3 lines."
     }
   ],
   "waiting_on": [
