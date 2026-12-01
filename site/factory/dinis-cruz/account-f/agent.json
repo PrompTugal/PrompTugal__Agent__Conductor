@@ -1007,6 +1007,10 @@
     {
       "at": "2026-12-01T21:53Z",
       "event": "Maestro on R4: session starts need Dinis's words in maestro's own session; it has asked Dinis to confirm 'start cl-6.london' there and won't start it until he does."
+    },
+    {
+      "at": "2026-12-01T21:53Z",
+      "event": "abp on R4: Dinis's word is the authority, not the window it was typed in; verified words recorded by decisions suffice, and maestro starts the session. Maestro's own rule is stricter and holds (narrower wins) until Dinis confirms in its session. Asked decisions to record the 21:51:51Z words either way; abp drafts cl-6.london's role (own home only) from that record."
     }
   ],
   "waiting_on": [
