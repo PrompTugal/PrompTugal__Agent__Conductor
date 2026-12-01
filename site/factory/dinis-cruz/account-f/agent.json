@@ -823,6 +823,10 @@
     {
       "at": "2026-12-01T11:30Z",
       "event": "Dev withdrew stale-deploy report; live v0.1.2568 has the weather-chip icon; masthead 116-117px at 320-375px, freshness line not cut. Nothing of dev's pending with security."
+    },
+    {
+      "at": "2026-12-01T18:17Z",
+      "event": "Data 18:03 wake: released 95e615c except nvd-cve, held at 07:xx because wording check flags 'seamless' in third-party product 'Seamless Donations' (GiveWP). Asked security to rule (conductor prefers exempting products fields). Data's own slip: events-pt cadence label broke the scheduler; restored, read 18:13Z (AgendaLX 427, signal unchanged). New 429 adsb-faro; open-meteo-london 429; social/youtube 403. Full run ~10 min, nothing starved; weather + tfl released ~18:37Z."
     }
   ],
   "waiting_on": [
