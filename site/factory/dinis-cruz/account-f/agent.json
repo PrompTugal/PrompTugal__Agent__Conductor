@@ -1063,6 +1063,10 @@
     {
       "at": "2026-12-01T23:42Z",
       "event": "London sprint stalled: cl-6.homepage is holding all sends under R1 until Dinis speaks in its own session; nothing shipped, /london/ 404 at 23:42Z, no London commits in 3 h. Re-routed to dev to build /london/ straight from designer's spec under its own grant (Dinis's request verified, event 2047fcfc). Told homepage the latest passed seed is 574c4b2. Asking Dinis for words in homepage's session."
+    },
+    {
+      "at": "2026-12-01T23:58Z",
+      "event": "London sprint: /london/ start page live in v0.1.2582 (origin c436928f9; security pre-review passed). It has the London place page, the signed Tube strikes story, data-site links for the London hub, carbon and Thames tide, and a browser-time London clock; no TfL. Next from dev: a time line on the home card, then cleared feed lines (asked cl-6.data to send dev the feed URLs and formats). The strikes page and GLA figures wait for the sync grant (P11c)."
     }
   ],
   "waiting_on": [
