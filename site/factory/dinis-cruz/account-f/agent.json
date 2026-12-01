@@ -531,6 +531,10 @@
     {
       "at": "2026-12-01T03:05Z",
       "event": "Designer homepage review 2ac6c0c (v0.1.2534: 11.8 phone screens, no video/weather/latest, 2 Withdrawn rows, no freshness). Ranked: 1 hide withdrawn, 2 freshness+times, 3 Latest stream (feeds), 4 video in own player + past band (videos.json), 5 weather strip, 6 today's events, 7 briefing band, 8 phone order <=12. dev asked to build 1,2,5,6 via security. Rights: feed terms. Synthetic: verify outlet comparison live. Dev: batch fixes 43001d355 on dev; quick stop v4 (092c2ae) with D25 pointers: 107 files/278 citations; 77 owner list 092c2ae (189 citations). Routed D25 to ontologist 38+7, places 7, decisions 5, weather 2, correspondent 2, dev 6 own, journalist lane 13 follow articles/Dinis; investors 4 via maestro (no session)."
+    },
+    {
+      "at": "2026-12-01T03:08Z",
+      "event": "Security: Pages ACAO * acceptable for public media (conditions: public only, no cookies/auth, crossorigin anonymous, exactly media.agent.promptugal.news in allow-list + CSP media-src/img-src) -> videos (+ asked videos.json schema). infra: #39 head 0028192 cites card videos-hosting (f01e5f2); promptugal.news is verified Pages domain (TXT 26 Nov). Designer review v2 87dc5df (with correspondent map d44d872: 15 signed articles/7d, none 27/28/30 Nov or 1 Dec; 35/38 places fresh headlines never reach home): Latest from place latest_news, Signals strip, town 'Newest headline' -> rights. dev told correct hash. Correspondent D22 brazil-1 diff 502ecbe with security. investors live session_016CrbJJDSkkAQSxQ7VDxwzv, D25 sent, rostered."
     }
   ],
   "waiting_on": [
@@ -777,7 +781,8 @@
   },
   "roster": {
     "social": "session_016CrbJKedr1BCfqRXVjqNjh",
-    "observability": "session_016CrbJK6qQvXVy64vKPgEe1"
+    "observability": "session_016CrbJK6qQvXVy64vKPgEe1",
+    "investors": "session_016CrbJJDSkkAQSxQ7VDxwzv (wakes 09:33 Lisbon, trig_0196r9ot5LnA6ZA8ypiiZdiR)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
