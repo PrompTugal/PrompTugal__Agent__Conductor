@@ -843,6 +843,10 @@
     {
       "at": "2026-12-01T18:33Z",
       "event": "Civic v0.1.100 live (875a341, CI green): London copy from data feed 1 Dec 18:05Z (26 notices), security-reviewed. New Dinis card 'civic-london-auto': may twice-daily London refreshes ship after an automated person-token scan, with security reviewing after the push (only Dinis can waive pre-review). Still stale: IMPIC 29 Nov; 7 of 16 council sites unread."
+    },
+    {
+      "at": "2026-12-01T20:26Z",
+      "event": "Historian: 30 Nov-1 Dec history filed (2f055a0); corrects own note: R1/R2 withdrawn 30 Nov (dc05b5497); API count 109 per historian (dev said 108 after withdrawn fix; to reconcile on next dev report). Main thread: WS citation rule D16-D25, 447 served files at quick-stop start."
     }
   ],
   "waiting_on": [
