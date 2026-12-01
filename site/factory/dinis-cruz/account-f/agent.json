@@ -903,6 +903,10 @@
     {
       "at": "2026-12-01T21:16Z",
       "event": "cl-6.dev accepts London sprint work under standing rules (security byte check, no IPMA values or outside headlines on home, R19 off, phone checks at 320-390px). Blocker: dev won't run sync-places (P11c lapsed 30 Nov), so the London page needs P11c from Dinis or an ordinary release patch. Sent to maestro for Dinis tonight; homepage told to plan a fallback."
+    },
+    {
+      "at": "2026-12-01T21:16Z",
+      "event": "Places: P11c blocks every home reaching the site since 30 Nov 23:59Z; passed the London brief to place.london (session_016CrbJKifSCoGBhUJDMMjpN, added to roster). Maestro: cl-6.video wrote its own key into the website's board/keys.json (0e5d9b9e2), outside its grant (f78e579, home only); sent to security and abp for one ruling; video, homepage and higgsfield told no further keys.json writes. Devops items (four .sig files failing on superseded key conductor-promptugal; ssh-keygen missing in fresh sessions) sent to dev, as I have no devops session id; asked maestro for it."
     }
   ],
   "waiting_on": [
@@ -1153,7 +1157,8 @@
     "investors": "session_016CrbJJDSkkAQSxQ7VDxwzv (wakes 09:33 Lisbon, trig_0196r9ot5LnA6ZA8ypiiZdiR)",
     "homepage": "session_016CrbJMXdDTctjEP1uK8BNj (cell lead; wakes 09:17, 17:17 Lisbon, trig_01ECUikCbUxbsMXX7cjXDczq)",
     "video": "session_016CrbJJoEF5W5sDcpX4tMWj (cell lead; wakes 09:47, 17:47 Lisbon, trig_014pK49vn6kabE173BsW7qmg)",
-    "higgsfield": "session_016CrbJJfRgyAeteFYZzUnwC (video cell desk; wakes 10:07 Lisbon; no spend until Dinis sets a limit)"
+    "higgsfield": "session_016CrbJJfRgyAeteFYZzUnwC (video cell desk; wakes 10:07 Lisbon; no spend until Dinis sets a limit)",
+    "place.london": "session_016CrbJKifSCoGBhUJDMMjpN (only it edits London, Dinis 26 Nov)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
