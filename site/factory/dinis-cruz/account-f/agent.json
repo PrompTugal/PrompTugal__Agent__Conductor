@@ -967,6 +967,10 @@
     {
       "at": "2026-12-01T21:37Z",
       "event": "Events sent its key branch (key/cl-6.events 9d28154 on dev 26fbbb7) and R19 refresh patch (0169741b72f55bce) to security. Blocker: who opens the key PR in News__Events (its grant names News__Data and a retired tool; R7 says a person sends PRs). Asked abp to correct the grant or give Dinis's line; events holds."
+    },
+    {
+      "at": "2026-12-01T21:38Z",
+      "event": "Security: events' key branch 9d28154 and R19 0169741b still pass. Question for Dinis under R7: who opens the key PR in News__Events (Dinis himself, or cl-6.infra at his word). abp asked too."
     }
   ],
   "waiting_on": [
