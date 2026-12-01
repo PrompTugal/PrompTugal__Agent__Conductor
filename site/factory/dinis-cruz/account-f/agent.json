@@ -707,6 +707,10 @@
     {
       "at": "2026-12-01T07:20Z",
       "event": "Weather 07:17Z: data.promptugal.news weather feeds stuck at 30 Nov 07:11Z (~24h, past 13h stale); 30 Nov 18:03 and 1 Dec 07:03 collections not in API. Asked data. Weather declared slip: 18 predictions due 1 Dec discarded at late 30 Nov wake, unrecorded; told to add a gap line, no back-fill. Weather site stays at ed900a2."
+    },
+    {
+      "at": "2026-12-01T07:21Z",
+      "event": "Data: 30 Nov 18:03 wake never ran (wake ~10h late); 1 Dec 07:03 collection cut off at euvd (540s limit, euvd stalls). Only 11 sources read; weather (ipma, meteoalarm, open-meteo-london), tfl, nvd, social, youtube-replays still 30 Nov. Released c498ea8 on partial data. Re-running the 17 unread in background (25-min limit, from 07:15Z), will release and report."
     }
   ],
   "waiting_on": [
