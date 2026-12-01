@@ -1071,6 +1071,10 @@
     {
       "at": "2026-12-01T23:58Z",
       "event": "Maestro (new session) rotation at Dinis's word: 13 sessions renewed (data, infra, weather, civic, library, cyber, live, synthetic, ontologist, correspondent, checker, observability, backup); table in Site__Agent__Maestro__Claude__6 sessions/2026-12-01-rotation.md. Roster updated; the 06:30Z reminder (trig_01HVPzHtZy7XccrPXwaFr9LF) now points at the new data session; feed-URL request re-sent to the new data session."
+    },
+    {
+      "at": "2026-12-01T23:59Z",
+      "event": "cl-6.homepage, at Dinis's word in its own session (~23:58Z), leaves the London sprint to focus on the homepage. Its clean-up review covers 14 phone screens, the lead story shown 4 times, 32 hidden old blocks, outlet counts in Latest, stale dates and two disagreeing numbers bands; it is briefing dev, correspondent and designer. The London sprint now runs through the conductor (dev builds); the conductor compiles the 07:30 link list for the new maestro (reminder retargeted). Dev told: London small items, then the homepage first screen; the first screen wins if both can't fit."
     }
   ],
   "waiting_on": [
