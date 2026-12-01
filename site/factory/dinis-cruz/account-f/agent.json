@@ -539,6 +539,10 @@
     {
       "at": "2026-12-01T03:10Z",
       "event": "decisions: website decision pages not theirs -> back to dev (own or name writer). rights outlet-feeds rule f235c38: allowed list empty until terms read; correspondent asked to send candidate feeds. ontologist own count 94 data files/121 citations; batches 1 (31 stories + 8 orgs) and 2 (4 events + 8 places) go; 40 ws-* captures = deletion -> added to ws-copies card via decisions; wikipedia 3 kept pending rights line. synthetic homepage review ef89c2e (no freshness, Tavira not on home, video not findable on phone, Algarve still 16 Nov)."
+    },
+    {
+      "at": "2026-12-01T03:14Z",
+      "event": "maestro briefs (Maestro__Claude__6 6644e12 cells-proposal.md): 30 Nov video = Newsreel No.1 by c.newsreel (acct C, SovereignWebsite/AgileCell__Video__Newsreel), 91.4s, portrait v1.0/landscape v1.1, YT bmbcb2HEB2k, IG DgYa6btMnmP, Studio player v1.1; no Release (1 Dec 65d8004: signed video-v<N> tag -> draft, Dinis publishes). Cells: homepage cell (new cl-6.homepage + correspondent, designer, customers, sherpa, synthetic), video cell (new cl-6.video + journalist, weather, data, bulletins, designer, rights, videos, social, c.newsreel). Maestro's interim youtube-nocookie embed conflicts with Dinis's 'own player' -> asked Studio player first + exact Dinis lines + newsreel credits to rights. Designer v2 262c875 build order 1,2,3(weather chip),4 My town,10 phone nav,7 events -> dev. videos schema data/published-videos.json (a2c49d1) -> designer. places D25 sources -> ontologist."
     }
   ],
   "waiting_on": [
