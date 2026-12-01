@@ -603,6 +603,10 @@
     {
       "at": "2026-12-01T04:00Z",
       "event": "dev: home 'Withdrawn' rows = R1/R2 stubs by reviewer@PrompTugal.vicky (30 Nov) not in withdrawn.json; frontOrder skip + gate guard with security (e21da181); stubs themselves Vicky lane -> info on s8-story-findings. Baseline reconciled to 60 (v0.1.2540: articles 30, api articles 16, newsroom 8, investors 4, summit 2). DN storm lead live v0.1.2540. Next dev: items 2,3, Latest (outlet_headlines flag)."
+    },
+    {
+      "at": "2026-12-01T04:30Z",
+      "event": "LIVE homepage: v0.1.2541 item 1 v2 (Withdrawn stubs off home) and v0.1.2542 item 2 (freshness line 'Front page updated ... · Nothing new since 29 Nov', relative times in browser, 'Lead from <date>' when >2d; depends on front-page.json updated set by correspondent). Home 11.2 phone screens. Next: item 3 Signals+weather chip, then 4, 10, 11. Open: /summit (Dinis one-off), investors patch, dev's 8 newsroom files."
     }
   ],
   "waiting_on": [
