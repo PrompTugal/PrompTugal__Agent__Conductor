@@ -991,6 +991,10 @@
     {
       "at": "2026-12-01T21:45Z",
       "event": "S8 self-checks: conductor clean (own key SHA256:+2g3JA1O… matches its published ssh key). Video clean (8 commits, SHA256:RN2IvKoH…; signer is the repo's newsroom/tools/sshsig.mjs, sent to security for a view). Infra clean (28 commits, SHA256:6vPfTLm/…; IaC merges #34-#43 are GitHub web-flow). Designer clean (80 home commits)."
+    },
+    {
+      "at": "2026-12-01T21:46Z",
+      "event": "S8 self-checks continued, all clean: weather (48 commits), decisions (187), rights (48 own; 12 are GitHub-signed bot CNAME commits from 26 Nov), journalist (12; signer set per shell via GIT_CONFIG_* because .git/config is protected in its ABP; will re-check in the website clone before carrying the .sig files)."
     }
   ],
   "waiting_on": [
