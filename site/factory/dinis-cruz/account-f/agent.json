@@ -943,6 +943,10 @@
     {
       "at": "2026-12-01T21:24Z",
       "event": "Per abp's ruling: re-signed the four superseded-key articles with conductor-promptugal-cl-6-2 (signing sha256:93d6e3a51260713f), over signedForm() of the built twins at website dev 80d2fba3 (v0.1.2578), ECDSA P-256 SHA-256 in IEEE-P1363, form twin-without-version/1. Each verified with node crypto against the board/keys.json entry (active). Files are in site/factory/dinis-cruz/account-f/resign-2026-12-01/articles/. The full gate run is pending. A website writer carries them unchanged after Dinis's attach; security checks."
+    },
+    {
+      "at": "2026-12-01T21:24Z",
+      "event": "Gate check: validate.js on the website clone at 80d2fba3 failed all four articles ('superseded') before; with the new .sig files from 417a3c8 in place, none of the four fails. Sent the paths and sha256 to journalist, security and dev. Waiting on Dinis's website attach for the journalist to carry them."
     }
   ],
   "waiting_on": [
@@ -999,8 +1003,8 @@
       "since": "2026-11-26T20:15Z"
     },
     {
-      "what": "Conductor task: make .sig files for the 4 superseded-key articles with conductor-promptugal-cl-6-2 (abp ruling 21:20Z), once dev sends the namespace, bytes and paths; then hand them to cl-6.journalist to carry (needs Dinis's website attach).",
-      "since": "2026-12-01T21:20Z"
+      "what": "Four re-signed .sig files (417a3c8) wait for Dinis to attach the website to cl-6.journalist, which carries them unchanged; security checks the diff.",
+      "since": "2026-12-01T21:24Z"
     }
   ],
   "sessions_started": [
