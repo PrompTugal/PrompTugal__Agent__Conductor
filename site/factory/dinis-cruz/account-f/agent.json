@@ -847,6 +847,10 @@
     {
       "at": "2026-12-01T20:26Z",
       "event": "Historian: 30 Nov-1 Dec history filed (2f055a0); corrects own note: R1/R2 withdrawn 30 Nov (dc05b5497); API count 109 per historian (dev said 108 after withdrawn fix; to reconcile on next dev report). Main thread: WS citation rule D16-D25, 447 served files at quick-stop start."
+    },
+    {
+      "at": "2026-12-01T20:50Z",
+      "event": "Security wake review filed (Agent__Security 86fbd47): 99 commits, signatures good except S8 x6 (Vicky lanes S92; content clean); no secrets; baseline 46; abp maestro.c key -3 ruling confirmed (outgoing key signs successor); no hold. Still with Dinis: maestro.c trigger R4, S8, S17, S19, IaC #34-#38, video hosting, preview image, civic plates."
     }
   ],
   "waiting_on": [
