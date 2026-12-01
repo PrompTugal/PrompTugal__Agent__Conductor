@@ -583,6 +583,10 @@
     {
       "at": "2026-12-01T03:36Z",
       "event": "researcher D25 sources 013f0e5 (4 places sourced; disco-bar none, social-club derivative). abp verified summit-oneoff grant_text sha c9a53a49 matches decisions 3206ea6. decisions cards summit-page-oneoff (now 7.6) + outlet-headlines (week 16.3). designer v4 flag outlet_headlines=false. ontologist D25 batches 1, 2a, 2b with security (1a3bbb0); 2b wrongly removed 3 sourced places -> asked revise (keep parque, pavilhao, airport T1 with researcher sources), security to hold 2b."
+    },
+    {
+      "at": "2026-12-01T03:38Z",
+      "event": "quick stop v4b LIVE v0.1.2537 (whole-host-1, baseline 107 files/278 cit; ws-cite.mjs + ws-citations.mjs on security protected list). 0/2106 served pages cite WS attendee/session page. Home 11.1 screens @375px. Security post-review pending. Storm patch passes w/ condition; DN lead next. Security withdrew pass on ontologist 2b (14e0427a); 1 and 2a stand."
     }
   ],
   "waiting_on": [
