@@ -915,6 +915,10 @@
     {
       "at": "2026-12-01T21:18Z",
       "event": "abp ruled on 0e5d9b9e2 (security agrees, b4da2db): outside cl-6.video's grant (v1.7.31: own home plus site/keys/cl-6.video.json); dev reverts after security's byte check unless Dinis says it stays. Rule for video, homepage and higgsfield: key only in own home, first commit, alone; no key until the home exists; no website writes. Dev asked to prepare the revert; higgsfield items held pending security's check of v0.1.2578. Designer's London spec at Agent__Designer 0a0f364 (/london/ start page); N18-N20 live in v0.1.2568. The four articles' .sig failures are by design; they need a re-sign via the journalist's step (to maestro). ssh-keygen needs openssh-client in the environment setup script (Dinis's or maestro's)."
+    },
+    {
+      "at": "2026-12-01T21:18Z",
+      "event": "abp on higgsfield: v0.1.2578 (32a0f66) is CI's own release (REALITY.md, version files), not reverted. Both key entries (0e5d9b9e2, 032f63c) to be reverted by dev after security reads them, unless Dinis says they stay; board/team/cl-6.higgsfield/** to be copied into the video home and then removed. One rule for the three: nothing outside their own home and no key until it exists; widening needs Dinis. Video accepts and records its mistake. Journalist (session_016CrbJNYGCQ9RLyq8e7aVU7) added to roster and sent the four article re-signs. Maestro is putting openssh-client to Dinis."
     }
   ],
   "waiting_on": [
@@ -1168,7 +1172,8 @@
     "higgsfield": "session_016CrbJJfRgyAeteFYZzUnwC (video cell desk; wakes 10:07 Lisbon; no spend until Dinis sets a limit)",
     "place.london": "session_016CrbJKifSCoGBhUJDMMjpN (only it edits London, Dinis 26 Nov)",
     "devops": "session_016CrbJK7qgEKhvrRXNs9wCo (wakes 08:07 Lisbon, trig_01JkWz1fjbLfzWDfNwoh3CxH)",
-    "data.london": "session_016CrbJMrN6VztFm2YVXmp3b"
+    "data.london": "session_016CrbJMrN6VztFm2YVXmp3b",
+    "journalist": "session_016CrbJNYGCQ9RLyq8e7aVU7 (wakes 07:57, 18:57 Lisbon, trig_01ViGgyUxAJcR6QuyyjVreh4; last wake failed on Opus limit)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
