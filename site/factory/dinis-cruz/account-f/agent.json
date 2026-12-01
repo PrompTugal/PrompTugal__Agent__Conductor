@@ -1023,6 +1023,10 @@
     {
       "at": "2026-12-01T22:11Z",
       "event": "Data: open-meteo-london read at 22:11:05Z (200), released as News__Data 29e5f2f. All London feeds have been read today. Morning read at 06:30Z."
+    },
+    {
+      "at": "2026-12-01T22:26Z",
+      "event": "Maestro: place.lisboa's first run added a top-level 'sections' key to data/by-place/lisboa.json (week, local_news, business, transport, weather, public_data); Loulé and Faro are likely to follow. Asked dev to check the by-place schema and sync accept it before P11c returns. Added place.loule, place.faro and place.lisboa to the roster."
     }
   ],
   "waiting_on": [
@@ -1282,7 +1286,10 @@
     "devops": "session_016CrbJK7qgEKhvrRXNs9wCo (wakes 08:07 Lisbon, trig_01JkWz1fjbLfzWDfNwoh3CxH)",
     "data.london": "session_016CrbJMrN6VztFm2YVXmp3b",
     "journalist": "session_016CrbJNYGCQ9RLyq8e7aVU7 (wakes 07:57, 18:57 Lisbon, trig_01ViGgyUxAJcR6QuyyjVreh4; last wake failed on Opus limit)",
-    "telemetry": "session_016CrbJKQ8xgNBKsWaaetm7x"
+    "telemetry": "session_016CrbJKQ8xgNBKsWaaetm7x",
+    "place.loule": "session_016CrbJJWHXbX15VWQrNLGtu",
+    "place.faro": "session_016CrbJL47y97pABEuT8LvN8",
+    "place.lisboa": "session_016CrbJKoZ7vUiankknn223D"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
