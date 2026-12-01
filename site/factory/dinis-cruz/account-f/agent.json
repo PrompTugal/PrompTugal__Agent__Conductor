@@ -783,6 +783,10 @@
     {
       "at": "2026-12-01T09:19Z",
       "event": "Synthetic homepage re-test v0.1.2560 (fda011b): answered freshness, Tavira chooser, running stories, phone Videos. Open N17 (rights' ruling, keep), N18 count chips open one article, N19 Tavira card contradicts, N20 phone first screen furniture-first, lead update mark missing, weather chip warnings-only (Dinis), Algarve 16 Nov (P11c). Sent N18-N20 + update mark to dev + designer."
+    },
+    {
+      "at": "2026-12-01T09:20Z",
+      "event": "Designer v5 (a526114) answers N18-N20, sent to dev: phone first screen = masthead; one <=44px row (freshness + weather chip); running-story chips; lead headline within 260px; then video, Latest, top stories. Your-town becomes masthead corner control. N18 count chips only when linking a list. N19 Tavira card copy fixed."
     }
   ],
   "waiting_on": [
