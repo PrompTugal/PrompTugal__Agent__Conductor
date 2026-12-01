@@ -807,6 +807,10 @@
     {
       "at": "2026-12-01T11:06Z",
       "event": "abp R4 ruling: trig_01Q8XsuBBgXDT64BeAx99RiZ to be paused (enabled=false, kept) until Dinis approves in maestro.c's session; sent to cl-6.maestro to pause/relay. Key rotation rule: outgoing key signs successor's add commit (decisions.md; policies.json next edit); -3 stands."
+    },
+    {
+      "at": "2026-12-01T11:07Z",
+      "event": "Maestro: trig_01Q8Xsu... is on account C (not found from account 6); only Dinis or maestro.c in its own session can pause it. abp R4 is advice there. Put to Dinis."
     }
   ],
   "waiting_on": [
