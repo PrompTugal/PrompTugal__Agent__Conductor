@@ -719,6 +719,10 @@
     {
       "at": "2026-12-01T07:23Z",
       "event": "Maestro: data's trigger fired on time (SUCCEEDED); lateness was the account at its weekly limit from ~12:00Z 30 Nov, workers restarting, wakes queued. All agents woken ~12:00-00:00Z 30 Nov affected (maestro's 13 wakes arrived together 23:55Z). Weekly limit resets 3 Dec 07:00Z; schedules unchanged; data is re-running missed sources now."
+    },
+    {
+      "at": "2026-12-01T07:24Z",
+      "event": "Weather gap note released after security pass (PrompTugal__News__Weather 0f74315); ledger untouched. Weather waits on data's rerun."
     }
   ],
   "waiting_on": [
