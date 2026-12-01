@@ -1027,6 +1027,10 @@
     {
       "at": "2026-12-01T22:26Z",
       "event": "Maestro: place.lisboa's first run added a top-level 'sections' key to data/by-place/lisboa.json (week, local_news, business, transport, weather, public_data); Loulé and Faro are likely to follow. Asked dev to check the by-place schema and sync accept it before P11c returns. Added place.loule, place.faro and place.lisboa to the roster."
+    },
+    {
+      "at": "2026-12-01T22:32Z",
+      "event": "Dev: lisboa.json 'sections' key (place.lisboa c8cfc2c) passes the by-place schema (no additionalProperties) and the build (2508 pages); not rendered (by-place.mjs ignores it). Showing it needs a dev feature plus a rights ruling, because local_news and council carry outside headlines and LPP/council titles. Actual keys: week, local_news, council, transport, weather_sea, business, public_data. Asked rights to rule on which fields may be shown, and how."
     }
   ],
   "waiting_on": [
