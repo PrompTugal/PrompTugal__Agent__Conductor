@@ -987,6 +987,10 @@
     {
       "at": "2026-12-01T21:45Z",
       "event": "S8 root cause (security): the global git config sets gpg.ssh.program=/tmp/code-sign and user.signingkey=/home/claude/.ssh/commit_signing_key.pub (shared signer 32dP45eS); clones without a local signer use it silently. Found by higgsfield. Conductor checked: its clone overrides locally (ssh-keygen and its own key; last commit signed with its own ECDSA key). Broadcast the local-config fix to 26 cl-6 sessions; asked maestro to cover other accounts and devops to add it to restart.md. Root fix (stop the shared default) is Dinis's. Higgsfield's first cell commit 58ae689 is clean."
+    },
+    {
+      "at": "2026-12-01T21:45Z",
+      "event": "S8 self-checks: conductor clean (own key SHA256:+2g3JA1O… matches its published ssh key). Video clean (8 commits, SHA256:RN2IvKoH…; signer is the repo's newsroom/tools/sshsig.mjs, sent to security for a view). Infra clean (28 commits, SHA256:6vPfTLm/…; IaC merges #34-#43 are GitHub web-flow). Designer clean (80 home commits)."
     }
   ],
   "waiting_on": [
