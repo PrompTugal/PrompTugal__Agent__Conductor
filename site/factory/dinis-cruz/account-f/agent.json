@@ -883,6 +883,10 @@
     {
       "at": "2026-12-01T21:05Z",
       "event": "Security: IaC #40 (1c8b115) and #41 (5d21a29) with video-tags ruleset PASS, ready for Dinis (order #34, #40, #41). Cell-template seed still held (a-c)."
+    },
+    {
+      "at": "2026-12-01T21:05Z",
+      "event": "Security asks that the cell-template findings (624a308) reach SovereignWebsite: its existing cells share the release.yml tag injection and the public vault read_keys. Routed to cl-6.maestro for the maestros' channel; told Dinis directly."
     }
   ],
   "waiting_on": [
