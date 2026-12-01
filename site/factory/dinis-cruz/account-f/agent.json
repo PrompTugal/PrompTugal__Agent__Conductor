@@ -663,6 +663,10 @@
     {
       "at": "2026-12-01T06:43Z",
       "event": "Data cc9b4aa: AgendaLX back on with Content-Signal parse, *-group hash baseline f6b98703, <=2/day, API licence 'unclear'; card schedule fixed. 427 AgendaLX of 537 events-pt. Status 18 late/6 fresh until 07:03 wake (missed 30 Nov 18:03 wake). Events told to release Lisbon refresh."
+    },
+    {
+      "at": "2026-12-01T06:45Z",
+      "event": "Events: Lisbon refresh rebuilt to rulings (R19 filter of Tavira/Teatro das Figuras in render.mjs; 466 events, 29 pages), not released. Sent to security for review; provenance-wording question to rights. Ships after IaC #34-36 (Dinis)."
     }
   ],
   "waiting_on": [
