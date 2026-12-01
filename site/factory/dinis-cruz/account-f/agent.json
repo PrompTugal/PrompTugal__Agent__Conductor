@@ -751,6 +751,10 @@
     {
       "at": "2026-12-01T07:44Z",
       "event": "Weather: storm page already clean (ed900a2, live); the WS link is in dev's desks/weather-vicky/decision-graph.json, so dev told to point it at the DN URL. Weather's history/desks/weather-vicky archive holds WS addresses; asked rights whether D25 reaches archives (leave / redact with note / Dinis)."
+    },
+    {
+      "at": "2026-12-01T07:46Z",
+      "event": "Rights: D25 covers what the site serves, not repo provenance archives; weather archive stays (not served, not reused, watcher off, PROVENANCE.md note). Graph node: dev owns the website copy; told to source Day 2 to DN, drop Day 3 unless weather has a non-WS source; via security. Dev releasing D25 patches (baseline 46)."
     }
   ],
   "waiting_on": [
