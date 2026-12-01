@@ -635,6 +635,10 @@
     {
       "at": "2026-12-01T06:16Z",
       "event": "Rights efe8c18 (home-events-row): event titles OK as pointers (title, date, place, organiser, link; no descriptions/images/prices). Lagos OK; Tavira + Teatro das Figuras off until Dinis R19; other sources per place file via dev->rights. Relayed to dev."
+    },
+    {
+      "at": "2026-12-01T06:34Z",
+      "event": "Dev: LIVE v0.1.2549 (Your town guard, security passed). Latest stream v4 built (patch c89a0297: outlet rows no headline, our 3 newest with headlines, new gate check) with security. Event feeds: Algarve (Lagos 53 cleared; Tavira 44 + Teatro das Figuras 9 filtered) and Lisboa AgendaLX (325 upcoming, counts until rights marks). Next: Today&tomorrow, briefing band, phone order, then newsroom 8."
     }
   ],
   "waiting_on": [
