@@ -983,6 +983,10 @@
     {
       "at": "2026-12-01T21:39Z",
       "event": "Security: 574c4b2 is the latest passed seed (124b6fd, then a84e872, then 574c4b2); c1ed1a4's four CI files are byte-identical. The video cell's first commits pass post-review (Agent__Security 7dcbddf). Before the first tag: no keyed transfer links, and the first manifest goes to security. Relayed to video."
+    },
+    {
+      "at": "2026-12-01T21:45Z",
+      "event": "S8 root cause (security): the global git config sets gpg.ssh.program=/tmp/code-sign and user.signingkey=/home/claude/.ssh/commit_signing_key.pub (shared signer 32dP45eS); clones without a local signer use it silently. Found by higgsfield. Conductor checked: its clone overrides locally (ssh-keygen and its own key; last commit signed with its own ECDSA key). Broadcast the local-config fix to 26 cl-6 sessions; asked maestro to cover other accounts and devops to add it to restart.md. Root fix (stop the shared default) is Dinis's. Higgsfield's first cell commit 58ae689 is clean."
     }
   ],
   "waiting_on": [
