@@ -1011,6 +1011,10 @@
     {
       "at": "2026-12-01T21:53Z",
       "event": "abp on R4: Dinis's word is the authority, not the window it was typed in; verified words recorded by decisions suffice, and maestro starts the session. Maestro's own rule is stricter and holds (narrower wins) until Dinis confirms in its session. Asked decisions to record the 21:51:51Z words either way; abp drafts cl-6.london's role (own home only) from that record."
+    },
+    {
+      "at": "2026-12-01T21:54Z",
+      "event": "Decisions recorded Dinis's London words (b86fbfa, records/2026-12-01__london-cell-words.json; session_016CrbJMrN6VztFm2YVXmp3b, event a5cc17ad-876e-4576-87a7-3d6927239b7e, 21:51:51Z): 'start cl-6.london', the PrompTugal__News__Data__London repo, and AgileCell__Data__London for agile-cell work only. Start is pending R4 in maestro's session (card london-cell-start, week 16.07). Told decisions that IaC #44 is that repo per security; to confirm with infra."
     }
   ],
   "waiting_on": [
