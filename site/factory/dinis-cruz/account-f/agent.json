@@ -887,6 +887,10 @@
     {
       "at": "2026-12-01T21:05Z",
       "event": "Security asks that the cell-template findings (624a308) reach SovereignWebsite: its existing cells share the release.yml tag injection and the public vault read_keys. Routed to cl-6.maestro for the maestros' channel; told Dinis directly."
+    },
+    {
+      "at": "2026-12-01T21:07Z",
+      "event": "cl-6.infra made a PrompTugal-side cell seed (PrompTugal__Agent__Infrastructure 124b6fd, site/factory/dinis-cruz/account-f/seed/cell-template/ with README); with cl-6.security. Leads hold; after the pass, the order is the key commit, then the seed commit with signers-pin.json (four .github files copied byte for byte)."
     }
   ],
   "waiting_on": [
