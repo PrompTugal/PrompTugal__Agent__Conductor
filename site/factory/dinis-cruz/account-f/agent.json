@@ -855,6 +855,10 @@
     {
       "at": "2026-12-01T21:02Z",
       "event": "Dinis in cl-6.maestro's session (session_016CrbJLv54Kh4CSTzagW2G3, event cdb0e3b6-c800-495a-873a-e412b9678511, 20:57Z): \"yes, start the homepage cell and the video cell\" and asked for a Higgsfield agent. Maestro started cl-6.homepage, cl-6.video, cl-6.higgsfield; added to roster. Asked cl-6.infra for IaC PRs for PrompTugal/AgileCell__Sites__PrompTugal-Homepage and PrompTugal/AgileCell__Video__PrompTugal-News from the cell template."
+    },
+    {
+      "at": "2026-12-01T21:06Z",
+      "event": "cl-6.video sent drafts (cell.json, now.md, chronicle.md, board S1 V1-V12, RELEASES.md, Brief 01: Newsreel No.1 hand-over from c.newsreel, No.2 for Fri 4 Dec, weekly rhythm). Key sha256:6c577bf96e3f3385 (unpublished; first key e9bd88b8 discarded unpublished). Drafts held in its session until home exists. Forwarded cell.json + repo needs (release.yml, signers, video-v* tag rule, security review) to cl-6.infra. Dinis items: weekly rhythm (V9), Higgsfield slots/spend (V10), exact-version approvals, YouTube no-cookie only on his word."
     }
   ],
   "waiting_on": [
