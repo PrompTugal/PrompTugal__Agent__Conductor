@@ -1067,6 +1067,10 @@
     {
       "at": "2026-12-01T23:58Z",
       "event": "London sprint: /london/ start page live in v0.1.2582 (origin c436928f9; security pre-review passed). It has the London place page, the signed Tube strikes story, data-site links for the London hub, carbon and Thames tide, and a browser-time London clock; no TfL. Next from dev: a time line on the home card, then cleared feed lines (asked cl-6.data to send dev the feed URLs and formats). The strikes page and GLA figures wait for the sync grant (P11c)."
+    },
+    {
+      "at": "2026-12-01T23:58Z",
+      "event": "Maestro (new session) rotation at Dinis's word: 13 sessions renewed (data, infra, weather, civic, library, cyber, live, synthetic, ontologist, correspondent, checker, observability, backup); table in Site__Agent__Maestro__Claude__6 sessions/2026-12-01-rotation.md. Roster updated; the 06:30Z reminder (trig_01HVPzHtZy7XccrPXwaFr9LF) now points at the new data session; feed-URL request re-sent to the new data session."
     }
   ],
   "waiting_on": [
@@ -1321,7 +1325,7 @@
   },
   "roster": {
     "social": "session_016CrbJKedr1BCfqRXVjqNjh",
-    "observability": "session_016CrbJK6qQvXVy64vKPgEe1",
+    "observability": "session_016CrbJLiX2ghArnoFcxXyc1 (rotated 1 Dec late)",
     "investors": "session_016CrbJJDSkkAQSxQ7VDxwzv (wakes 09:33 Lisbon, trig_0196r9ot5LnA6ZA8ypiiZdiR)",
     "homepage": "session_016CrbJMXdDTctjEP1uK8BNj (cell lead; wakes 09:17, 17:17 Lisbon, trig_01ECUikCbUxbsMXX7cjXDczq)",
     "video": "session_016CrbJJoEF5W5sDcpX4tMWj (cell lead; wakes 09:47, 17:47 Lisbon, trig_014pK49vn6kabE173BsW7qmg)",
@@ -1337,7 +1341,19 @@
     "decisions": "session_016CrbJLZR6mP6QgFcCjnV5a (rotated 1 Dec 23:33Z from session_016CrbJMwTgwKXwaYUTEopQk)",
     "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
     "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)",
-    "maestro": "session_016CrbJMLp6D3PQ3WZ2wNftL (reset 1 Dec 23:47Z at Dinis's words, event 69752b83; old session_016CrbJLv54Kh4CSTzagW2G3 answers until the new one reports its key)"
+    "maestro": "session_016CrbJMLp6D3PQ3WZ2wNftL (since 23:44Z)",
+    "data": "session_016CrbJKtrcMMUcudUmuT2Hf (rotated 1 Dec late)",
+    "infra": "session_016CrbJHySdK4GpnWfqraRCs (rotated 1 Dec late)",
+    "weather": "session_016CrbJKsegVvrJZmjp8PZAo (rotated 1 Dec late)",
+    "civic": "session_016CrbJLFjyG9SFuN6iBkNm6 (rotated 1 Dec late)",
+    "library": "session_016CrbJLchHc3pZTHYudmg4D (rotated 1 Dec late)",
+    "cyber": "session_016CrbJKJWNfj1J68d46muMT (rotated 1 Dec late)",
+    "live": "session_016CrbJLEL95wbzcGXGLSJos (rotated 1 Dec late)",
+    "synthetic": "session_016CrbJNHyDRTXXSTY3HSNZ4 (rotated 1 Dec late)",
+    "ontologist": "session_016CrbJMXuLsMb1JSmCNukZg (rotated 1 Dec late)",
+    "correspondent": "session_016CrbJNZdJWYa56WquGDySr (rotated 1 Dec late)",
+    "checker": "session_016CrbJLsPahH5toDcB2n9Q5 (rotated 1 Dec late)",
+    "backup": "session_016CrbJNUYx6YHF2yed4teVT (rotated 1 Dec late)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
