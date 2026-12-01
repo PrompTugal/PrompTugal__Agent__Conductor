@@ -979,6 +979,10 @@
     {
       "at": "2026-12-01T21:38Z",
       "event": "cl-6.video seeded AgileCell__Video__PrompTugal-News on dev: 2aecd74 key alone, c1ed1a4 CI seed and pin (from Agent__Infrastructure 574c4b2, not 124b6fd), 6dda0f6 state and docs; signers CI green. Asked security to confirm 574c4b2 is a passed version and post-review. Higgsfield's key and work wait on security's yes on infra's key route."
+    },
+    {
+      "at": "2026-12-01T21:39Z",
+      "event": "Security: 574c4b2 is the latest passed seed (124b6fd, then a84e872, then 574c4b2); c1ed1a4's four CI files are byte-identical. The video cell's first commits pass post-review (Agent__Security 7dcbddf). Before the first tag: no keyed transfer links, and the first manifest goes to security. Relayed to video."
     }
   ],
   "waiting_on": [
