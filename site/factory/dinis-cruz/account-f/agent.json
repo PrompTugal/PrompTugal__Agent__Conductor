@@ -599,6 +599,10 @@
     {
       "at": "2026-12-01T03:50Z",
       "event": "ontologist D25 data all LIVE (places 1873d7d76, v0.1.2538). Ratchet: 60 served files still cite WS (articles 30/89 cit journalist-Dinis, api/v1/articles 16/65, newsroom 8/25 dev, investors 4/4 dev applying, summit 2/4 Dinis one-off). dev asked to lower baseline (32 lines). Remaining ontologist: 71 copies (ws-copies), Feedzai CTO line + P25 marker patch."
+    },
+    {
+      "at": "2026-12-01T04:00Z",
+      "event": "dev: home 'Withdrawn' rows = R1/R2 stubs by reviewer@PrompTugal.vicky (30 Nov) not in withdrawn.json; frontOrder skip + gate guard with security (e21da181); stubs themselves Vicky lane -> info on s8-story-findings. Baseline reconciled to 60 (v0.1.2540: articles 30, api articles 16, newsroom 8, investors 4, summit 2). DN storm lead live v0.1.2540. Next dev: items 2,3, Latest (outlet_headlines flag)."
     }
   ],
   "waiting_on": [
