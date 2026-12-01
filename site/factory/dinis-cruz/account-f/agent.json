@@ -639,6 +639,10 @@
     {
       "at": "2026-12-01T06:34Z",
       "event": "Dev: LIVE v0.1.2549 (Your town guard, security passed). Latest stream v4 built (patch c89a0297: outlet rows no headline, our 3 newest with headlines, new gate check) with security. Event feeds: Algarve (Lagos 53 cleared; Tavira 44 + Teatro das Figuras 9 filtered) and Lisboa AgendaLX (325 upcoming, counts until rights marks). Next: Today&tomorrow, briefing band, phone order, then newsroom 8."
+    },
+    {
+      "at": "2026-12-01T06:36Z",
+      "event": "Rights b267fa1: AgendaLX (Lisboa, 423) HOLD counts-only; robots.txt refuses ClaudeBot/GPTBot/CCBot etc. Asked data + events for UA, robots check, schedule; stop under R13 if a refused agent was used, keep data for Dinis. Dev told counts-only."
     }
   ],
   "waiting_on": [
