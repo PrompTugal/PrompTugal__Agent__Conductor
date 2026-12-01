@@ -439,6 +439,10 @@
     {
       "at": "2026-12-01T01:03Z",
       "event": "dev correction: /organisations/feedzai/ not served (on 12 Nov inventory, deploy-excluded). Live served WS citations far above rights' 5: 473 served files (api 207, companies 104, data 63, desks 54, orgs 20, board 18, articles 6, design 1). dev building ratchet gate (baseline 473, fail on new/increased, only lowers) for security. Sent to rights; asked how served desks/board files are handled; asked dev for desks/board breakdown."
+    },
+    {
+      "at": "2026-12-01T01:05Z",
+      "event": "rights D24: accepts ratchet; LIVE gap 473 served files vs Dinis's 11 Nov rule. Conductor deadlines: company pages zero by 2026-12-03T01:00Z, rest by 2026-12-08T01:00Z; 6 article files wait on Dinis (Vicky lane). Quick stop (exclude no-other-source files; drop WS refs in api/data/twins) + ratchet conditions + board split -> dev. Companies -> ontologist. Desks -> owners after dev list. Info card -> decisions."
     }
   ],
   "waiting_on": [
@@ -685,5 +689,9 @@
   },
   "roster": {
     "social": "session_016CrbJKedr1BCfqRXVjqNjh"
+  },
+  "deadlines": {
+    "websummit_companies_zero": "2026-12-03T01:00Z",
+    "websummit_rest_zero": "2026-12-08T01:00Z"
   }
 }
