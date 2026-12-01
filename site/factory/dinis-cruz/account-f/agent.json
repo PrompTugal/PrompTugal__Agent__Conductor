@@ -515,6 +515,10 @@
     {
       "at": "2026-12-01T02:56Z",
       "event": "infra: Pages video OK with limits (file 100MB refuse, repo/site ~1GB, 100GB/mo soft; ~11MB/min 720p). Proposal (1) separate media repo + Pages at media.promptugal.news via IaC, <=25MB MP4, rollover ~800MB; (2) S3+CloudFront lasting (Dinis/abp). Told infra draft PR (security read; Dinis merges + DNS). Card videos-hosting to decisions (a/b/c, rec a). videos: no binaries in website or News__Videos."
+    },
+    {
+      "at": "2026-12-01T02:57Z",
+      "event": "videos native player draft with security (home 74caf41; preload none, VTT required, relative only, no 3rd party; not wired, no CSP change, no files). Told videos: media.promptugal.news option would need that one origin in player + CSP; note only, wait for Dinis."
     }
   ],
   "waiting_on": [
