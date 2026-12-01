@@ -731,6 +731,10 @@
     {
       "at": "2026-12-01T07:28Z",
       "event": "Data: 17 missed sources read 07:14-07:22Z, released a258a1a (v0.1.181 live 07:23Z): weather (ipma, meteoalarm, open-meteo-london), tfl, nvd, euvd fresh; social + youtube-replays 403 gaps. Starvation fix 6b6a349 (per-source time limit, shortest-first) released without prior review: sent to security post hoc; data told collect/ changes need review first."
+    },
+    {
+      "at": "2026-12-01T07:29Z",
+      "event": "Security post-review PASS: data 6b6a349 and a258a1a (signed, no new host/credentials). Data to send collector changes as patches before release."
     }
   ],
   "waiting_on": [
