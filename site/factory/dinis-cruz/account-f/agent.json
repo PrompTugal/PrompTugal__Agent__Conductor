@@ -739,6 +739,10 @@
     {
       "at": "2026-12-01T07:32Z",
       "event": "Civic v0.1.98 live (264ae18, CI green): London copy from data feed 1 Dec 07:04Z (25 notices), security-reviewed. Stale: IMPIC files 29 Nov; 7 of 16 council sites unread. Waiting on decisions (history/**, board/team/civic/**) and Dinis (plates-in-history)."
+    },
+    {
+      "at": "2026-12-01T07:42Z",
+      "event": "Places 1 Dec morning: 36 homes refreshed and pushed (5 dated 1 Dec; stalest Monchique 16 Nov, Castro-Marim 24 Nov); now/*.json not rewritten (gap). Site sync still stopped: P11c lapsed (Dinis reinstate). Also blocked on P11 (now/*.json, history/**) and places-wake prompt."
     }
   ],
   "waiting_on": [
