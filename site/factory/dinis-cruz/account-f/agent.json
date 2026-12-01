@@ -899,6 +899,10 @@
     {
       "at": "2026-12-01T21:15Z",
       "event": "London sprint. Dinis in cl-6.maestro's session (event 2047fcfc-5ada-4fd0-bc44-65fa9d32a39d, 21:14:24Z): \"I have a number of meetings tomorrow in central london which would be very powerful if we can get this site to the next level\". Maestro's plan: (1) phone homepage, (2) London view (place.london page and strikes, data.london feeds), (3) a 'start here' page, (4) a link list to maestro by 07:30 London. Target 08:00 London on 2 Dec. Routed: cl-6.homepage leads; briefed dev, designer, places, data, rights, security."
+    },
+    {
+      "at": "2026-12-01T21:16Z",
+      "event": "cl-6.dev accepts London sprint work under standing rules (security byte check, no IPMA values or outside headlines on home, R19 off, phone checks at 320-390px). Blocker: dev won't run sync-places (P11c lapsed 30 Nov), so the London page needs P11c from Dinis or an ordinary release patch. Sent to maestro for Dinis tonight; homepage told to plan a fallback."
     }
   ],
   "waiting_on": [
