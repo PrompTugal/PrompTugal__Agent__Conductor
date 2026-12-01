@@ -503,6 +503,10 @@
     {
       "at": "2026-12-01T02:55Z",
       "event": "DINIS (my session ~02:48Z, event ~12fe9221, decisions to verify+record): move cl-6 into agile cells; homepage cell first (correspondent, designer, strategist, viewer, agents, synthetic); big homepage review then changes; published Portugal news Instagram video onto home via our built-in player (not YT/IG embed), past-videos section; new video-making agent here. Routed: decisions (record), maestro (cells brief, homepage cell, video agent, which social session live), designer (lead review), synthetic (reader tests), correspondent (latest-news map), videos (video source, player, serving plan)."
+    },
+    {
+      "at": "2026-12-01T02:51Z",
+      "event": "maestro: same direction from Dinis in its session; reading other maestros' work read-only (Site__Agent__Maestro, Studio, AgileCell repos: cell model, video pipeline, 30 Nov PrompTugal news video); briefs (cells, homepage cell, video agent) to come, then sessions. Social live = session_016CrbJKedr1BCfqRXVjqNjh; old JMyN2 archived, dropped from roster."
     }
   ],
   "waiting_on": [
@@ -741,7 +745,7 @@
     "live": "session_016CrbJMc7qc59eSmeqUAW6q",
     "cyber": "session_016CrbJLwU9iQ41Xv3q2VZwk",
     "bulletins": "session_016CrbJN84epGHrjZ5CT51bY",
-    "social": "session_016CrbJMyN2aLFYQ5HJR3HqP",
+    "social": "session_016CrbJKedr1BCfqRXVjqNjh (old SovereignWebsite social session_016CrbJMyN2aLFYQ5HJR3HqP archived, per maestro 1 Dec)",
     "rights": "session_016CrbJJ4rKxNqiEKKhAaWAT",
     "synthetic": "session_016CrbJMS4781bAVGCP7qfap",
     "sherpa": "session_016CrbJMWWVdEEuaqxoSn7QC",
