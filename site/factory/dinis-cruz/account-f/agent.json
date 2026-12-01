@@ -547,6 +547,10 @@
     {
       "at": "2026-12-01T03:16Z",
       "event": "rights latest_news ruling 8d06f6d: format OK as pointer; none of 87 outlets cleared (terms unread); checking Postal do Algarve, Barlavento, Campeao das Provincias first; contracts = Dinis. Latest stream/town headlines stay off; own signed stories OK. decisions widened ws-copies-delete to +40 ws-* captures. investors D25 patch 653a882 (one 'Web Summit's app' row x4 langs) outside its grant -> dev to apply with baseline + security."
+    },
+    {
+      "at": "2026-12-01T03:18Z",
+      "event": "weather D25: storm page (News__Weather data/storms/charles.json) 4 WS URLs removed/replaced (DN cite), local ed900a2 with security; weather refresh at 07:17Z wake. maestro proposal c03fec3: Studio player first, YT interim; credits asked of c.maestro. Dinis lines: (1) 'yes, start the homepage cell and the video cell' (maestro's session, R4); (2) 'yes, the built-in Studio player on the homepage' [+ 'and YouTube in the meantime']; (3) 'own the video cell' (rec) | 'borrow c.newsreel only' -> decisions card homepage-cell-start. designer video band spec 134f143 (absent unless rights/files/captions/transcript; 16:9 poster; synthetic label; <=1.2 phone screens)."
     }
   ],
   "waiting_on": [
