@@ -447,6 +447,10 @@
     {
       "at": "2026-12-01T01:07Z",
       "event": "Option A on website dev 5fcfe7bc9 (sha 218df7a9): served WS pages 63->55 (52 companies, 3 orgs; 148 citations); events -214, people -231, orgs -160. Security post-review requested. 5 data/stories/*-websummit folders (unserved held-back copies) -> Dinis card ws-copies-delete (delete recommended; data deletion is his). Companies batch after dev guard, due 3 Dec 01:00Z."
+    },
+    {
+      "at": "2026-12-01T01:36Z",
+      "event": "dev quick stop with security (guard v2, ratchet e7fd086, quick stop c72fc38; not live): served WS-citing files 473 -> 10 (only 3 Vicky articles x page/twin/API + segments.json). Host rule strips websummit sources from all companies/API/orgs; tracked desks/data/board/design files citing WS excluded from deploy (136, nothing deleted). Board 18 all citations (16 verified.json + brazil-1/10 tasks). Desks 54 by owner (outreach 28, journalist-vicky 11, ...). Rights' conditions met on paper once live. Sent to rights."
     }
   ],
   "waiting_on": [
