@@ -511,6 +511,10 @@
     {
       "at": "2026-12-01T02:53Z",
       "event": "decisions signed Dinis's homepage-cell direction a697e17 (event 049b28a5, 02:48:29Z, my session; 12fe9221 was a tool result - my error). Direction not grant; review/changes within existing grants; cell sessions + video agent need maestro proposal then Dinis words in maestro's session (card homepage-cell-start). videos: no trace of 30 Nov video; player YouTube-only; native player plan (preload none, media-src self) -> drafting for security; no binaries until infra on Pages hosting; rights on elements. Routed infra, rights, videos, maestro."
+    },
+    {
+      "at": "2026-12-01T02:56Z",
+      "event": "infra: Pages video OK with limits (file 100MB refuse, repo/site ~1GB, 100GB/mo soft; ~11MB/min 720p). Proposal (1) separate media repo + Pages at media.promptugal.news via IaC, <=25MB MP4, rollover ~800MB; (2) S3+CloudFront lasting (Dinis/abp). Told infra draft PR (security read; Dinis merges + DNS). Card videos-hosting to decisions (a/b/c, rec a). videos: no binaries in website or News__Videos."
     }
   ],
   "waiting_on": [
