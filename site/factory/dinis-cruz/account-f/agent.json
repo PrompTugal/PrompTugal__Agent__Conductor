@@ -591,6 +591,10 @@
     {
       "at": "2026-12-01T03:45Z",
       "event": "ontologist D25 LIVE: batch 1 orgs 8220dc084, 2a events da346fafb (security post-review passed). With security: batch 3 wikipedia (cdfb890, WS addresses stripped), places reworked 67a2582 (parque, pavilhao, fil, airport T1 restored on researcher sources; lisbon + meo re-sourced; disco-bar, social-club removed). Library asked to fix dangling page:organisations/microsoft pointer. Waiting Dinis: ws-copies (71)."
+    },
+    {
+      "at": "2026-12-01T03:48Z",
+      "event": "ontologist D25 batch 3 wikipedia LIVE 2d3f405e2 (security first): 0/2107 served pages cite WS attendee/session. Open: places 67a2582 with security; 71 story copies (Dinis ws-copies). Library: no live pointer to organisations/microsoft (f318564); only in history snapshot (withdrawn 12 Nov), left unedited."
     }
   ],
   "waiting_on": [
