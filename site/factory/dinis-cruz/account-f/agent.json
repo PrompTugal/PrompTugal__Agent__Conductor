@@ -995,6 +995,10 @@
     {
       "at": "2026-12-01T21:46Z",
       "event": "S8 self-checks continued, all clean: weather (48 commits), decisions (187), rights (48 own; 12 are GitHub-signed bot CNAME commits from 26 Nov), journalist (12; signer set per shell via GIT_CONFIG_* because .git/config is protected in its ABP; will re-check in the website clone before carrying the .sig files)."
+    },
+    {
+      "at": "2026-12-01T21:46Z",
+      "event": "Security rule: no signer (gpg.ssh.program) inside a working tree. Video's in-tree sshsig.mjs is not acceptable; it must convert its key to OpenSSH and use ssh-keygen, or use a fixed sha256-checked copy outside the repo. Relayed to video, devops (restart notes) and maestro (other accounts). More clean self-checks: data, synthetic (43 plus website key commit), observability (14 plus ad9990f04; 3 older shared-key observability@ commits belong to the previous session)."
     }
   ],
   "waiting_on": [
