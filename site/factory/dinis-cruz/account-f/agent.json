@@ -999,6 +999,10 @@
     {
       "at": "2026-12-01T21:46Z",
       "event": "Security rule: no signer (gpg.ssh.program) inside a working tree. Video's in-tree sshsig.mjs is not acceptable; it must convert its key to OpenSSH and use ssh-keygen, or use a fixed sha256-checked copy outside the repo. Relayed to video, devops (restart notes) and maestro (other accounts). More clean self-checks: data, synthetic (43 plus website key commit), observability (14 plus ad9990f04; 3 older shared-key observability@ commits belong to the previous session)."
+    },
+    {
+      "at": "2026-12-01T21:53Z",
+      "event": "Checker S8 self-check clean (28 home commits plus 7b2a0413d). Security: IaC #44 (PrompTugal__News__Data__London) passes; Dinis's 21:51:51Z words in data.london's session verified. That message also says 'start cl-6.london', but outside maestro's session; R4 question sent to maestro and abp."
     }
   ],
   "waiting_on": [
