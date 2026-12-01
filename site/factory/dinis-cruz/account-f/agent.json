@@ -443,6 +443,10 @@
     {
       "at": "2026-12-01T01:05Z",
       "event": "rights D24: accepts ratchet; LIVE gap 473 served files vs Dinis's 11 Nov rule. Conductor deadlines: company pages zero by 2026-12-03T01:00Z, rest by 2026-12-08T01:00Z; 6 article files wait on Dinis (Vicky lane). Quick stop (exclude no-other-source files; drop WS refs in api/data/twins) + ratchet conditions + board split -> dev. Companies -> ontologist. Desks -> owners after dev list. Info card -> decisions."
+    },
+    {
+      "at": "2026-12-01T01:07Z",
+      "event": "Option A on website dev 5fcfe7bc9 (sha 218df7a9): served WS pages 63->55 (52 companies, 3 orgs; 148 citations); events -214, people -231, orgs -160. Security post-review requested. 5 data/stories/*-websummit folders (unserved held-back copies) -> Dinis card ws-copies-delete (delete recommended; data deletion is his). Companies batch after dev guard, due 3 Dec 01:00Z."
     }
   ],
   "waiting_on": [
