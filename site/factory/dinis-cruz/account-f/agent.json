@@ -399,6 +399,10 @@
     {
       "at": "2026-11-30T09:47Z",
       "event": "Derive A/B settled as A: programme cites Dinis's 11 Nov rule (agenda.json frozen; build keeps WS-only out of served output). Ontologist changes derive.mjs, dev checks features + releases, security before/after. rights D21: history copies redaction -> Dinis with P22 (decisions card); agenda.json served only if data/events feeds served output (dev to confirm). security: brazil-1 redaction go; slug question + login-gate correction -> rights."
+    },
+    {
+      "at": "2026-12-01T00:41Z",
+      "event": "maestro: new agent cl-6.social@PrompTugal.dinis (session_016CrbJKedr1BCfqRXVjqNjh, home PrompTugal__Agent__Social, key sha256:d00fb12821a13d71 at 6cfad86, grant 2026-12-01__social-promptugal-start at 63d32cc). Added to roster. Key add to website board/keys.json: asked abp to confirm record in force and name writer (conductor doesn't write website). Asked abp for P11c state after 23:59Z 30 Nov (no extension seen here)."
     }
   ],
   "waiting_on": [
@@ -642,5 +646,8 @@
     "synthetic": "session_016CrbJMS4781bAVGCP7qfap",
     "sherpa": "session_016CrbJMWWVdEEuaqxoSn7QC",
     "researcher": "session_016CrbJMo1RxSSek8dG1KAgr"
+  },
+  "roster": {
+    "social": "session_016CrbJKedr1BCfqRXVjqNjh"
   }
 }
