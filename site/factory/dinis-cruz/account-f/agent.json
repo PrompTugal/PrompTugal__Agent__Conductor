@@ -671,6 +671,10 @@
     {
       "at": "2026-12-01T06:46Z",
       "event": "Rights to events: reword provenance to name only shown sources (Lagos, AgendaLX/CM Lisboa); drop Tavira/Teatro das Figuras; optional 'Some agendas are held back until their reuse terms are confirmed'."
+    },
+    {
+      "at": "2026-12-01T06:47Z",
+      "event": "Security PASS: events R19 refresh (dea128e0, home 0fc3631); filter complete across build/live/past. Ships after IaC #34-36 (Dinis)."
     }
   ],
   "waiting_on": [
