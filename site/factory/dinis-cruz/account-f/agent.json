@@ -1051,6 +1051,10 @@
     {
       "at": "2026-12-01T22:33Z",
       "event": "Dev drafted the by-place 'sections' schema (Agent__Dev d05d86c, review/2026-12-01-by-place-sections-schema.patch, 99a8eb29): keys week, local_news, council, transport, weather_sea, business, public_data; each with a status (filled/partial/gap/linked); items need url and read_at; gaps stays top-level. Lisboa passes; Faro and Loulé need renames (sent to them by dev). Waits for security's byte check, then release. faro.json size is OK. Rights: Faro's 34 older cm-faro.pt entries are held from display until each is checked; terms checks queued for 17 routes, after the London/TfL checks."
+    },
+    {
+      "at": "2026-12-01T23:41Z",
+      "event": "Maestro rotation (Dinis 23:33Z in maestro's session): journalist -> session_016CrbJLKhavAwkyS5igaMpF, decisions -> session_016CrbJLZR6mP6QgFcCjnV5a, security@dinis -> session_016CrbJJxnyWxSU86wM2iura. Old sessions retitled '[being refreshed]'. Roster updated. The journalist's .sig carry (417a3c8) and decisions' records follow to the new sessions."
     }
   ],
   "waiting_on": [
@@ -1313,11 +1317,14 @@
     "place.london": "session_016CrbJKifSCoGBhUJDMMjpN (only it edits London, Dinis 26 Nov)",
     "devops": "session_016CrbJK7qgEKhvrRXNs9wCo (wakes 08:07 Lisbon, trig_01JkWz1fjbLfzWDfNwoh3CxH)",
     "data.london": "session_016CrbJMrN6VztFm2YVXmp3b",
-    "journalist": "session_016CrbJNYGCQ9RLyq8e7aVU7 (wakes 07:57, 18:57 Lisbon, trig_01ViGgyUxAJcR6QuyyjVreh4; last wake failed on Opus limit)",
+    "journalist": "session_016CrbJLKhavAwkyS5igaMpF (rotated 1 Dec 23:33Z from session_016CrbJNYGCQ9RLyq8e7aVU7; wake trig_016ctshagcKYGvPp4eEbDMiV)",
     "telemetry": "session_016CrbJKQ8xgNBKsWaaetm7x",
     "place.loule": "session_016CrbJJWHXbX15VWQrNLGtu",
     "place.faro": "session_016CrbJL47y97pABEuT8LvN8",
-    "place.lisboa": "session_016CrbJKoZ7vUiankknn223D"
+    "place.lisboa": "session_016CrbJKoZ7vUiankknn223D",
+    "decisions": "session_016CrbJLZR6mP6QgFcCjnV5a (rotated 1 Dec 23:33Z from session_016CrbJMwTgwKXwaYUTEopQk)",
+    "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
+    "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
