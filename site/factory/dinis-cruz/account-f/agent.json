@@ -695,6 +695,10 @@
     {
       "at": "2026-12-01T07:04Z",
       "event": "Security: home events band v4 passed and releasing (cuts ', por/de' and ' - '; 8 rows dropped today). One AgendaLX exhibition title names an artist in its own wording; forwarded to rights (accept or new rule), cc dev."
+    },
+    {
+      "at": "2026-12-01T07:05Z",
+      "event": "Rights: AgendaLX exhibition title naming the artist accepted (public professional, organiser's title); no new rule; band may release."
     }
   ],
   "waiting_on": [
