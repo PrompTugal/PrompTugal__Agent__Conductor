@@ -559,6 +559,10 @@
     {
       "at": "2026-12-01T03:22Z",
       "event": "synthetic comparison check c664f3a; designer corrected section (b) in place, ranking v3 stands. dev: website /storm/charles (2 files, 10 cit) built by dev's storm.mjs from Vicky-lane desk desks/dev-vicky/storm/charles.json -> told dev to drop WS-only lines in storm.mjs (use weather's DN source for Day 2 cancellation), baseline -2, via security; Vicky data + 4 article files untouched (s8-story-findings). dev now on homepage item 1 + quick stop v4b."
+    },
+    {
+      "at": "2026-12-01T03:24Z",
+      "event": "security: quick stop v4b passed, dev releasing (107 files/278 cit, brazil-1.json excluded). Gate on v0.1.2535: ontologist changed ws-citations-baseline.json outside policy (415a2968f) - my instruction 'lower baseline in same commit' was wrong for owners without the path. abp asked: (a) lowering-only grant or (b) dev lowers. Interim: owners leave baseline, dev lowers after each fix."
     }
   ],
   "waiting_on": [
