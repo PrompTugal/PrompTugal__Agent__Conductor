@@ -723,6 +723,10 @@
     {
       "at": "2026-12-01T07:24Z",
       "event": "Weather gap note released after security pass (PrompTugal__News__Weather 0f74315); ledger untouched. Weather waits on data's rerun."
+    },
+    {
+      "at": "2026-12-01T07:25Z",
+      "event": "Dev: items 7 (Lisbon-morning briefing) and 8 (phone order) built, with security (47dc7094). Held: dropping hidden home design variants a-g (188 KB HTML, switcher) needs Dinis to pick E; new Dinis card 'home-design-e'. Dev next: newsroom 8 (D25)."
     }
   ],
   "waiting_on": [
