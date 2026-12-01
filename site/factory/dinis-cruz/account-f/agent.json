@@ -935,6 +935,10 @@
     {
       "at": "2026-12-01T21:20Z",
       "event": "Telemetry catch-up (Agent__Telemetry now.md): conductor session $652.20 in 124.6 h ($4.88/h over 48 h), context 190,065. Eleven roles over their 16 Nov per-day budgets (flagged to accountant). 75 sessions, 11 running. It missed 3 readings."
+    },
+    {
+      "at": "2026-12-01T21:20Z",
+      "event": "Security HOLD scope (a532a6e): does not stop dev's releases or the London sprint; it covers only shared-key commits under cl-6 names, keys.json writes by video, homepage and higgsfield, and the higgsfield entry. abp ruling on the four articles: the author's key signs, so cl-6.conductor signs with conductor-promptugal-cl-6-2 over the unchanged bytes, making only .sig files in its own state area; a website writer (the journalist, after Dinis's attach) carries them unchanged; security checks. The journalist-as-publisher route is the open publishers-consent question and needs Dinis. Asked dev for the gate's sign namespace, bytes and paths."
     }
   ],
   "waiting_on": [
@@ -989,6 +993,10 @@
     {
       "what": "F50 (cl-6.synthetic): page footers say 'Edited by' three named editors while stories say an agent made them. Dinis's (what readers are told about who made the work); cl-6.decisions@dinis is putting it to him without naming the editors.",
       "since": "2026-11-26T20:15Z"
+    },
+    {
+      "what": "Conductor task: make .sig files for the 4 superseded-key articles with conductor-promptugal-cl-6-2 (abp ruling 21:20Z), once dev sends the namespace, bytes and paths; then hand them to cl-6.journalist to carry (needs Dinis's website attach).",
+      "since": "2026-12-01T21:20Z"
     }
   ],
   "sessions_started": [
