@@ -615,6 +615,10 @@
     {
       "at": "2026-12-01T04:42Z",
       "event": "rights home-weather 64f4b5e: free home = Dinis money call; MET Norway (api.met.no, CC BY 4.0) candidate -> decisions card home-weather (week 16.4; new host via abp+security). events: data.promptugal.news has 96 Algarve/325 Lisbon upcoming events; events site stale (21 Nov), refresh patch needs security re-review + key; dev asked to feed chip from data API; researcher asked Faro 17 Dec source to cl-6.data. maestro: events/bulletins keys blocked on IaC #34-#37 (Dinis merges), #39 media; maestro putting merges to Dinis; infra asked if events needs own key PR."
+    },
+    {
+      "at": "2026-12-01T04:55Z",
+      "event": "LIVE v0.1.2543 homepage item 3 Signals strip (value-free weather chip). Events chip from data site by-place feeds with security (b19db004): '421 events coming up · 64 on 1 Dec', links events.promptugal.news; no new host. security passed events refresh (202d0565, be24aa7). infra: events needs no IaC PR; own key PR in News__Events after Dinis merges #34-#36. researcher Faro source to data (algarveevolution.pt, all rights reserved)."
     }
   ],
   "waiting_on": [
