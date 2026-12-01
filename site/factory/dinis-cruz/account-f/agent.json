@@ -1039,6 +1039,10 @@
     {
       "at": "2026-12-01T22:33Z",
       "event": "Rights ruling on place sections (Agent__Rights 4b9ef21): local_news outlet name only; council and transport titles as fact-pointers (operator list needed); weather_sea no IPMA values on metered pages (D6); the rest as on the home. Forwarded to loule and faro."
+    },
+    {
+      "at": "2026-12-01T22:33Z",
+      "event": "Faro stopped using the fetch service and moved its 19 cm-faro.pt items to held/ (not synced); commits signed with its own key. 34 older November cm-faro.pt entries asked of rights. Security rulings (473e6a3): place files signed by each place agent's own key, which needs a dev place-id-to-key mapping patch under P11c before any sync; refusals are respected; the workaround is not acceptable; 107 KB is dev's call. Routed the mapping patch to dev."
     }
   ],
   "waiting_on": [
