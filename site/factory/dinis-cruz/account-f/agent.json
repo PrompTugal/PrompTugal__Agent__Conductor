@@ -479,6 +479,10 @@
     {
       "at": "2026-12-01T02:40Z",
       "event": "maestro relays Dinis S8 decision (\"yes cl-6 should contain the observability for all PrompTugal sites\"); NOT in force until decisions' signed record (words, session, event_uuid) + abp applies. Then: cl-6.observability publishes key to board/keys.json (security before/after), retire shared key 32dP45eS... for that role. Maestro asked Dinis to stop the older other-account session."
+    },
+    {
+      "at": "2026-12-01T02:42Z",
+      "event": "S8 observability part IN FORCE: Dinis 02:39:01Z in maestro's session, event c3f85b9f, \"yes cl-6 should contain the observability for all PrompTugal sites\"; decisions record 638e87c. cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) holds observability@PrompTugal.dinis for all sites. Sent: abp apply + keys.json swap; observability hold until abp, then security before/after push; security update finding. Open with Dinis: retire shared key 32dP45eS..., stop session_018yvwt."
     }
   ],
   "waiting_on": [
@@ -724,7 +728,8 @@
     "researcher": "session_016CrbJMo1RxSSek8dG1KAgr"
   },
   "roster": {
-    "social": "session_016CrbJKedr1BCfqRXVjqNjh"
+    "social": "session_016CrbJKedr1BCfqRXVjqNjh",
+    "observability": "session_016CrbJK6qQvXVy64vKPgEe1"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
