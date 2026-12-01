@@ -475,6 +475,10 @@
     {
       "at": "2026-12-01T02:35Z",
       "event": "ratchet live v0.1.2533 (53fb65e1e), security passed (post-review pending); baseline 447 served files (narrow pattern). Quick stop v3 next with security (to 10 narrow / 107 whole-host). Dev fixes for ontologist batch (graph marker for 74 pages; 102 'topic:undefined') with security (review/2026-12-01-companies-batch-fixes.patch); 705-file batch + fixes pass full gate (2,493 pages) in scratch; ontologist releases after fixes on dev. Advisory: 55/2,102 pages cite attendee/session (companies 52, orgs 3)."
+    },
+    {
+      "at": "2026-12-01T02:40Z",
+      "event": "maestro relays Dinis S8 decision (\"yes cl-6 should contain the observability for all PrompTugal sites\"); NOT in force until decisions' signed record (words, session, event_uuid) + abp applies. Then: cl-6.observability publishes key to board/keys.json (security before/after), retire shared key 32dP45eS... for that role. Maestro asked Dinis to stop the older other-account session."
     }
   ],
   "waiting_on": [
