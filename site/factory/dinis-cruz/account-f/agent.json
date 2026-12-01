@@ -407,6 +407,10 @@
     {
       "at": "2026-12-01T00:43Z",
       "event": "P11c LAPSED 2026-11-30T23:59:59Z, no extension; abp removed dev's grant (v1.7.26); decisions card now 'reinstate'. Told dev (no sync) and places. Live place homes frozen at v0.1.2515. cl-6.social record verified but needs security's read before abp applies; website key entry is a one-way trust step needing Dinis's words and a stated need -> asked maestro why; key add held."
+    },
+    {
+      "at": "2026-12-01T00:44Z",
+      "event": "maestro: drop cl-6.social website key entry (drafts in own home only; key stays in site/keys/cl-6.social.json). Security asked to read record 63d32cc and report to abp. Nothing to route."
     }
   ],
   "waiting_on": [
