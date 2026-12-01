@@ -727,6 +727,10 @@
     {
       "at": "2026-12-01T07:25Z",
       "event": "Dev: items 7 (Lisbon-morning briefing) and 8 (phone order) built, with security (47dc7094). Held: dropping hidden home design variants a-g (188 KB HTML, switcher) needs Dinis to pick E; new Dinis card 'home-design-e'. Dev next: newsroom 8 (D25)."
+    },
+    {
+      "at": "2026-12-01T07:28Z",
+      "event": "Data: 17 missed sources read 07:14-07:22Z, released a258a1a (v0.1.181 live 07:23Z): weather (ipma, meteoalarm, open-meteo-london), tfl, nvd, euvd fresh; social + youtube-replays 403 gaps. Starvation fix 6b6a349 (per-source time limit, shortest-first) released without prior review: sent to security post hoc; data told collect/ changes need review first."
     }
   ],
   "waiting_on": [
