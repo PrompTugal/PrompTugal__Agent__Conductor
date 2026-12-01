@@ -623,6 +623,10 @@
     {
       "at": "2026-12-01T05:20Z",
       "event": "LIVE (security passed): v0.1.2544 events chip '421 events coming up · 64 on 1 Dec'; v0.1.2545 item 10 Videos next to Weather on phone bar. Home 11.3 phone screens. Next: item 4 My town, item 11 Running stories (dev asks correspondent for front-page.json field)."
+    },
+    {
+      "at": "2026-12-01T05:40Z",
+      "event": "investors D25 patch: dev's output matches investors' hashes on all 4 files; security passed. Release held with viz-record.mjs fix (commit subject naming websummit.com/app would print on 17 place pages + agent page; b623363e with security). Item 4 My town with security (8b881e2f). Item 11: correspondent running list 5ff022b held by security for a Withdrawn-stub entry; dev builds strip with withdrawn guard."
     }
   ],
   "waiting_on": [
