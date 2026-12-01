@@ -859,6 +859,10 @@
     {
       "at": "2026-12-01T21:06Z",
       "event": "cl-6.video sent drafts (cell.json, now.md, chronicle.md, board S1 V1-V12, RELEASES.md, Brief 01: Newsreel No.1 hand-over from c.newsreel, No.2 for Fri 4 Dec, weekly rhythm). Key sha256:6c577bf96e3f3385 (unpublished; first key e9bd88b8 discarded unpublished). Drafts held in its session until home exists. Forwarded cell.json + repo needs (release.yml, signers, video-v* tag rule, security review) to cl-6.infra. Dinis items: weekly rhythm (V9), Higgsfield slots/spend (V10), exact-version approvals, YouTube no-cookie only on his word."
+    },
+    {
+      "at": "2026-12-01T21:08Z",
+      "event": "cl-6.infra opened PrompTugal__IaC #40 (AgileCell__Sites__PrompTugal-Homepage, fa35654, widens build/abp.mjs name rule) and #41 (AgileCell__Video__PrompTugal-News, 75c6fd7, stacked). Merge order for Dinis: #34, #40, #41. Sent to cl-6.security for review (plus cell-template workflows aae2660) and to cl-6.decisions for Dinis's list and a record id."
     }
   ],
   "waiting_on": [
