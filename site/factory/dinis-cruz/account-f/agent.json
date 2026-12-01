@@ -963,6 +963,10 @@
     {
       "at": "2026-12-01T21:36Z",
       "event": "Security: IaC #34-#42 merged at Dinis's word to infra (21:29:29Z, verified at source). Events' R19 refresh and key PR unblocked, sent to security. #43 (London sites) code passes; the sites go on only after each repo's seed lands and security post-reviews it. Homepage and video told: key commit, seed from 124b6fd, then security post-review."
+    },
+    {
+      "at": "2026-12-01T21:37Z",
+      "event": "Events sent its key branch (key/cl-6.events 9d28154 on dev 26fbbb7) and R19 refresh patch (0169741b72f55bce) to security. Blocker: who opens the key PR in News__Events (its grant names News__Data and a retired tool; R7 says a person sends PRs). Asked abp to correct the grant or give Dinis's line; events holds."
     }
   ],
   "waiting_on": [
