@@ -775,6 +775,10 @@
     {
       "at": "2026-12-01T08:55Z",
       "event": "Rights 08:53Z wake (d8b1874): no HOLD, grant v1.7.28 unchanged, register 29. WS counts differ: source tree 159 files/257 cites; dev 'served' 107/278; baseline 46. Asked dev for one reconciled table. Rights' open Dinis items: D6, R19, D3, D5, SkylineWebcams, YouTube/Instagram one-liner, headline+link as quotation (84 outlets), own-video files+credits, home IPMA."
+    },
+    {
+      "at": "2026-12-01T08:59Z",
+      "event": "Dev WS reconciliation (v0.1.2558): D25 measure = SERVED 46 files / 156 cites (article pages 30/89, article API 12/20, segments 1/37, search index 1/6, /summit/ 2/4). 107/278 was the same measure at 02:00Z. Source tree 311/2074 (not served). Rights' 159/257 not reproducible; rights asked by dev for method. Remainder all rests on 25 article sources (Vicky lane via Dinis) + /summit/ (Dinis one-off)."
     }
   ],
   "waiting_on": [
