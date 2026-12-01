@@ -975,6 +975,10 @@
     {
       "at": "2026-12-01T21:38Z",
       "event": "abp policy v1.7.32: key_branch text for events and 7 other roles fixed to name their own repo; the agent does not open PRs. Events' key PR is route 1 only: Dinis's line \"yes to cl-6.events opening one key PR from key/cl-6.events to dev in PrompTugal__News__Events\" (in abp's session or recorded by decisions), or a person opens it. Relayed to events; put to Dinis."
+    },
+    {
+      "at": "2026-12-01T21:38Z",
+      "event": "cl-6.video seeded AgileCell__Video__PrompTugal-News on dev: 2aecd74 key alone, c1ed1a4 CI seed and pin (from Agent__Infrastructure 574c4b2, not 124b6fd), 6dda0f6 state and docs; signers CI green. Asked security to confirm 574c4b2 is a passed version and post-review. Higgsfield's key and work wait on security's yes on infra's key route."
     }
   ],
   "waiting_on": [
