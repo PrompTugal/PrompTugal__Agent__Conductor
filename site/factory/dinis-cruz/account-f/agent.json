@@ -499,6 +499,10 @@
     {
       "at": "2026-12-01T02:49Z",
       "event": "ontologist companies batch on dev 415a2968f (v0.1.2534, gate OK 2,494 pages): count 2/2,106 served pages cite WS attendee/session (6 citations; orgs eco, tvi), from 55. Company pages at zero ahead of 3 Dec 01:00Z deadline. Ratchet baseline 447->100. Security asked for post-review. Next: eco/tvi + web-summit/network.json + 41 stories. Dinis asked about site/data refresh: answered (website releasing v0.1.2534; weather daily ~07Z normal; places frozen since P11c lapse; London never synced)."
+    },
+    {
+      "at": "2026-12-01T02:55Z",
+      "event": "DINIS (my session ~02:48Z, event ~12fe9221, decisions to verify+record): move cl-6 into agile cells; homepage cell first (correspondent, designer, strategist, viewer, agents, synthetic); big homepage review then changes; published Portugal news Instagram video onto home via our built-in player (not YT/IG embed), past-videos section; new video-making agent here. Routed: decisions (record), maestro (cells brief, homepage cell, video agent, which social session live), designer (lead review), synthetic (reader tests), correspondent (latest-news map), videos (video source, player, serving plan)."
     }
   ],
   "waiting_on": [
