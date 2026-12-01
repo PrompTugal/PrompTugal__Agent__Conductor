@@ -575,6 +575,10 @@
     {
       "at": "2026-12-01T03:31Z",
       "event": "rights: 3 wikipedia files kept with all WS addresses stripped (ontologist). decisions ws-copies-delete now rank 7.5 (71 files; 8 Dec needs Dinis). weather sent dev DN URL for storm lead (Day 2 cancelled, 10 Nov 19:45). content/summit/index.md (D25) has no writer (dev won't edit content/**, correspondent R6) -> abp asked for one-off or Dinis line; correspondent holds sources."
+    },
+    {
+      "at": "2026-12-01T03:33Z",
+      "event": "abp: content/summit/index.md needs Dinis one-off (no content/** owner in v1.7.28); exact grant_text for dev (correspondent drafts in desk, security reviews diff, spent after) -> decisions card summit-page-oneoff (+optional tagline). rights outlets 8107690: Barlavento reserved/quotation only, Postal no terms, Campeao reserved; 0 licensed, 84 unchecked; default outlet-name link only -> decisions card outlet-headlines (link only | quotation risk | write publishers | lawyer). Designer asked for link-only variant."
     }
   ],
   "waiting_on": [
