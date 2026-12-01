@@ -919,6 +919,10 @@
     {
       "at": "2026-12-01T21:18Z",
       "event": "abp on higgsfield: v0.1.2578 (32a0f66) is CI's own release (REALITY.md, version files), not reverted. Both key entries (0e5d9b9e2, 032f63c) to be reverted by dev after security reads them, unless Dinis says they stay; board/team/cl-6.higgsfield/** to be copied into the video home and then removed. One rule for the three: nothing outside their own home and no key until it exists; widening needs Dinis. Video accepts and records its mistake. Journalist (session_016CrbJNYGCQ9RLyq8e7aVU7) added to roster and sent the four article re-signs. Maestro is putting openssh-client to Dinis."
+    },
+    {
+      "at": "2026-12-01T21:19Z",
+      "event": "cl-6.data London read released (News__Data 92e35d1): carbon intensity, Thames tide, TfL bikepoint, roads and status all 200 at 21:15-21:17Z. Open-Meteo London is stale (07:22Z, 429 wait until 22:04Z). Data cannot schedule itself, so I set reminders to message it at 22:10Z (trig_01LjuPkoQxaYtr7mkZUsPX53) and 06:30Z (trig_01HVPzHtZy7XccrPXwaFr9LF)."
     }
   ],
   "waiting_on": [
