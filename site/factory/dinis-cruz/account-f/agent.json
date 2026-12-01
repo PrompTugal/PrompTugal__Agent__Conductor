@@ -507,6 +507,10 @@
     {
       "at": "2026-12-01T02:51Z",
       "event": "maestro: same direction from Dinis in its session; reading other maestros' work read-only (Site__Agent__Maestro, Studio, AgileCell repos: cell model, video pipeline, 30 Nov PrompTugal news video); briefs (cells, homepage cell, video agent) to come, then sessions. Social live = session_016CrbJKedr1BCfqRXVjqNjh; old JMyN2 archived, dropped from roster."
+    },
+    {
+      "at": "2026-12-01T02:53Z",
+      "event": "decisions signed Dinis's homepage-cell direction a697e17 (event 049b28a5, 02:48:29Z, my session; 12fe9221 was a tool result - my error). Direction not grant; review/changes within existing grants; cell sessions + video agent need maestro proposal then Dinis words in maestro's session (card homepage-cell-start). videos: no trace of 30 Nov video; player YouTube-only; native player plan (preload none, media-src self) -> drafting for security; no binaries until infra on Pages hosting; rights on elements. Routed infra, rights, videos, maestro."
     }
   ],
   "waiting_on": [
