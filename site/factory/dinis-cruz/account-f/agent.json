@@ -627,6 +627,10 @@
     {
       "at": "2026-12-01T05:40Z",
       "event": "investors D25 patch: dev's output matches investors' hashes on all 4 files; security passed. Release held with viz-record.mjs fix (commit subject naming websummit.com/app would print on 17 place pages + agent page; b623363e with security). Item 4 My town with security (8b881e2f). Item 11: correspondent running list 5ff022b held by security for a Withdrawn-stub entry; dev builds strip with withdrawn guard."
+    },
+    {
+      "at": "2026-12-01T06:15Z",
+      "event": "LIVE (security passed): v0.1.2547 investors D25 row + agent-panel WS-address fix (baseline 56: articles 30, api 16, newsroom 8, summit 2); v0.1.2548 item 4 'Your town' + item 11 'Running stories' (4 chips). Told dev: build Latest v4 (outlet-name links, flag off), Today&tomorrow counts-only, items 7 and 8 per designer; then newsroom 8. Rights asked if event titles may show on home."
     }
   ],
   "waiting_on": [
