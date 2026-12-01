@@ -563,6 +563,10 @@
     {
       "at": "2026-12-01T03:24Z",
       "event": "security: quick stop v4b passed, dev releasing (107 files/278 cit, brazil-1.json excluded). Gate on v0.1.2535: ontologist changed ws-citations-baseline.json outside policy (415a2968f) - my instruction 'lower baseline in same commit' was wrong for owners without the path. abp asked: (a) lowering-only grant or (b) dev lowers. Interim: owners leave baseline, dev lowers after each fix."
+    },
+    {
+      "at": "2026-12-01T03:27Z",
+      "event": "ontologist D25: batch 1 orgs (9 files; google/microsoft/web-summit network removed as WS-only) + 2a events (past editions, 2026 -> HaDEA) with security (proposals bba9a4d); told to leave baseline to dev. 8 place files: ontologist edits (places provided lisbon/meo sources); researcher asked for 6 others. 71 story files all stored WS copies (40 ws-* + 31 websummit-*) -> ws-copies card raised (8 Dec needs Dinis). Rights asked one-line on 3 wikipedia files."
     }
   ],
   "waiting_on": [
