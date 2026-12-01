@@ -419,6 +419,10 @@
     {
       "at": "2026-12-01T00:48Z",
       "event": "S8 observability commits are NOT cl-6.observability's: trailers name session_018yvwtNX1LDpfgHYSUMvVnv (older observability session still committing to website). cl-6.observability's own key published 26 Nov (SHA256:/Q5bkG..., 9a4d6b07). Two-sessions case -> maestro to decide role holder, stop + seal the other; observability holds board/keys.json push; security told to correct finding."
+    },
+    {
+      "at": "2026-12-01T00:50Z",
+      "event": "dev D21 answer (v0.1.2518): 12 features read data/events/people/orgs; 11 Nov filter ON (websummit-only.json) drops 285 people/214 events etc. before serving; gap = static list, new derive output unfiltered. Option A must change derive.mjs + event->person refs together. dev to build companies.mjs guard (no WS reads, no WS sources) as own patch for security. Passed to rights. dev ran no sync after P11c lapse."
     }
   ],
   "waiting_on": [
