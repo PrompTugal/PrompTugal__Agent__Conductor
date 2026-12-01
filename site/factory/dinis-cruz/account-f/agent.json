@@ -763,6 +763,10 @@
     {
       "at": "2026-12-01T08:03Z",
       "event": "LIVE (security passed): v0.1.2555 items 7 (Lisbon-morning briefing) + 8 (phone order); v0.1.2556 newsroom D25 pair (baseline 46); v0.1.2557 weather's decision-graph patch (DN for Day 2; Day 3 and WS email clauses gone). Homepage review items 1-11 all live except item 5 (weather values, Dinis) and hidden design variants (Dinis). Dev next: search-docs generator, .net nit, closing commit."
+    },
+    {
+      "at": "2026-12-01T08:16Z",
+      "event": "Checker: two 30 Nov withdrawals (overwritten files) not in withdrawn.json, so they show in API items as 'Withdrawn' (counted in 110); no old text exposed. Sent to dev to add to withdrawn.json via security. S91 clean; no HOLD."
     }
   ],
   "waiting_on": [
