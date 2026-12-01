@@ -939,6 +939,10 @@
     {
       "at": "2026-12-01T21:20Z",
       "event": "Security HOLD scope (a532a6e): does not stop dev's releases or the London sprint; it covers only shared-key commits under cl-6 names, keys.json writes by video, homepage and higgsfield, and the higgsfield entry. abp ruling on the four articles: the author's key signs, so cl-6.conductor signs with conductor-promptugal-cl-6-2 over the unchanged bytes, making only .sig files in its own state area; a website writer (the journalist, after Dinis's attach) carries them unchanged; security checks. The journalist-as-publisher route is the open publishers-consent question and needs Dinis. Asked dev for the gate's sign namespace, bytes and paths."
+    },
+    {
+      "at": "2026-12-01T21:24Z",
+      "event": "Per abp's ruling: re-signed the four superseded-key articles with conductor-promptugal-cl-6-2 (signing sha256:93d6e3a51260713f), over signedForm() of the built twins at website dev 80d2fba3 (v0.1.2578), ECDSA P-256 SHA-256 in IEEE-P1363, form twin-without-version/1. Each verified with node crypto against the board/keys.json entry (active). Files are in site/factory/dinis-cruz/account-f/resign-2026-12-01/articles/. The full gate run is pending. A website writer carries them unchanged after Dinis's attach; security checks."
     }
   ],
   "waiting_on": [
