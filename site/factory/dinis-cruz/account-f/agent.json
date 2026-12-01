@@ -463,6 +463,10 @@
     {
       "at": "2026-12-01T02:01Z",
       "event": "security: guard v2 = 983fa5f29 (reviewed); 698ca950c push tip; abedb1f70 CI bump v0.1.2532. Ontologist companies batch v2 ready (home 10edb65, 705 files): 115 companies off websummit.com + derive.mjs stops deriving curator WS captures (31 captures, 13 org files). With security; one gate fail (features/graph.mjs: 74 pages lose small graph) with dev. 5 sourceless companies (eversec, nisos, persona, polygraf-ai, whitespace) -> decisions card ws-sourceless-companies (default keep folders unpublished). Next batches: stories 41, orgs 3, places/events. 3 Dec deadline safe if dev check lands today."
+    },
+    {
+      "at": "2026-12-01T02:12Z",
+      "event": "dev widened WS citation rule to whole host (websummit.com/.net + subdomains, any path, except bare /schedule; lookalikes tested). Clean-build recount: old pattern 447->10, whole-host 107 served files / 284 citations (api 49, articles 30, events 8, investors 4, newsroom 8, places 4, storm 2, summit 2); extra 97 mostly /blog/ /essentials/. Baseline = 107, ceiling only. Re-serve handled by text. Order with security: ratchet v2 9df43c37, quick stop v3 1e4da14c. Asked rights: does rule reach non-attendee pages; allowed bare paths; 8 Dec scope."
     }
   ],
   "waiting_on": [
