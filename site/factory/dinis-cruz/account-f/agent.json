@@ -803,6 +803,10 @@
     {
       "at": "2026-12-01T11:05Z",
       "event": "Security: maestro.c (account-c) rotated key 10:50Z to -3 (yns2Kk5N), self-signed add (1d06bb3cd), -2 endorsed after; chain holds. New maestro.c session self-created 6-hourly trigger trig_01Q8XsuBBgXDT64BeAx99RiZ on an automated prompt (ABP R4). Both sent to abp for ruling."
+    },
+    {
+      "at": "2026-12-01T11:06Z",
+      "event": "abp R4 ruling: trig_01Q8XsuBBgXDT64BeAx99RiZ to be paused (enabled=false, kept) until Dinis approves in maestro.c's session; sent to cl-6.maestro to pause/relay. Key rotation rule: outgoing key signs successor's add commit (decisions.md; policies.json next edit); -3 stands."
     }
   ],
   "waiting_on": [
