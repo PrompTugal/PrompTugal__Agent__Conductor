@@ -1127,6 +1127,10 @@
     {
       "at": "2026-12-02T11:46Z",
       "event": "abp drafted P39 (commit 81c6357cfa6534db1ee4f355b3b894c58f12ee0b, policy v1.7.62; not applied): widens cl-6.homepage's focus to the whole public site's structure (plan, review, brief); no write, host or connector change. The nav change sits inside dev's existing writes. Line for Dinis: \"yes to P39 as written in policies.json at commit 81c6357cfa6534db1ee4f355b3b894c58f12ee0b\" (not covered by his town-host auto-approve)."
+    },
+    {
+      "at": "2026-12-02T12:59Z",
+      "event": "Journalist relayed Dinis's standing request: an outgoing session's last line before archiving is the link to its new session. Added to restart.md, with the S8 local-signer rule."
     }
   ],
   "waiting_on": [
