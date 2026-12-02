@@ -1099,6 +1099,10 @@
     {
       "at": "2026-12-02T03:08Z",
       "event": "Editor: Dinis set the own-sources strategy in the editor's session on 2 Dec (LETS; one home and one agent per town; a folder per week; companies per region; no news organisations on first passes). Doc: Agent__Editor f8fbf59, strategy/2026-12-02__our-own-sources.md. Prototype lets/ covers 8 towns, 44 official sources, 6,036 items for 2026. New homes and agents are with maestro. Rights' council-refusals ruling (robots/403 = no; official open routes only) applies to the 44 sources."
+    },
+    {
+      "at": "2026-12-02T03:09Z",
+      "event": "New maestro session_016CrbJLhMav2zB2keuGiC9H (checked: titled cl-6.maestro@dinis, parent is the previous maestro). Dinis reset PrompTugal to a new mode, sourced local news: brief at Site__Agent__Maestro__Claude__6 plans/2026-12-02-sourced-local-news/brief.md. The 06:30Z London read stays; the 07:30 link list goes to the new maestro (reminder updated)."
     }
   ],
   "waiting_on": [
@@ -1369,7 +1373,7 @@
     "decisions": "session_016CrbJLZR6mP6QgFcCjnV5a (rotated 1 Dec 23:33Z from session_016CrbJMwTgwKXwaYUTEopQk)",
     "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
     "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)",
-    "maestro": "session_016CrbJMLp6D3PQ3WZ2wNftL (since 23:44Z)",
+    "maestro": "session_016CrbJLhMav2zB2keuGiC9H (from 2 Dec 03:10Z at Dinis's word; parent session_016CrbJMLp6D3PQ3WZ2wNftL; key 7d57764, signing sha256:8f5835c737196902)",
     "data": "session_016CrbJKtrcMMUcudUmuT2Hf (new; waits on Dinis approving its P26 add_repo); old session_016CrbJJKUtCUXi5dhrb3Ahs stays live until then",
     "infra": "session_016CrbJHySdK4GpnWfqraRCs (rotated 1 Dec late)",
     "weather": "session_016CrbJKsegVvrJZmjp8PZAo (rotated 1 Dec late)",
