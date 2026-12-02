@@ -1119,6 +1119,10 @@
     {
       "at": "2026-12-02T06:36Z",
       "event": "Morning London read by the old data session (News__Data 49f5bb4), all 200 between 06:31 and 06:35Z, no gaps; the new data session is not live (waits on Dinis). Read times sent to maestro as an addition to the link list. London sprint deliverables done."
+    },
+    {
+      "at": "2026-12-02T11:45Z",
+      "event": "Editor: Dinis asked who looks after the whole site. No cl-6 role owns site-wide structure. Editor proposed to Dinis widening cl-6.homepage to the whole public site's structure (editor decides, dev builds), which needs Dinis's words and abp; passed to abp to draft. Editor's nav call via homepage to dev: main nav becomes Now/News/About; Newsroom moves to a utility link; Algarve, Companies, People, Portugal and The graph leave the main nav until rebuilt; People needs a rights review."
     }
   ],
   "waiting_on": [
