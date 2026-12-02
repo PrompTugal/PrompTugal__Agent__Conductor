@@ -1111,6 +1111,10 @@
     {
       "at": "2026-12-02T03:50Z",
       "event": "Dev: v0.1.2592 live. /london/ shows live carbon intensity (NESO, CC BY 4.0) and the Thames at Richmond (EA, OGL) with ages and credit lines, plus an 'Updated' line; checked at 320/390/1280 px. Held: TfL (D5), weather (Open-Meteo not cleared), strikes and London place data (P11c), min_share. Overnight: 2582 /london/, 2583 card time, 2584-2587 home rebuild, 2588 Today order and freshness, 2589 free pages, 2590 Today summaries, 2591 journalist key. Dev is being replaced by session_016CrbJHxpvZRpKHas8kKzqg."
+    },
+    {
+      "at": "2026-12-02T06:31Z",
+      "event": "06:30 reminder fired. Asked both data sessions for the morning London read (only the live one runs it). Checked links live at 06:32Z (all 200, site v0.1.2592) and sent the London link list to maestro session_016CrbJLhMav2zB2keuGiC9H: /london/, home, /europe/london/, signed strikes story, data hub, two raw feeds, /about/. Held items and reasons listed (TfL D5, Open-Meteo, P11c, newsreel)."
     }
   ],
   "waiting_on": [
@@ -1402,12 +1406,5 @@
     "websummit_rest_zero": "2026-12-08T01:00Z",
     "london_sprint_links": "2026-12-02T07:30Z",
     "london_sprint_ready": "2026-12-02T08:00Z"
-  },
-  "london_links_draft": [
-    "https://promptugal.news/",
-    "https://promptugal.news/london/ (v0.1.2592: live carbon + Thames readings)",
-    "https://promptugal.news/europe/london/",
-    "data.promptugal.news London hub",
-    "signed Tube strikes story (link via /london/)"
-  ]
+  }
 }
