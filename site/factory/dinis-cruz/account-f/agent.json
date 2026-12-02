@@ -1115,6 +1115,10 @@
     {
       "at": "2026-12-02T06:31Z",
       "event": "06:30 reminder fired. Asked both data sessions for the morning London read (only the live one runs it). Checked links live at 06:32Z (all 200, site v0.1.2592) and sent the London link list to maestro session_016CrbJLhMav2zB2keuGiC9H: /london/, home, /europe/london/, signed strikes story, data hub, two raw feeds, /about/. Held items and reasons listed (TfL D5, Open-Meteo, P11c, newsreel)."
+    },
+    {
+      "at": "2026-12-02T06:36Z",
+      "event": "Morning London read by the old data session (News__Data 49f5bb4), all 200 between 06:31 and 06:35Z, no gaps; the new data session is not live (waits on Dinis). Read times sent to maestro as an addition to the link list. London sprint deliverables done."
     }
   ],
   "waiting_on": [
