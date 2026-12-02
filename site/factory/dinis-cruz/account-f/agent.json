@@ -1083,6 +1083,10 @@
     {
       "at": "2026-12-02T00:07Z",
       "event": "Maestro: the new data session can't work until Dinis approves its P26 add_repo in its own session; the old data session stays live. The 06:30Z reminder now goes to both; the feed-URL request was re-sent to the old session."
+    },
+    {
+      "at": "2026-12-02T00:11Z",
+      "event": "Dev releases: v0.1.2583 adds the London time line on the home card and fixes a phone page 16 px too wide (origin 4e32784b4; security pre-review passed). Earlier tonight: v0.1.2582 /london/, v0.1.2581 sections schema, v0.1.2580 keys revert. Releasing H2.1 (six hidden designs removed; index.html 191 KB to 135 KB). Next: H2.2 each story once, H2.3 Latest as signed stories, H2.7, then carbon and tide on /london/ (tide datum to check), then H2.5, H2.6."
     }
   ],
   "waiting_on": [
