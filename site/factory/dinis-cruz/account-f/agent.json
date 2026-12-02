@@ -1131,6 +1131,10 @@
     {
       "at": "2026-12-02T12:59Z",
       "event": "Journalist relayed Dinis's standing request: an outgoing session's last line before archiving is the link to its new session. Added to restart.md, with the S8 local-signer rule."
+    },
+    {
+      "at": "2026-12-02T13:05Z",
+      "event": "Maestro (session_016CrbJMSzAa1985cd4uAnq7, checked: parent is the previous maestro) announced real-time mode at Dinis's words (~13:05Z): few scheduled agents; others woken via messages. Conductor rule: when Dinis talks to me, tell the maestro at once (his words, time, plan, needs); again when done or blocked; otherwise quiet. Added to restart.md."
     }
   ],
   "waiting_on": [
@@ -1405,7 +1409,7 @@
     "decisions": "session_016CrbJLZR6mP6QgFcCjnV5a (rotated 1 Dec 23:33Z from session_016CrbJMwTgwKXwaYUTEopQk)",
     "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
     "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)",
-    "maestro": "session_016CrbJLhMav2zB2keuGiC9H (from 2 Dec 03:10Z at Dinis's word; parent session_016CrbJMLp6D3PQ3WZ2wNftL; key 7d57764, signing sha256:8f5835c737196902)",
+    "maestro": "session_016CrbJMSzAa1985cd4uAnq7 (from 2 Dec 11:46Z; parent session_016CrbJLhMav2zB2keuGiC9H; checked)",
     "data": "session_016CrbJKtrcMMUcudUmuT2Hf (new; waits on Dinis approving its P26 add_repo); old session_016CrbJJKUtCUXi5dhrb3Ahs stays live until then",
     "infra": "session_016CrbJHySdK4GpnWfqraRCs (rotated 1 Dec late)",
     "weather": "session_016CrbJKsegVvrJZmjp8PZAo (rotated 1 Dec late)",
@@ -1426,5 +1430,6 @@
     "websummit_rest_zero": "2026-12-08T01:00Z",
     "london_sprint_links": "2026-12-02T07:30Z",
     "london_sprint_ready": "2026-12-02T08:00Z"
-  }
+  },
+  "mode": "real-time (2 Dec 13:05Z)"
 }
