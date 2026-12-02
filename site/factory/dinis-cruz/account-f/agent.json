@@ -1079,6 +1079,10 @@
     {
       "at": "2026-12-02T00:07Z",
       "event": "Homepage reports Dinis's words in its session: 'A plus freshness' (new home is designer variant A plus B's freshness line; briefed to dev after the clean-up) and 'restart the correspondent'. The correspondent was already rotated to session_016CrbJNZdJWYa56WquGDySr; told homepage to send H2.4 (lead story plus up to 5 signed stories for Today) there. Starts are maestro's."
+    },
+    {
+      "at": "2026-12-02T00:07Z",
+      "event": "Maestro: the new data session can't work until Dinis approves its P26 add_repo in its own session; the old data session stays live. The 06:30Z reminder now goes to both; the feed-URL request was re-sent to the old session."
     }
   ],
   "waiting_on": [
@@ -1350,7 +1354,7 @@
     "security@dinis": "session_016CrbJJxnyWxSU86wM2iura (rotated from session_016CrbJJS2JEBgcWYnXZQGrE)",
     "security": "session_016CrbJKgXxEmneR8fKwoPhS (cl-6.security@PrompTugal.dinis, unchanged)",
     "maestro": "session_016CrbJMLp6D3PQ3WZ2wNftL (since 23:44Z)",
-    "data": "session_016CrbJKtrcMMUcudUmuT2Hf (rotated 1 Dec late)",
+    "data": "session_016CrbJKtrcMMUcudUmuT2Hf (new; waits on Dinis approving its P26 add_repo); old session_016CrbJJKUtCUXi5dhrb3Ahs stays live until then",
     "infra": "session_016CrbJHySdK4GpnWfqraRCs (rotated 1 Dec late)",
     "weather": "session_016CrbJKsegVvrJZmjp8PZAo (rotated 1 Dec late)",
     "civic": "session_016CrbJLFjyG9SFuN6iBkNm6 (rotated 1 Dec late)",
