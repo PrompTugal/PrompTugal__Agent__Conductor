@@ -1087,6 +1087,10 @@
     {
       "at": "2026-12-02T00:11Z",
       "event": "Dev releases: v0.1.2583 adds the London time line on the home card and fixes a phone page 16 px too wide (origin 4e32784b4; security pre-review passed). Earlier tonight: v0.1.2582 /london/, v0.1.2581 sections schema, v0.1.2580 keys revert. Releasing H2.1 (six hidden designs removed; index.html 191 KB to 135 KB). Next: H2.2 each story once, H2.3 Latest as signed stories, H2.7, then carbon and tide on /london/ (tide datum to check), then H2.5, H2.6."
+    },
+    {
+      "at": "2026-12-02T02:02Z",
+      "event": "Maestro: cl-6.editor started at Dinis's word ('yes, start the editor-in-chief'; 'we could just go with Editor'): session_016CrbJMggC4y2hshcvCKav4. It decides what is news, signs off stories, and briefs journalist, curator, correspondent and region leads; it works under the conductor. No wake yet (waits on Dinis). Region leads cl-6.algarve and cl-6.lvt have a start record (2864300) and start when abp moves their roles."
     }
   ],
   "waiting_on": [
@@ -1369,7 +1373,8 @@
     "ontologist": "session_016CrbJMXuLsMb1JSmCNukZg (rotated 1 Dec late)",
     "correspondent": "session_016CrbJNZdJWYa56WquGDySr (rotated 1 Dec late)",
     "checker": "session_016CrbJLsPahH5toDcB2n9Q5 (rotated 1 Dec late)",
-    "backup": "session_016CrbJNUYx6YHF2yed4teVT (rotated 1 Dec late)"
+    "backup": "session_016CrbJNUYx6YHF2yed4teVT (rotated 1 Dec late)",
+    "editor": "session_016CrbJMggC4y2hshcvCKav4 (cl-6.editor@PrompTugal.dinis; started 2 Dec ~02:00Z at Dinis's word; home PrompTugal__Agent__Editor; grant abp/cl-6.editor.md; no wake yet; works under the conductor)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
