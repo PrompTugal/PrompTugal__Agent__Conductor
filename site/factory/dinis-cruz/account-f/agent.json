@@ -1095,6 +1095,10 @@
     {
       "at": "2026-12-02T02:05Z",
       "event": "Editor (Agent__Editor 9a9de39) briefed: journalist (a national story), cl-6.algarve (an Algarve story from two leads), cl-6.lvt (a sourced Lisbon story), curator (top items of the last 48 h), correspondent and homepage (the gigafactory story stays lead until a fresher one is signed off; the 1 Dec AWS piece goes in Today). All stories go through the editor before shipping. Note: algarve and lvt may not be started yet."
+    },
+    {
+      "at": "2026-12-02T03:08Z",
+      "event": "Editor: Dinis set the own-sources strategy in the editor's session on 2 Dec (LETS; one home and one agent per town; a folder per week; companies per region; no news organisations on first passes). Doc: Agent__Editor f8fbf59, strategy/2026-12-02__our-own-sources.md. Prototype lets/ covers 8 towns, 44 official sources, 6,036 items for 2026. New homes and agents are with maestro. Rights' council-refusals ruling (robots/403 = no; official open routes only) applies to the 44 sources."
     }
   ],
   "waiting_on": [
