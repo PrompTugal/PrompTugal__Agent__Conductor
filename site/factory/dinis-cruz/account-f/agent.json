@@ -1103,6 +1103,10 @@
     {
       "at": "2026-12-02T03:09Z",
       "event": "New maestro session_016CrbJLhMav2zB2keuGiC9H (checked: titled cl-6.maestro@dinis, parent is the previous maestro). Dinis reset PrompTugal to a new mode, sourced local news: brief at Site__Agent__Maestro__Claude__6 plans/2026-12-02-sourced-local-news/brief.md. The 06:30Z London read stays; the 07:30 link list goes to the new maestro (reminder updated)."
+    },
+    {
+      "at": "2026-12-02T03:09Z",
+      "event": "Editor accepted the council-refusals ruling (Agent__Editor 6981c10). Routed to rights: the 13 LETS sources that yielded items plus Wikidata (CC0), and a question on showing official item titles that name people. Editor's corrections to the old maestro brief were passed to the new maestro."
     }
   ],
   "waiting_on": [
