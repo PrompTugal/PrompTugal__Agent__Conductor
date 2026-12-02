@@ -1075,6 +1075,10 @@
     {
       "at": "2026-12-01T23:59Z",
       "event": "cl-6.homepage, at Dinis's word in its own session (~23:58Z), leaves the London sprint to focus on the homepage. Its clean-up review covers 14 phone screens, the lead story shown 4 times, 32 hidden old blocks, outlet counts in Latest, stale dates and two disagreeing numbers bands; it is briefing dev, correspondent and designer. The London sprint now runs through the conductor (dev builds); the conductor compiles the 07:30 link list for the new maestro (reminder retargeted). Dev told: London small items, then the homepage first screen; the first screen wins if both can't fit."
+    },
+    {
+      "at": "2026-12-02T00:07Z",
+      "event": "Homepage reports Dinis's words in its session: 'A plus freshness' (new home is designer variant A plus B's freshness line; briefed to dev after the clean-up) and 'restart the correspondent'. The correspondent was already rotated to session_016CrbJNZdJWYa56WquGDySr; told homepage to send H2.4 (lead story plus up to 5 signed stories for Today) there. Starts are maestro's."
     }
   ],
   "waiting_on": [
