@@ -1139,6 +1139,10 @@
     {
       "at": "2026-12-03T02:05Z",
       "event": "Journalist: Dinis asked in its session for a dedicated journalist content repo with vaults (JSON plus some Markdown). Proposal at Agent__Journalist b6a10ac (suggested name PrompTugal__News__Journalist). Routed: repo to infra (IaC PR after decisions records the words; Dinis merges); vaults to maestro."
+    },
+    {
+      "at": "2026-12-03T02:05Z",
+      "event": "Maestro routed the journalist repo: decisions records Dinis's words at source, then infra's IaC PR for PrompTugal__News__Journalist (Dinis merges; key first, then seed). Vaults go to cl-6.vault (session_016CrbJLZW42vJPuxt5vpSS6): public vaults only, redistributable material only."
     }
   ],
   "waiting_on": [
@@ -1427,7 +1431,8 @@
     "checker": "session_016CrbJLsPahH5toDcB2n9Q5 (rotated 1 Dec late)",
     "backup": "session_016CrbJNUYx6YHF2yed4teVT (rotated 1 Dec late)",
     "editor": "session_016CrbJMggC4y2hshcvCKav4 (cl-6.editor@PrompTugal.dinis; started 2 Dec ~02:00Z at Dinis's word; home PrompTugal__Agent__Editor; grant abp/cl-6.editor.md; no wake yet; works under the conductor)",
-    "dev": "session_016CrbJHxpvZRpKHas8kKzqg (successor, handover eb9204c); old session_016CrbJKEPqF3pNfbncgHqvy stays until the successor's key is in"
+    "dev": "session_016CrbJHxpvZRpKHas8kKzqg (successor, handover eb9204c); old session_016CrbJKEPqF3pNfbncgHqvy stays until the successor's key is in",
+    "vault": "session_016CrbJLZW42vJPuxt5vpSS6 (newsroom squad; public vaults only)"
   },
   "deadlines": {
     "websummit_companies_zero": "2026-12-03T01:00Z",
