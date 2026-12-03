@@ -1135,6 +1135,10 @@
     {
       "at": "2026-12-02T13:05Z",
       "event": "Maestro (session_016CrbJMSzAa1985cd4uAnq7, checked: parent is the previous maestro) announced real-time mode at Dinis's words (~13:05Z): few scheduled agents; others woken via messages. Conductor rule: when Dinis talks to me, tell the maestro at once (his words, time, plan, needs); again when done or blocked; otherwise quiet. Added to restart.md."
+    },
+    {
+      "at": "2026-12-03T02:05Z",
+      "event": "Journalist: Dinis asked in its session for a dedicated journalist content repo with vaults (JSON plus some Markdown). Proposal at Agent__Journalist b6a10ac (suggested name PrompTugal__News__Journalist). Routed: repo to infra (IaC PR after decisions records the words; Dinis merges); vaults to maestro."
     }
   ],
   "waiting_on": [
