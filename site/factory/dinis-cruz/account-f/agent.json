@@ -1143,6 +1143,10 @@
     {
       "at": "2026-12-03T02:05Z",
       "event": "Maestro routed the journalist repo: decisions records Dinis's words at source, then infra's IaC PR for PrompTugal__News__Journalist (Dinis merges; key first, then seed). Vaults go to cl-6.vault (session_016CrbJLZW42vJPuxt5vpSS6): public vaults only, redistributable material only."
+    },
+    {
+      "at": "2026-12-04T21:40Z",
+      "event": "Dinis in this session asked whether I'm enabled, said I should manage all agents, and asked about the data agent. Checked: old cl-6.data (session_016CrbJJKUtCUXi5dhrb3Ahs) still active; its last wake was 4 Dec 18:03 (News__Data e7e06e0, 22 sources); London feeds read 07:04Z. New data session idle since 2 Dec, awaiting Dinis's takeover yes. data.london blocked on NCSC/CERT-EU hosts. Reported to the maestro per the real-time rule."
     }
   ],
   "waiting_on": [
